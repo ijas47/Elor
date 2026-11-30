@@ -95,12 +95,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "kitchen-lighting-design",
-    title: "Kitchen Lighting for Indian Homes (Kerala Tips)",
+    title: "Kitchen Lighting Design for Indian Homes",
     dek: "The worktop gets its own light. The pendant over the island is a second circuit, not the task light.",
     tag: "Technical",
     image: "/images/guides/kitchen-lighting-design/apartment-kitchen-task-and-pendant-lighting.webp",
     imageAlt: "A city-apartment kitchen with under-cabinet task lighting along the worktop and a pendant over the breakfast counter",
-    modified: "2026-11-19",
+    modified: "2026-11-30",
     related: ["how-to-clean-a-crystal-chandelier", "ip-rating-for-outdoor-lights", "ceiling-and-lighting-design"],
   },
   {
