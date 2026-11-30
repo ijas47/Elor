@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { site } from "@/lib/site";
 import { guideDates } from "@/lib/guides";
 import { breadcrumbSchema } from "@/lib/schema";
@@ -10,23 +11,96 @@ import { MagneticButton } from "@/components/motion/MagneticButton";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 import { guideArticles } from "@/lib/guide-articles";
 
-const TITLE = "Bedroom Lighting for Indian Homes (Kerala Tips)";
+const TITLE = "Bedroom Lighting Design for Indian Homes";
+const H1 = "Bedroom lighting design: keep the lamp out of the eyes";
 const CRUMB = "Bedroom Lighting Design";
 const DESC =
-  "Bedroom lighting for Indian homes (Kerala tips): no bright lamp in sight of the pillow, reading light on its own switch, and the fan clear of the ceiling piece.";
+  "Bedroom lighting design for Indian homes: no bright lamp in sight of the pillow, reading light on its own switch, and a ceiling plan drawn before it closes.";
 const PATH = "/guides/bedroom-lighting-design";
 const CELESTIAL = "https://www.celestiallights.in";
-const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
-
+const OG_IMAGE = "/images/guides/bedroom-lighting-design/bedroom-dome-pendant.webp";
+const OG_ALT = "A bedroom with a black ribbed dome pendant lighting the desk beside the bed";
 const HERO_IMAGE = "/images/guides/bedroom-lighting-design/bedroom-dome-pendant.webp";
-const HERO_ALT =
-  "A bedroom with a black ribbed dome pendant lighting the desk beside the bed";
+const HERO_ALT = "A bedroom with a black ribbed dome pendant lighting the desk beside the bed";
 const BODY_IMAGE = "/images/guides/bedroom-lighting-design/bedside-reading-lights.webp";
-const BODY_ALT =
-  "A bedroom with wall-mounted reading lights on both sides of the bed and a soft ceiling cove";
+const BODY_ALT = "A bedroom with wall-mounted reading lights on both sides of the bed and a soft ceiling cove";
+const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
 const others = guideArticles.filter((item) => item.slug !== "bedroom-lighting-design");
+function plain(text: string) {
+  return text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1");
+}
+
+function Rich({ text }: { text: string }) {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return (
+    <>
+      {parts.map((part, i) => {
+        const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        if (!m) return <span key={i}>{part}</span>;
+        const [, label, href] = m;
+        if (href.startsWith("http")) {
+          return (
+            <a key={i} href={href} target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)" }}>
+              {label}
+            </a>
+          );
+        }
+        return (
+          <Link key={i} href={href} style={{ color: "var(--gold)" }}>
+            {label}
+          </Link>
+        );
+      })}
+    </>
+  );
+}
+
+function Row({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <div className="register-row">
+      <h2>{title}</h2>
+      <div>{children}</div>
+    </div>
+  );
+}
+
+function Para({ text, first = false }: { text: string; first?: boolean }) {
+  return (
+    <p style={first ? undefined : { marginTop: 16 }}>
+      <Rich text={text} />
+    </p>
+  );
+}
+
+function Sub({ title, text }: { title: string; text: string }) {
+  return (
+    <>
+      <h3 style={{ marginTop: 24, fontSize: "1.05rem" }}>{title}</h3>
+      <p style={{ marginTop: 8 }}>
+        <Rich text={text} />
+      </p>
+    </>
+  );
+}
+
+const ticks = [
+  "Keep any bright lamp out of sight of someone lying in bed.",
+  "Put reading light at the bedside, on its own switch.",
+  "Draw the ceiling plan, with the fan point and any ceiling piece, before the false ceiling closes.",
+];
+
+const shelfTicks = [
+  "A ready bedside light, sconce, or bedroom pendant that suits the room is bought ready from Celestial Lights.",
+  "A piece matched to a low ceiling, a vault, or the headboard is designed and made by Elor.",
+  "Custom pieces are usually ready in 3 to 6 weeks. We install custom lights and give installation support for everything else. Warranty is up to 5 years.",
+  "Kannur and Kozhikode are Celestial Lights stores. The Elor experience centre in Kochi is opening soon.",
+];
 
 const faqs = [
+  {
+    q: "What is the best lighting for a bedroom?",
+    a: "Three layers, each on its own switch: a low general light that dims, a reading light at the bedside, and a soft wash on a wall or the headboard. Keep the colour warm, and keep any bright lamp out of sight of the pillow.",
+  },
   {
     q: "Where should a bedroom chandelier hang?",
     a: "Clear of the pillow line, and clear of a ceiling fan if the room has one. Over the foot of the bed or the open floor is the usual place. The size calculator checks the drop against the ceiling height.",
@@ -40,19 +114,23 @@ const faqs = [
     a: "Yes, on separate points with their own anchors. The fan usually takes the centre, and the decorative piece goes over the foot of the bed or the open floor, clear of the blades.",
   },
   {
+    q: "Can I use a jhumar in a bedroom?",
+    a: "Yes. A jhumar light for a bedroom is a chandelier, so the same rules apply. Hang it over the foot of the bed or the open floor, clear of the fan, and fix it to the slab, not the false ceiling. The [living room chandelier guide](/guides/chandelier-for-living-room) explains what people mean by a jhumar.",
+  },
+  {
     q: "What colour of light belongs in a bedroom?",
     a: "Warm, and the same family as the rest of the house. Kelvin, CRI, and beam are the three numbers to agree before a fitting is ordered.",
   },
   {
     q: "Can the bedroom light be made for the room?",
-    a: "Yes. A stock fitting comes from Celestial Lights. A piece made for the ceiling or the headboard is Elor, usually in 3 to 6 weeks. We install custom lights and give installation support for everything else.",
+    a: "Yes. If a ready fitting suits the room, buy it ready from Celestial Lights. A piece made for the ceiling or the headboard is Elor, usually in 3 to 6 weeks. We install custom lights and give installation support for everything else.",
   },
 ];
 
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: TITLE,
+  headline: H1,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
@@ -72,7 +150,7 @@ const faqSchema = {
   mainEntity: faqs.map((f) => ({
     "@type": "Question",
     name: f.q,
-    acceptedAnswer: { "@type": "Answer", text: f.a },
+    acceptedAnswer: { "@type": "Answer", text: plain(f.a) },
   })),
 };
 
@@ -83,7 +161,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESC,
-    images: [{ url: HERO_IMAGE, width: 1600, height: 2400, alt: HERO_ALT }],
+    images: [{ url: OG_IMAGE, width: 1600, height: 2400, alt: OG_ALT }],
   },
 };
 
@@ -112,14 +190,27 @@ export default function BedroomLightingDesignGuide() {
           </Reveal>
           <Reveal delay={0.06}>
             <h1 className="h-xl" style={{ marginTop: 18 }}>
-              Keep the lamp
-              <br />
-              <span className="serif-i">out of the eyes.</span>
+              {H1}
             </h1>
           </Reveal>
           <Reveal delay={0.12}>
+            <ul className="check-list" style={{ marginTop: 28 }}>
+              {ticks.map((t) => (
+                <li key={t}>
+                  <span className="tick">✓</span>
+                  {t}
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+          <Reveal delay={0.14}>
             <p className="lede" style={{ marginTop: 22 }}>
-              Plan bedroom lighting in a Kerala home from the pillow outwards. Keep any bright lamp out of sight of someone lying in bed, put reading light at the bedside on its own switch, and keep the ceiling piece dimmable and well apart from the fan. Use warm light, and choose finishes that will cope with the humidity.
+              <Rich text={"Bedroom lighting design for an Indian home starts at the pillow and works outwards. Keep any bright lamp out of sight of someone lying in bed. Put reading light at the bedside on its own switch. Keep the ceiling piece dimmable and well apart from the fan. Use warm light, and choose finishes that will cope with the humidity."} />
+            </p>
+          </Reveal>
+          <Reveal delay={0.16}>
+            <p className="lede" style={{ marginTop: 16 }}>
+              <Rich text={"Most bedrooms go wrong in one of two ways: a downlight right over the pillow, or one bright fitting in the middle doing every job. Good lighting design for a bedroom splits those jobs up. Below: the layers, the false ceiling, the fan, the bedside, the night path, the wardrobe, damp air, and the choice between ready and custom."} />
             </p>
           </Reveal>
         </div>
@@ -135,13 +226,7 @@ export default function BedroomLightingDesignGuide() {
               overflow: "hidden",
             }}
           >
-            <Image
-              src={HERO_IMAGE}
-              alt={HERO_ALT}
-              fill
-              priority
-              sizes="(max-width: 760px) 100vw, 760px"
-            />
+            <Image src={HERO_IMAGE} alt={HERO_ALT} fill priority sizes="(max-width: 760px) 100vw, 760px" />
           </div>
         </div>
       </section>
@@ -149,182 +234,66 @@ export default function BedroomLightingDesignGuide() {
       <section className="sec" style={{ paddingTop: 0 }}>
         <div className="wrap">
           <div className="register">
-            <div className="register-row">
-              <h2>What lighting does a bedroom need?</h2>
-              <div>
-                <p>
-                  Three layers, each on its own switch. A low general light lets you move around the room and can be turned right down. A bedside light is for reading, and switches without anything else, so one person can read while the other sleeps. A soft wash on a wall or the headboard gives the room depth without putting a lamp in anyone's eyes. A decorative piece, if there is one, sits on top of these, not instead of them.
-                </p>
-                <p style={{ marginTop: 16 }}>
-                  Keep the colour warm and consistent with the rest of the house, so the corridor and the bedroom do not clash at night. The numbers to agree before ordering anything are in{" "}
-                  <Link href="/guides/colour-of-light" style={{ color: "var(--gold)" }}>
-                    Kelvin, CRI, and beam
-                  </Link>
-                  .
-                </p>
-              </div>
-            </div>
-            <div className="register-row">
-              <h2>Why should there be no downlight over the bed?</h2>
-              <div>
-                <p>
-                  Because the bed is where people lie on their backs and look straight up. A downlight above the pillow is the one fitting in the house that is guaranteed to be seen directly. Put the ceiling lights over the walkway and the wardrobe instead, and choose fittings with the lamp set back so it stays hidden from most angles. Why some downlights glare and others do not is explained in{" "}
-                  <Link href="/guides/why-downlights-glare" style={{ color: "var(--gold)" }}>
-                    why downlights glare
-                  </Link>
-                  .
-                </p>
-              </div>
-            </div>
-            <div className="register-row">
-              <h2>Can a bedroom have a chandelier and a ceiling fan?</h2>
-              <div>
-                <p>
-                  Yes, if each has its own point. In Kerala the bedroom fan often runs all night for much of the year, so it usually takes the centre of the room. The chandelier or pendant goes elsewhere, often over the foot of the bed or the open floor, far enough away that the blades never reach it and the moving air does not set it swaying. The usual layouts are in{" "}
-                  <Link href="/guides/chandelier-with-ceiling-fan" style={{ color: "var(--gold)" }}>
-                    chandelier with a ceiling fan
-                  </Link>
-                  .
-                </p>
-                <p style={{ marginTop: 16 }}>
-                  A low ceiling wants a short drop or a piece that sits close to the ceiling. Check the drop against the ceiling height with the{" "}
-                  <Link href="/guides/chandelier-size-calculator" style={{ color: "var(--gold)" }}>
-                    size calculator
-                  </Link>
-                  {" "}before choosing from a photograph.
-                </p>
-              </div>
-            </div>
-            <div className="register-row">
-              <h2>Where should reading lights and switches go?</h2>
-              <div>
-                <p>
-                  At the bed. A wall light or a pendant on each side, positioned so the light falls on the page rather than on the pillow next to it, is the usual answer. Each side gets its own switch within reach of the bed, and it helps to be able to switch off the main room light from the bed as well. Decide this while the walls are open, because moving a point after the plaster and paint is done is a much bigger job.
-                </p>
-
-                <figure style={{ marginTop: 24, marginBottom: 0 }}>
-                  <div
-                    style={{
-                      position: "relative",
-                      aspectRatio: "4 / 3",
-                      borderRadius: 18,
-                      overflow: "hidden",
-                    }}
-                  >
-                    <Image
-                      src={BODY_IMAGE}
-                      alt={BODY_ALT}
-                      fill
-                      sizes="(max-width: 760px) 100vw, 480px"
-                    />
-                  </div>
-                </figure>
-
-              </div>
-            </div>
-            <div className="register-row">
-              <h2>How does Kerala's humidity affect bedroom lighting?</h2>
-              <div>
-                <p>
-                  Bedrooms often have an attached bathroom, and in a Kerala monsoon that bathroom stays damp for months. Fittings near the bathroom door, or in a bedroom that opens onto a balcony or a nalukettu courtyard, should be chosen for damp air. Metal finishes matter too: untreated brass and iron mark near the coast. The{" "}
-                  <Link href="/guides/coastal-lighting-kerala" style={{ color: "var(--gold)" }}>
-                    coastal guide
-                  </Link>
-                  {" "}sets out what fails first, and{" "}
-                  <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>
-                    IP ratings
-                  </Link>
-                  {" "}explains what the numbers on a bathroom fitting mean.
-                </p>
-                <p style={{ marginTop: 16 }}>
-                  If you want a material that feels calmer than crystal in a bedroom, the{" "}
-                  <Link href="/guides/wooden-chandelier" style={{ color: "var(--gold)" }}>
-                    wooden chandelier guide
-                  </Link>
-                  {" "}and the{" "}
-                  <Link href="/guides/brass-chandelier" style={{ color: "var(--gold)" }}>
-                    brass guide
-                  </Link>
-                  {" "}cover what to ask for.
-                </p>
-              </div>
-            </div>
-            <div className="register-row">
-              <h2>How should the way to the bathroom be lit at night?</h2>
-              <div>
-                <p>
-                  With a low light, not the main one. A small fitting near the floor along the path from the bed to the bathroom door, or a dim light just inside the bathroom, lets someone get up at night without waking the room or their own eyes. This matters most in a bedroom for an elderly parent, where a missed step in the dark is the real risk. Put it on a switch by the bed, or on a sensor if you prefer, and keep it warm and dim.
-                </p>
-                <p style={{ marginTop: 16 }}>
-                  A child's room follows the same rule with one addition: a dimmable general light, so the room can be bright for play and homework and almost dark at bedtime. Keep any fitting a child might reach or swing at out of the way, and fix it to the slab, not the false ceiling.
-                </p>
-              </div>
-            </div>
-            <div className="register-row">
-              <h2>How do I light a wardrobe and a dressing area?</h2>
-              <div>
-                <p>
-                  From the front, not from above. A light over the middle of the room leaves the inside of a wardrobe in shadow, and a mirror lit from above puts shadows under the eyes. A light inside the wardrobe that comes on with the door, and light on either side of the dressing mirror, show colours as they are. Choose a good colour rendering for the mirror; the numbers are in the{" "}
-                  <Link href="/guides/colour-of-light" style={{ color: "var(--gold)" }}>
-                    colour-of-light guide
-                  </Link>
-                  {" "}linked above.
-                </p>
-              </div>
-            </div>
-            <div className="register-row">
-              <h2>Can a false ceiling hold a bedroom chandelier?</h2>
-              <div>
-                <p>
-                  No. A bedroom piece can be lighter than a stair cascade and still too heavy for gypsum or POP. The fixing goes into the slab while the false ceiling is still open, and the cove and the spots are wired at the same time. That sequence is in the{" "}
-                  <Link href="/guides/false-ceiling-chandelier-weight" style={{ color: "var(--gold)" }}>
-                    false-ceiling guide
-                  </Link>
-                  , and how the ceiling and its circuits are laid out is in{" "}
-                  <Link href="/guides/ceiling-and-lighting-design" style={{ color: "var(--gold)" }}>
-                    ceiling and lighting design
-                  </Link>
-                  .
-                </p>
-              </div>
-            </div>
-            <div className="register-row">
-              <h2>How do I keep a bedroom chandelier clean?</h2>
-              <div>
-                <p>
-                  A fan running every night carries dust onto the piece, and crystal shows it most. Before buying, check that someone can reach the piece from a stable platform without leaning over the bed. The routine, with the power off at the breaker, is in{" "}
-                  <Link href="/guides/how-to-clean-a-crystal-chandelier" style={{ color: "var(--gold)" }}>
-                    how to clean a crystal chandelier
-                  </Link>
-                  .
-                </p>
-              </div>
-            </div>
-            <div className="register-row">
-              <h2>Should a bedroom light be ready-made or custom?</h2>
-              <div>
-                <p>
-                  Bedside lights, sconces, and bedroom pendants that already exist in the range come from{" "}
-                  <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>
-                  . When the room has a low ceiling, a vaulted roof, or a headboard the light should be built around, send a picture and the measurements and Elor makes the piece. The process, with the timeline and what drives the cost, is on{" "}
-                  <Link href="/customisation" style={{ color: "var(--gold)" }}>
-                    custom chandeliers
-                  </Link>
-                  .
-                </p>
-                <p style={{ marginTop: 16 }}>
-                  If the wiring is still open, start with the bed wall and the switch positions.{" "}
-                  <Link href="/consultation" style={{ color: "var(--gold)" }}>
-                    Book a lighting consultation
-                  </Link>
-                  {" "}and the bedroom is planned with the rest of the house; the whole-house approach is in{" "}
-                  <Link href="/guides/home-lighting-design" style={{ color: "var(--gold)" }}>
-                    home lighting design
-                  </Link>
-                  .
-                </p>
-              </div>
-            </div>
+            <Row title={"What lighting does a bedroom need?"}>
+              <Para first text={"Three layers, each on its own switch. A low general light lets you move around the room and can be turned right down. A bedside light is for reading. It switches without anything else, so one person can read while the other sleeps. A soft wash on a wall or the headboard gives the room depth without putting a lamp in anyone's eyes. A decorative piece, if there is one, sits on top of these, not instead of them."} />
+              <Para text={"Keep the colour warm and consistent with the rest of the house, so the corridor and the bedroom do not clash at night. The numbers to agree before ordering anything are in [Kelvin, CRI, and beam](/guides/colour-of-light)."} />
+            </Row>
+            <Row title={"Why should there be no downlight over the bed?"}>
+              <Para first text={"Because the bed is where people lie on their backs and look straight up. A downlight above the pillow is the one fitting in the house that will always be seen directly. Put the ceiling lights over the walkway and the wardrobe instead. Choose fittings with the lamp set back, so it stays hidden from most angles."} />
+              <Para text={"Why some downlights glare and others do not is explained in [why downlights glare](/guides/why-downlights-glare). How to set each downlight against the furniture, rather than in a grid, is in [the downlight placement guide](/guides/downlight-placement)."} />
+            </Row>
+            <Row title={"How should a bedroom false ceiling be lit?"}>
+              <Para first text={"Bedroom ceiling lighting design is the same three jobs as any false ceiling, placed around the bed. A cove gives the soft wash. Downlights mark the walkway and the wardrobe. A ceiling piece, if there is one, is the thing people notice. Each goes on its own circuit, so the room can be bright for getting ready and soft at night."} />
+              <Para text={"Start with the bed on the drawing, not a grid. Mark the pillow end, the wardrobe, the dressing mirror, and the path to the door and the bathroom. The downlights go over the walkway and in front of the wardrobe, never over the pillow. Keep them out of the fan's sweep. A spot in that path flickers as the blades pass."} />
+              <Para text={"A cove suits a bedroom well. It washes the ceiling with a calm glow, so the room needs fewer spots. Put the cove on its own dimmer, and it can carry a quiet evening by itself. Lie on the bed and look up. If you can see the dots of the strip, the lip is too shallow or the profile has no diffuser. A cove is not enough on its own, though. You still want the bedside lights for reading and light at the wardrobe."} />
+              <Para text={"The fan point and any ceiling piece go on the same drawing. The fan usually takes the centre. The ceiling piece goes over the foot of the bed or the open floor, and its anchor goes into the slab."} />
+              <Para text={"All of this is drawn before the gypsum or POP closes. The carpenter needs the lip height, the depth of the recess, and where the driver sits, with a way to reach it later. Once the boards are up, moving a downlight or changing a cove means cutting the ceiling."} />
+              <Para text={"There is a catch. A false ceiling lowers the room, and a deep fitting that hides its lamp needs more space above the board. Choose the fittings first, so the ceiling is only as deep as it has to be. The cove detail is in the [cove lighting guide](/guides/cove-lighting-kerala), and how the whole ceiling fits together is in [ceiling and lighting design](/guides/ceiling-and-lighting-design)."} />
+            </Row>
+            <Row title={"Can a bedroom have a chandelier and a ceiling fan?"}>
+              <Para first text={"Yes, if each has its own point. In Kerala the bedroom fan often runs all night for much of the year, so the fan usually takes the centre of the room. The chandelier or pendant goes elsewhere. Over the foot of the bed or the open floor is common. It should sit far enough away that the blades never reach it and the moving air does not set it swaying. The usual layouts are in [chandelier with a ceiling fan](/guides/chandelier-with-ceiling-fan)."} />
+              <Para text={"A low ceiling wants a short drop or a piece that sits close to the ceiling. Check the drop against the ceiling height with the [size calculator](/guides/chandelier-size-calculator) before choosing from a photograph."} />
+            </Row>
+            <Row title={"Where should reading lights and switches go?"}>
+              <Para first text={"At the bed. A wall light or a pendant on each side is the usual answer. Place it so the light falls on the page, not on the pillow next to it. Each side gets its own switch within reach of the bed. It also helps to be able to switch off the main room light from the bed."} />
+              <Para text={"Decide this while the walls are open. Moving a point after the plaster and paint are done is a much bigger job."} />
+              <figure style={{ marginTop: 24, marginBottom: 0 }}>
+                <div
+                  style={{
+                    position: "relative",
+                    aspectRatio: "4 / 3",
+                    borderRadius: 18,
+                    overflow: "hidden",
+                  }}
+                >
+                  <Image src={BODY_IMAGE} alt={BODY_ALT} fill sizes="(max-width: 760px) 100vw, 480px" />
+                </div>
+              </figure>
+            </Row>
+            <Row title={"How should the way to the bathroom be lit at night?"}>
+              <Para first text={"With a low light, not the main one. A small fitting near the floor along the path from the bed to the bathroom door does the job. So does a dim light just inside the bathroom. Either lets someone get up at night without waking the room or their own eyes."} />
+              <Para text={"This matters most in a bedroom for an elderly parent, where a missed step in the dark is the real risk. Put it on a switch by the bed, or on a sensor if you prefer, and keep it warm and dim."} />
+              <Para text={"A child's room follows the same rule with one addition: a dimmable general light. The room can then be bright for play and homework and almost dark at bedtime. Keep any fitting a child might reach or swing at out of the way, and fix it to the slab, not the false ceiling."} />
+            </Row>
+            <Row title={"How do I light a wardrobe and a dressing area?"}>
+              <Para first text={"From the front, not from above. A light over the middle of the room leaves the inside of a wardrobe in shadow. A mirror lit from above puts shadows under the eyes. A light inside the wardrobe that comes on with the door shows what is on the shelves. Light on either side of the dressing mirror shows colours as they are. Choose good colour rendering for the mirror. The numbers are in the [colour-of-light guide](/guides/colour-of-light) linked above."} />
+            </Row>
+            <Row title={"How does humidity affect bedroom lighting?"}>
+              <Para first text={"Bedrooms often have an attached bathroom, and in a Kerala monsoon that bathroom stays damp for months. Fittings near the bathroom door should be chosen for damp air. So should fittings in a bedroom that opens onto a balcony or a nalukettu courtyard. Metal finishes matter too. Untreated brass and iron mark near the coast. The [coastal guide](/guides/coastal-lighting-kerala) sets out what fails first, and [IP ratings](/guides/ip-rating-for-outdoor-lights) explains what the numbers on a bathroom fitting mean."} />
+              <Para text={"If you want a material that feels calmer than crystal in a bedroom, the [wooden chandelier guide](/guides/wooden-chandelier) and the [brass guide](/guides/brass-chandelier) cover what to ask for."} />
+            </Row>
+            <Row title={"Can a false ceiling hold a bedroom chandelier?"}>
+              <Para first text={"No. A bedroom piece can be lighter than a stair cascade and still be too heavy for gypsum or POP. POP carries no load. Gypsum on a GI frame takes only a light fitting of a few kilograms, at a framing intersection. A chandelier is anchored into the RCC slab above."} />
+              <Para text={"The fixing goes into the slab while the false ceiling is still open, and the cove and the spots are wired at the same time. If the ceiling is already finished, it can still be opened at the mounting point and made good, but that is extra work. The sequence is in the [false-ceiling guide](/guides/false-ceiling-chandelier-weight)."} />
+            </Row>
+            <Row title={"How do I keep a bedroom chandelier clean?"}>
+              <Para first text={"A fan running every night carries dust onto the piece, and crystal shows it most. Before buying, check that someone can reach the piece from a stable platform without leaning over the bed. The routine, with the power off at the breaker, is in [how to clean a crystal chandelier](/guides/how-to-clean-a-crystal-chandelier)."} />
+            </Row>
+            <Row title={"Should a bedroom light be ready-made or custom?"}>
+              <Para first text={"Buy ready if a ready piece suits the ceiling height and the space by the bed. Measure first, and compare the piece with your room, not with a photograph. Ready fittings are at [Celestial Lights, our sister store](https://www.celestiallights.in), at wholesale best rates, and we can match any quote."} />
+              <Para text={"A low ceiling, a vaulted roof, or a headboard the light should be built around is where a made piece earns its place. Send a picture and the measurements, and Elor makes the piece. A made piece takes longer than buying ready, usually 3 to 6 weeks. The process, with the timeline and what drives the cost, is on [custom chandeliers](/customisation)."} />
+              <Para text={"If the wiring is still open, start with the bed wall and the switch positions. [Book a lighting consultation](/consultation) and the bedroom is planned with the rest of the house. Design services are free*. The whole-house approach is in [home lighting design](/guides/home-lighting-design)."} />
+            </Row>
           </div>
         </div>
       </section>
@@ -336,23 +305,12 @@ export default function BedroomLightingDesignGuide() {
           </Reveal>
           <Reveal delay={0.06}>
             <ul className="check-list" style={{ marginTop: 28 }}>
-              <li>
-                <span className="tick">✓</span>
-                A bedside light, a sconce, or a bedroom pendant from the collection is at{" "}
-                <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>.
-              </li>
-              <li>
-                <span className="tick">✓</span>
-                A piece matched to a low ceiling, a vault, or the headboard is designed and made by Elor.
-              </li>
-              <li>
-                <span className="tick">✓</span>
-                Custom pieces are usually ready in 3 to 6 weeks. We install custom lights and give installation support for everything else. Warranty is up to 5 years.
-              </li>
-              <li>
-                <span className="tick">✓</span>
-                Kannur and Kozhikode are Celestial Lights stores. The Elor experience centre in Kochi is opening soon.
-              </li>
+              {shelfTicks.map((t) => (
+                <li key={t.slice(0, 28)}>
+                  <span className="tick">✓</span>
+                  {t}
+                </li>
+              ))}
             </ul>
           </Reveal>
           <Reveal delay={0.12}>
@@ -394,15 +352,7 @@ export default function BedroomLightingDesignGuide() {
                 <details className="faq-item" name="bedroom-lighting-design">
                   <summary>{f.q}</summary>
                   <p className="faq-a">
-                    {f.q === "Can the bedroom light be made for the room?" ? (
-                      <>
-                        Yes. A stock fitting comes from{" "}
-                        <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>
-                        . A piece made for the ceiling or the headboard is Elor, usually in 3 to 6 weeks. We install custom lights and give installation support for everything else.
-                      </>
-                    ) : (
-                      f.a
-                    )}
+                    <Rich text={f.a} />
                   </p>
                 </details>
               </Reveal>
