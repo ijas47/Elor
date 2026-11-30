@@ -85,12 +85,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "bedroom-lighting-design",
-    title: "Bedroom Lighting for Indian Homes (Kerala Tips)",
+    title: "Bedroom Lighting Design for Indian Homes",
     dek: "Nothing bright over the pillow. A reading light on its own switch, and a dimmable piece in the ceiling.",
     tag: "Technical",
     image: "/images/guides/bedroom-lighting-design/bedroom-dome-pendant.webp",
     imageAlt: "A bedroom with a black ribbed dome pendant lighting the desk beside the bed",
-    modified: "2026-11-19",
+    modified: "2026-11-30",
     related: ["how-to-clean-a-crystal-chandelier", "ip-rating-for-outdoor-lights", "ceiling-and-lighting-design"],
   },
   {
