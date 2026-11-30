@@ -66,6 +66,7 @@ const roomLinks = [
   { label: "Bedroom", href: "/guides/bedroom-lighting-design" },
   { label: "Bathroom", href: "/guides/bathroom-lighting-design" },
   { label: "Staircase", href: "/guides/staircase-lighting-design" },
+  { label: "Hallway", href: "/guides/hallway-lighting-design" },
   { label: "False ceiling", href: "/guides/ceiling-and-lighting-design" },
   { label: "Outdoor and balcony", href: "/guides/outdoor-balcony-lighting-kerala" },
 ];
@@ -77,6 +78,7 @@ const rooms = [
   "**Bedroom.** Keep the bright lamp out of sight of the pillow, and put the reading light on its own switch. See [bedroom lighting design](/guides/bedroom-lighting-design).",
   "**Bathroom.** Plan it before the tiling, light the mirror from the sides, and use a damp-rated fitting. See [bathroom lighting design](/guides/bathroom-lighting-design).",
   "**Staircase.** Light the treads and the void separately, and light each tread without glare. See [staircase lighting design](/guides/staircase-lighting-design).",
+  "**Hallway.** Light the walls, space the fittings along the passage, and switch from both ends. See [hallway lighting design](/guides/hallway-lighting-design).",
   "**False ceiling.** Put cove, spots and the decorative piece on separate circuits. See [ceiling and lighting design](/guides/ceiling-and-lighting-design).",
   "**Outdoor and balcony.** Light the seat and the steps, and plan the points before the plaster. See [outdoor and balcony lighting](/guides/outdoor-balcony-lighting-kerala).",
 ];
