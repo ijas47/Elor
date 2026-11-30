@@ -303,6 +303,16 @@ const entries: GuideEntry[] = [
     modified: "2026-11-20",
     related: ["colour-of-light", "how-a-lighting-plan-is-built", "home-lighting-design", "why-downlights-glare"],
   },
+  {
+    slug: "hallway-lighting-design",
+    title: "Hallway Lighting Design for Indian Homes",
+    dek: "Light the walls, space the fittings along the passage, and switch from both ends.",
+    tag: "Technical",
+    image: "/photos/lobby-wide.jpg",
+    imageAlt: "A lobby with lit wall panels, linear ceiling lights and a crystal ceiling piece over two curved sofas",
+    modified: "2026-11-30",
+    related: ["staircase-lighting-design", "bedroom-lighting-design", "downlight-placement", "home-lighting-design"],
+  },
 ];
 
 export interface Guide extends GuideEntry {
