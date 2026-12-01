@@ -338,7 +338,7 @@ export default function HomeLightingDesignGuide() {
                 "Fans run for much of the year, so every room's ceiling has to place the fan and the decorative light apart; see [chandelier with a ceiling fan](/guides/chandelier-with-ceiling-fan). Many Kerala houses have a double-height void by the stair or the living room, and the piece in it hangs from the top slab; see [staircase lighting](/guides/staircase-lighting-design).",
                 "The monsoon keeps bathrooms, verandas and courtyards damp for months, and the coast adds salt air. A nalukettu or a courtyard open to the sky treats its edges as outdoors, so the fittings there need a weather rating; see [IP rating for outdoor lights](/guides/ip-rating-for-outdoor-lights). Metal finishes near the sea need to be specified, not picked in a dry showroom; see the [coastal guide](/guides/coastal-lighting-kerala).",
                 "If you want a material that suits a traditional house, the [wooden chandelier](/guides/wooden-chandelier) and [brass chandelier](/guides/brass-chandelier) guides cover what to ask for.",
-                "To see lights in person in Kerala, the Celestial Lights stores in Kannur (Philips Building, 670005) and Kozhikode are open Monday to Saturday, 9:30 AM to 8:30 PM. The Elor experience centre in Kochi is opening soon.",
+                "To see lights in person in Kerala, the Celestial Lights store in Kannur (Philips Building, 670005) is open Monday to Saturday, 9:30 AM to 8:30 PM. The Kozhikode store and the Elor experience centre in Kochi are opening soon.",
               ]}
             />
             <Row
@@ -384,7 +384,7 @@ export default function HomeLightingDesignGuide() {
               </li>
               <li>
                 <span className="tick">✓</span>
-                Kannur and Kozhikode are Celestial Lights stores. The Elor experience centre in Kochi is opening soon.
+                Kannur is a Celestial Lights store. The Kozhikode store and the Elor experience centre in Kochi are opening soon.
               </li>
             </ul>
           </Reveal>

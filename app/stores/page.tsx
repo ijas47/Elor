@@ -10,9 +10,9 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 
 export const metadata: Metadata = {
-  title: "Our Stores · Kannur, Calicut, Kochi Soon",
+  title: "Our Stores · Kannur Open, Others Soon",
   description:
-    "See the range lit in Kannur and Calicut before you specify it. Celestial stores are open there. The Elor centre in Kochi is opening soon.",
+    "See the range lit in Kannur before you specify it. The Celestial store there is open. Calicut and Kochi are opening soon.",
   alternates: { canonical: "/stores" },
 };
 
@@ -61,9 +61,9 @@ export default function Stores() {
               </Reveal>
               <Reveal delay={0.12}>
                 <p className="lede" style={{ marginTop: 22 }}>
-                  Celestial has stores and experience centres in Kannur and Calicut.
-                  The Elor centre in Kochi is opening soon. Bring the drawing. Stand
-                  under the range in Kannur or Calicut, from basic fittings to the
+                  Celestial has a store and experience centre in Kannur.
+                  The Calicut and Kochi centres are opening soon. Bring the drawing. Stand
+                  under the range in Kannur, from basic fittings to the
                   pieces we make to order. Buying the lights?{" "}
                   <a href="https://www.celestiallights.in" target="_blank" rel="noopener noreferrer">Celestial Lights, our sister store</a>
                   {" "}can match any quote.

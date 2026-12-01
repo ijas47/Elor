@@ -17,7 +17,7 @@ export const site = {
   tagline: "Lighting plans, supply, and custom chandeliers. By Celestial Lights.",
   domain: "https://www.elorlighting.com",
   description:
-    "Elor Lighting is the lighting consultancy of Celestial Lights. We design lighting for sites anywhere in India and supply our own fittings. We install custom lights and give installation support for everything else. The plan is written in DIALux. Custom chandeliers are made in our factory. Experience centres and the office are in Kerala: Celestial Lights in Kannur and Calicut, which are open, and an Elor experience centre in Kochi that is opening soon. An online store for the range is being built.",
+    "Elor Lighting is the lighting consultancy of Celestial Lights. We design lighting for sites anywhere in India and supply our own fittings. We install custom lights and give installation support for everything else. The plan is written in DIALux. Custom chandeliers are made in our factory. The office and the open experience centre are in Kerala: Celestial Lights in Kannur, which is open. The Celestial Lights store in Calicut and the Elor experience centre in Kochi are opening soon. An online store for the range is being built.",
   /**
    * `description` above is the full entity description. It feeds Organization
    * schema and llms.txt, where length is fine. `metaDescription` is the SERP
@@ -25,7 +25,7 @@ export const site = {
    * location and its call to action before anyone read them.
    */
   metaDescription:
-    "Lighting design anywhere in India, with our own fittings. Custom lights installed by us. Centres in Kannur and Calicut. Kochi is opening soon.",
+    "Lighting design anywhere in India, with our own fittings. Custom lights installed by us. Centre in Kannur. Calicut and Kochi are opening soon.",
 
   email: brands.elor.email,
   hours: "Mon-Sat · 9:30 AM to 8:30 PM IST",
@@ -53,10 +53,11 @@ export const site = {
 } as const;
 
 /**
- * Celestial has two stores, Kannur and Calicut (Kozhikode), and an experience
- * centre at each. Those two are open. The Kochi store is Elor's upcoming
+ * Celestial has a store in Kannur, which is open, and a store in Calicut
+ * (Kozhikode) that is opening soon. The Kochi store is Elor's upcoming
  * experience centre, not a third Celestial store, and it is not open yet.
- * Do not call all three "Celestial stores", and do not present Kochi as open.
+ * Do not call all three "Celestial stores", and do not present Kochi or
+ * Kozhikode as open.
  *
  * Phones: the Elor (Kochi) centre carries the Elor number; the two Celestial
  * stores carry the Celestial line. Address parts are stored separately so the
@@ -125,7 +126,7 @@ export const stores = [
   store({
     city: "Kozhikode",
     brandId: "celestial",
-    kind: "Store and experience centre",
+    kind: "Opening soon",
     // Street address and PIN not confirmed yet. Leave empty rather than
     // publishing a placeholder; schema omits empty fields.
     street: "",
@@ -133,8 +134,7 @@ export const stores = [
     region: "Kerala",
     postalCode: "",
     address: "Kozhikode, Kerala",
-    hours: "Mon-Sat · 9:30 AM to 8:30 PM",
-    openingHours: "Mo-Sa 09:30-20:30",
+    hours: "Opening soon",
     maps: "https://maps.google.com/?q=Celestial+Lights+Kozhikode+Kerala",
     // No geo until the real store location is confirmed.
     geo: null,

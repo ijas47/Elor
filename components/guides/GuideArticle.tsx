@@ -208,7 +208,7 @@ export function GuideArticleView({ article }: { article: GuideArticle }) {
               </li>
               <li>
                 <span className="tick">✓</span>
-                Kannur and Kozhikode are Celestial Lights stores. The Elor experience centre in Kochi is opening soon.
+                Kannur is a Celestial Lights store. The Kozhikode store and the Elor experience centre in Kochi are opening soon.
               </li>
             </ul>
           </Reveal>

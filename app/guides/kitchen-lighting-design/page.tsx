@@ -93,7 +93,7 @@ const shelfTicks = [
   "A ready pendant that suits a standard island length is bought ready from Celestial Lights.",
   "A linear piece made to your island, or a finish matched to the kitchen, is Elor.",
   "Custom pieces are usually ready in 3 to 6 weeks. We install custom lights and give installation support for everything else. Warranty is up to 5 years.",
-  "Kannur and Kozhikode are Celestial Lights stores. The Elor experience centre in Kochi is opening soon.",
+  "Kannur is a Celestial Lights store. The Kozhikode store and the Elor experience centre in Kochi are opening soon.",
 ];
 
 const faqs = [

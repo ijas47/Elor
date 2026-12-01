@@ -249,7 +249,7 @@ export default function LivingRoomLightingDesignGuide() {
               <Para text={"The monsoon keeps homes damp for months. A living room beside a nalukettu courtyard open to the rain needs weather-rated fittings near the opening. Near the sea, salt air pits untreated brass, iron and mild steel, starting at the screws and joints. Crystal, glass, acrylic and marine-grade stainless hold up. Ask for the finish in writing. The [coastal lighting guide](/guides/coastal-lighting-kerala) sets out what fails first."} />
               <Para text={"Many Kerala halls run into the dining area. Give each end its own ceiling feature and decorative light."} />
               <Para text={"Kerala homes often have a sit-out opening off the living room. Light it as a room of its own, on a switch by the door, in the same warm white as inside. Its points go in before the plaster and the paving."} />
-              <Para text={"To see lights in person, the Celestial Lights stores in Kannur (Philips Building, 670005) and Kozhikode are open Monday to Saturday, 9:30 AM to 8:30 PM."} />
+              <Para text={"To see lights in person, the Celestial Lights store in Kannur (Philips Building, 670005) is open Monday to Saturday, 9:30 AM to 8:30 PM. The Kozhikode and Kochi centres are opening soon."} />
             </Row>
             <Row title={"Ready fittings or a custom piece?"}>
               <Para first text={"Most of a living room is lit with ready fittings. For those, [Celestial Lights, our sister store](https://www.celestiallights.in), sells at wholesale best rates, and we can match any quote."} />
