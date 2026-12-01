@@ -60,6 +60,7 @@ function Rich({ text }: { text: string }) {
 }
 
 const roomLinks = [
+  { label: "Living room", href: "/guides/living-room-lighting-design" },
   { label: "Living room chandelier", href: "/guides/chandelier-for-living-room" },
   { label: "Dining room", href: "/guides/dining-room-lighting-design" },
   { label: "Kitchen", href: "/guides/kitchen-lighting-design" },
@@ -72,7 +73,7 @@ const roomLinks = [
 ];
 
 const rooms = [
-  "**Living room.** Size the chandelier to the seating and keep it clear of the fan. See [chandelier for a living room](/guides/chandelier-for-living-room).",
+  "**Living room.** Size the chandelier to the seating and keep it clear of the fan. See [chandelier for a living room](/guides/chandelier-for-living-room). The whole room plan is in [living room lighting design](/guides/living-room-lighting-design).",
   "**Dining room.** Centre the light on the table, hang it 75 to 90 cm above the top, and give it its own switch. See [dining room lighting design](/guides/dining-room-lighting-design).",
   "**Kitchen.** Give the worktop its own light on its own circuit, so you do not cook in your own shadow. Switch any island pendant apart. See [kitchen lighting design](/guides/kitchen-lighting-design).",
   "**Bedroom.** Keep the bright lamp out of sight of the pillow, and put the reading light on its own switch. See [bedroom lighting design](/guides/bedroom-lighting-design).",
