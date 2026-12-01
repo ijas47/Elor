@@ -313,6 +313,16 @@ const entries: GuideEntry[] = [
     modified: "2026-11-30",
     related: ["staircase-lighting-design", "bedroom-lighting-design", "downlight-placement", "home-lighting-design"],
   },
+  {
+    slug: "living-room-lighting-design",
+    title: "Living Room Lighting Design for Indian Homes",
+    dek: "Draw the seating and the fan first, then plan the cove, spots and one decorative piece on separate switches.",
+    tag: "Technical",
+    image: "/images/guides/how-a-lighting-plan-is-built/layered-living-room-lighting.webp",
+    imageAlt: "A city-apartment living room with a hidden ceiling cove, recessed downlights, a pendant over the coffee table, and a wash on a stone wall",
+    modified: "2026-12-01",
+    related: ["chandelier-for-living-room", "ceiling-and-lighting-design", "cove-lighting-kerala", "home-lighting-design"],
+  },
 ];
 
 export interface Guide extends GuideEntry {

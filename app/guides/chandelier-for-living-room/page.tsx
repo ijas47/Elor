@@ -331,6 +331,8 @@ export default function LivingRoomChandelierGuide() {
                   people notice, but it is rarely the light anyone wants for
                   a quiet evening with the fan on and the television running.
                   Lamps beside the sofa and a soft cove carry most evenings.
+                  How the cove, spots and switches fit the whole room is in{" "}
+                  <Link href="/guides/living-room-lighting-design">living room lighting design</Link>.
                   The chandelier comes on when guests arrive, for a function,
                   or for an occasion such as Onam or a wedding visit. Choose
                   a warm colour of light so it flatters skin and wood; the{" "}
