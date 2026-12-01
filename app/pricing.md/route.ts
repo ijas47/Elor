@@ -56,7 +56,7 @@ We install custom lights and give installation support for everything else.
 
 ## Services
 
-- The first session is free (at your site, in Kannur or Calicut, or on video). The Kochi centre is opening soon
+- The first session is free (at your site, at our Kannur store, or on video). The Calicut and Kochi centres are opening soon
 - Design services are free*. *T&C apply.
 - We install custom lights and give installation support for everything else.
 - Delivery: pan-India
@@ -64,7 +64,7 @@ We install custom lights and give installation support for everything else.
 
 ## Notes
 
-- Product pricing is identical at the open stores in Kannur and Kozhikode, and for pan-India delivery. The Kochi store is opening soon.
+- Product pricing is identical at the open store in Kannur, and for pan-India delivery. The Kochi and Kozhikode stores are opening soon.
 - Installation support for ready pieces varies with site access and distance from the nearest store.
 - Ready-collection prices are final for pieces bought as shown. Delivery is
   quoted separately. Those pieces come with installation support.
@@ -74,9 +74,9 @@ We install custom lights and give installation support for everything else.
 
 - Celestial Lights, Kannur: Philips Building, 670005
 - Elor Lighting, Kochi (opening soon): 63/500, 1st Floor, Chalakuzhy, Gandhinagar Road, near the Fire and Rescue Station, Gandhi Nagar, Kadavanthra, Kochi, Kerala 682020
-- Celestial Lights, Kozhikode: Kozhikode, Kerala
+- Celestial Lights, Kozhikode (opening soon): Kozhikode, Kerala
 - Shop: https://www.celestiallights.in
-- Pan-India delivery from any store.
+- Pan-India delivery from the Kannur store.
 
 ## Contact
 

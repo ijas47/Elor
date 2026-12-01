@@ -9,7 +9,7 @@ import { ConsultForm } from "@/components/sections/ConsultForm";
 import { Icon, type IconName } from "@/components/ui/Icon";
 
 const DESC =
-  "Book a lighting design consultation with Elor. Your first session is free, at your site, in Kannur or Calicut, or over video. Design services are free*.";
+  "Book a lighting design consultation with Elor. Your first session is free, at your site, at our Kannur store, or over video. Design services are free*.";
 
 export const metadata: Metadata = {
   title: "Lighting Design Consultation",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 const faqs = [
   // Also serialized into FAQPage schema below. Keep questions/answers in sync
   // with what's actually asked on the page.
-  { q: "Is the consultation really free?", a: "Yes. The first session, at your site, at an experience centre in Kannur or Calicut, or over video, is free and carries no obligation. You only pay if you choose to go ahead. The Kochi centre is opening soon." },
+  { q: "Is the consultation really free?", a: "Yes. The first session, at your site, at our Kannur store, or over video, is free and carries no obligation. You only pay if you choose to go ahead. The Calicut and Kochi centres are opening soon." },
   { q: "Do I have to buy everything from you?", a: "No. When the lights are ours, one team owns quality, pricing and the warranty. We install custom lights and give installation support for everything else." },
   { q: "Can you work with my architect or interior designer?", a: "Absolutely. We work alongside architects and designers constantly, reading drawings, improving them, and coordinating on site so the scheme lands the way it was designed." },
   { q: "Do you install the lights?", a: "We install custom lights and give installation support for everything else." },
@@ -97,8 +97,8 @@ export default async function Consultation({
           </Reveal>
           <Reveal delay={0.12}>
             <p className="lede">
-              Book it at your site, in Kannur or Calicut, or on video. The
-              Kochi centre is opening soon. You pay only if you ask us to go
+              Book it at your site, at our Kannur store, or on video. The
+              Calicut and Kochi centres are opening soon. You pay only if you ask us to go
               ahead. We install custom lights and give installation support
               for everything else. You can also <a href="/lighting-designer">work with a lighting designer</a> on the whole job.
             </p>
@@ -111,7 +111,7 @@ export default async function Consultation({
         <div className="wrap">
           <Stagger className="journey">
             {[
-              { h: "Consult", p: "Free first session at your site, in a store, or on video. We listen before we recommend." },
+              { h: "Consult", p: "Free first session at your site, at the Kannur store, or on video. We listen before we recommend." },
               { h: "Design", p: "A fixture-by-fixture plan: positions, colour temperature, dimming zones and a transparent estimate." },
               { h: "Supply", p: <>From our own range, see it glowing in-store before you commit. Delivered pan-India. Ready fittings are at{" "}
                 <a href="https://www.celestiallights.in" target="_blank" rel="noopener noreferrer">Celestial Lights, our sister store</a>

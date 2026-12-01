@@ -262,7 +262,7 @@ export default function HallwayLightingDesignGuide() {
               <Para first text={"Most hallways only need ready fittings, which you can buy from [Celestial Lights, our sister store](https://www.celestiallights.in), at wholesale best rates. We can match any quote."} />
               <Para text={"A foyer is where a custom piece can earn its place, if the space has the height or a shape no ready piece fits. Send a photo, a render or a sketch, and Elor designs and makes the piece to the space. A made piece takes longer than buying ready, so order it early. How custom work runs is on [custom chandeliers](/customisation)."} />
               <Para text={"If the wiring and ceiling are still open, plan the passages with the rooms. [Book a lighting consultation](/consultation) and the hallway is drawn with the rest of the house. Design services are free*. The whole-house plan is in the [home lighting design guide](/guides/home-lighting-design)."} />
-              <Para text={"Kannur and Kozhikode are Celestial Lights stores, open Monday to Saturday, 9:30 AM to 8:30 PM. The Elor experience centre in Kochi is opening soon."} />
+              <Para text={"Kannur is a Celestial Lights store, open Monday to Saturday, 9:30 AM to 8:30 PM. The Kozhikode store and the Elor experience centre in Kochi are opening soon."} />
             </Row>
           </div>
         </div>

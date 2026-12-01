@@ -444,9 +444,9 @@ export default function ColourOfLightGuide() {
           <Reveal delay={0.1}>
             <p className="lede" style={{ margin: "16px auto 0" }}>
               Wood, fabric, or a photo of the room is enough. The Kannur
-              and Kozhikode centres have the range lit, so the Kelvin is
-              something you see rather than take on trust. The Kochi centre
-              is opening soon.
+              store has the range lit, so the Kelvin is
+              something you see rather than take on trust. The Kozhikode and Kochi centres
+              are opening soon.
             </p>
           </Reveal>
           <Reveal delay={0.12}>

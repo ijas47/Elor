@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     q: "Do you only serve Kannur, or the wider district?",
-    a: "The Kannur store serves the whole district and nearby towns for consultation and installation support. We install custom lights and give installation support for everything else. We deliver pan-India from the Kannur and Kozhikode stores, and by phone or online order. The Kochi store is opening soon.",
+    a: "The Kannur store serves the whole district and nearby towns for consultation and installation support. We install custom lights and give installation support for everything else. We deliver pan-India from the Kannur store, and by phone or online order. The Kochi and Kozhikode stores are opening soon.",
   },
   {
     q: "How long does a custom piece take from the Kannur store?",
@@ -287,15 +287,15 @@ export default function KannurStorePage() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="lede" style={{ marginTop: 16 }}>
-              Not in Kannur? Visit the{" "}
+              Not in Kannur? The{" "}
               <Link href="/stores/kozhikode" style={{ color: "var(--gold)" }}>
                 Kozhikode store
               </Link>
-              , see the{" "}
+              {" "}and the{" "}
               <Link href="/stores/kochi" style={{ color: "var(--gold)" }}>
                 Kochi page
               </Link>
-              {" "}(opening soon), or{" "}
+              {" "}are both opening soon, or{" "}
               <Link href="/consultation" style={{ color: "var(--gold)" }}>
                 book a remote consultation
               </Link>

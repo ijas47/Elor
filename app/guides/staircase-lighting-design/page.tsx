@@ -92,7 +92,7 @@ const shelfTicks = [
   "A ready piece that fits the void is bought ready.",
   "A void with an odd width, a turn, or a finish that has to match the joinery is made by Elor.",
   "Custom pieces are usually ready in 3 to 6 weeks. We install custom lights and give installation support for everything else. Warranty is up to 5 years.",
-  "Kannur and Kozhikode are Celestial Lights stores. The Elor experience centre in Kochi is opening soon.",
+  "Kannur is a Celestial Lights store. The Kozhikode store and the Elor experience centre in Kochi are opening soon.",
 ];
 
 const faqs = [

@@ -8,7 +8,7 @@ import { MagneticButton } from "@/components/motion/MagneticButton";
 const TITLE = "Lighting Design and Installation Across India";
 const META_TITLE = "Lighting Design Across India";
 const DESC =
-  "Elor designs lighting for any site in India, with our own fittings. Centres in Kannur and Calicut are open. Kochi is opening soon.";
+  "Elor designs lighting for any site in India, with our own fittings. The Kannur centre is open. Calicut and Kochi are opening soon.";
 const PATH = "/india";
 
 export const metadata: Metadata = {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 const steps = [
   {
     h: "The plan starts wherever the drawings are",
-    p: "Send the floor plan, the ceiling section, and a photo of the site or a reference light. A video call covers the same first consultation you would have in Kannur or Kozhikode. The scheme is modelled before the ceiling closes, including positions, circuits, colour, and the custom piece if the room needs one.",
+    p: "Send the floor plan, the ceiling section, and a photo of the site or a reference light. A video call covers the same first consultation you would have at our Kannur store. The scheme is modelled before the ceiling closes, including positions, circuits, colour, and the custom piece if the room needs one.",
   },
   {
     h: "The fittings are ours",
@@ -35,11 +35,11 @@ const steps = [
 const faqs = [
   {
     q: "Do you have an office in my city?",
-    a: "The office and the open experience centres are in Kerala: Celestial Lights in Kannur and Calicut. The Elor Lighting centre in Kochi is opening soon. We do not keep a showroom in other cities. We design for the site wherever it is. We install custom lights and give installation support for everything else.",
+    a: "The office and the open experience centre are in Kerala: Celestial Lights in Kannur. The Celestial Lights store in Calicut and the Elor Lighting centre in Kochi are opening soon. We do not keep a showroom in other cities. We design for the site wherever it is. We install custom lights and give installation support for everything else.",
   },
   {
     q: "Can the whole project be done without a visit to Kerala?",
-    a: "The design can. Drawings, a video call, and a reference photo are enough to quote and to draw the plan. Installation needs the site. Seeing the range in person means a visit to Kannur or Calicut, or a video walk-through of the same floor. The Kochi centre is opening soon.",
+    a: "The design can. Drawings, a video call, and a reference photo are enough to quote and to draw the plan. Installation needs the site. Seeing the range in person means a visit to Kannur, or a video walk-through of the same floor. The Calicut and Kochi centres are opening soon.",
   },
   {
     q: "Who supplies the lights?",
@@ -101,8 +101,8 @@ export default function IndiaPage() {
             <p className="lede" style={{ marginTop: 22 }}>
               Elor writes the lighting plan for a house, a hotel, or a shop
               anywhere in India, and supplies the fittings we make.
-              We install custom lights and give installation support for everything else. Kannur and Calicut are Celestial
-              Lights experience centres, and they are open. The Elor centre in Kochi is opening soon. There is no fourth
+              We install custom lights and give installation support for everything else. Kannur is a Celestial
+              Lights experience centre, and it is open. The Calicut and Kochi centres are opening soon. There is no fourth
               showroom pretending to be local.
             </p>
           </Reveal>
@@ -135,7 +135,7 @@ export default function IndiaPage() {
             <ul className="check-list" style={{ marginTop: 28 }}>
               <li><span className="tick">✓</span>The plan, the quotation, and the factory piece can be settled from anywhere.</li>
               <li><span className="tick">✓</span>We install custom lights and give installation support for everything else.</li>
-              <li><span className="tick">✓</span>Seeing the range under real light means Kannur or Calicut, or a video from that floor. Kochi is opening soon.</li>
+              <li><span className="tick">✓</span>Seeing the range under real light means Kannur, or a video from that floor. Calicut and Kochi are opening soon.</li>
               <li><span className="tick">✓</span>Buying the lights from another state? <a href="https://www.celestiallights.in" target="_blank" rel="noopener noreferrer">Celestial Lights, our sister store</a>, can match any quote.</li>
               <li><span className="tick">✓</span>Architects specifying from another city use the same trade path as a Kerala studio. The notes are on the <a href="/for/architects-and-designers">architect page</a>.</li>
               <li><span className="tick">✓</span>Looking to hire a designer for the whole job? See our <a href="/lighting-designer">lighting designer</a> page.</li>

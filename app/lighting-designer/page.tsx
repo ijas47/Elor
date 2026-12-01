@@ -11,7 +11,7 @@ import { MagneticButton } from "@/components/motion/MagneticButton";
 const TITLE = "Lighting Designer for Homes Across India";
 const H1 = "Lighting designer for homes, hotels and shops across India";
 const DESC =
-  "Lighting designer for any site in India. Elor plans each light before the ceiling closes, on video or in Kannur and Calicut. Design services are free*.";
+  "Lighting designer for any site in India. Elor plans each light before the ceiling closes, on video or in Kannur. Design services are free*.";
 const PATH = "/lighting-designer";
 const CELESTIAL = "https://www.celestiallights.in";
 const HERO_IMAGE = "/photos/living-room.jpg";
@@ -55,7 +55,7 @@ const serviceSchema = {
   serviceType: "Lighting design",
   url: `${site.domain}${PATH}`,
   description:
-    "Elor is a lighting design studio that writes the lighting plan for homes, hotels and shops anywhere in India, starting on a video call or at centres in Kannur and Calicut, and makes the custom pieces the plan needs.",
+    "Elor is a lighting design studio that writes the lighting plan for homes, hotels and shops anywhere in India, starting on a video call or at the Kannur store, and makes the custom pieces the plan needs.",
   provider: { "@type": "Organization", name: site.name, url: site.domain },
   areaServed: { "@type": "Country", name: "India" },
 };
@@ -84,7 +84,7 @@ export default function LightingDesignerPage() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="lede" style={{ marginTop: 22 }}>
-              Elor is a lighting design studio. As your lighting designer, we write the lighting plan for a home, a hotel or a shop anywhere in India. It can start on a video call or at our centres in Kannur and Calicut (Kochi is opening soon). We also make the custom pieces the plan needs. To start, book a consultation or send us a WhatsApp.
+              Elor is a lighting design studio. As your lighting designer, we write the lighting plan for a home, a hotel or a shop anywhere in India. It can start on a video call or at our Kannur store (Calicut and Kochi are opening soon). We also make the custom pieces the plan needs. To start, book a consultation or send us a WhatsApp.
             </p>
           </Reveal>
           <Reveal delay={0.18}>
@@ -160,10 +160,10 @@ export default function LightingDesignerPage() {
               <h2>Can you work with me anywhere in India?</h2>
               <div>
                 <p>
-                  Yes. Our office and centres are in Kerala. We design for any site in India. Send the floor plan, the ceiling section, and a photo of the site or a light you like. A video call covers the same first consultation you would get in Kannur or Calicut.
+                  Yes. Our office and centres are in Kerala. We design for any site in India. Send the floor plan, the ceiling section, and a photo of the site or a light you like. A video call covers the same first consultation you would get at our Kannur store.
                 </p>
                 <p style={{ marginTop: 16 }}>
-                  One honest limit: we do not keep a showroom in other cities. To see the range under real light, you visit Kannur or Calicut, or we walk you through it on video. More on our{" "}
+                  One honest limit: we do not keep a showroom in other cities. To see the range under real light, you visit Kannur, or we walk you through it on video. More on our{" "}
                   <Link href="/india" style={{ color: "var(--gold)" }}>across India page</Link>.
                 </p>
               </div>
@@ -211,14 +211,14 @@ export default function LightingDesignerPage() {
             <div className="register-row">
               <h2>Where can I visit you?</h2>
               <div>
-                <p>Our Celestial Lights centres in Kannur and Calicut are open. Bring your drawings and see the lights lit.</p>
+                <p>The Celestial Lights centre in Kannur is open. Bring your drawings and see the lights lit. The Kozhikode and Kochi centres are opening soon.</p>
                 <ul className="check-list" style={{ marginTop: 12 }}>
-                  <li><span className="tick">✓</span><span><strong>Kannur:</strong> Celestial Lights, Philips Building, Kannur, Kerala 670005</span></li>
-                  <li><span className="tick">✓</span><span><strong>Kozhikode (Calicut):</strong> Celestial Lights, Kozhikode, Kerala</span></li>
+                  <li><span className="tick">✓</span><span><strong>Kannur:</strong> Celestial Lights, Philips Building, Kannur, Kerala 670005. Open Mon-Sat, 9:30 AM to 8:30 PM IST</span></li>
+                  <li><span className="tick">✓</span><span><strong>Kozhikode (Calicut):</strong> Celestial Lights, opening soon</span></li>
                   <li><span className="tick">✓</span><span><strong>Kochi:</strong> Elor Lighting centre, opening soon</span></li>
                 </ul>
                 <p style={{ marginTop: 16 }}>
-                  Hours: Mon-Sat 9:30 AM to 8:30 PM IST. Full details are on{" "}
+                  Full details are on{" "}
                   <Link href="/stores" style={{ color: "var(--gold)" }}>our stores page</Link>.
                 </p>
               </div>

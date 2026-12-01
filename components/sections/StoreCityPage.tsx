@@ -207,7 +207,7 @@ export function StoreCityPage({ city }: { city: StoreCity }) {
               two and from the estate index, so no store page is a dead end. */}
           <Reveal delay={0.18}>
             <p className="fine" style={{ marginTop: 34 }}>
-              Not in {city}? Visit the{" "}
+              Not in {city}? Other locations: the{" "}
               {others.map((s, i) => (
                 <span key={s.city}>
                   <Link href={`/stores/${s.city.toLowerCase()}`}>

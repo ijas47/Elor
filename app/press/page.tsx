@@ -21,10 +21,10 @@ const facts = [
   { k: "Founded", v: "Elor Lighting / Celestial Lights, Kerala, India" },
   { k: "Sister store", v: <>
       <a href="https://www.celestiallights.in" target="_blank" rel="noopener noreferrer">Celestial Lights, our sister store</a>
-      , runs the open stores in Kannur and Calicut.
+      , runs the open store in Kannur. The Calicut store is opening soon.
     </> },
   { k: "What we do", v: "Lighting plans for architects and owners who are building, supply from basic to luxury, and custom chandeliers made in our factory" },
-  { k: "Locations", v: "Celestial stores and experience centres in Kannur and Calicut, which are open. The Elor experience centre in Kochi is opening soon." },
+  { k: "Locations", v: "Celestial store and experience centre in Kannur, which is open. The Calicut and Kochi centres are opening soon." },
   { k: "Coverage", v: "Pan-India delivery. We install custom lights and give installation support for everything else." },
   { k: "Warranty", v: "Up to 5 years on fabricated pieces" },
 ];
