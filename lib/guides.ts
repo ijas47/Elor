@@ -255,12 +255,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "track-lighting",
-    title: "Track and Magnetic Track Lighting for a Home",
+    title: "Track Lighting for Indian Homes: Types and Uses",
     dek: "Use track for an aimed wall or a room that will change, and plan the feed before the ceiling closes.",
     tag: "Technical",
     image: "/images/guides/track-lighting/ceiling-track-lighting-dining-room.webp",
     imageAlt: "A slim black ceiling track with adjustable heads aimed at a laterite wall and a teak dining table",
-    modified: "2026-11-19",
+    modified: "2026-12-03",
     related: ["ceiling-and-lighting-design", "downlight-placement", "why-downlights-glare"],
   },
   {
