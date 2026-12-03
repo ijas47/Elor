@@ -240,7 +240,7 @@ const entries: GuideEntry[] = [
     tag: "Technical",
     image: "/images/guides/cove-lighting-kerala/kerala-living-room-cove-lighting.webp",
     imageAlt: "A living room with laterite walls, teak seating, and warm cove light washing a tray ceiling",
-    modified: "2026-11-19",
+    modified: "2026-12-03",
     related: ["ceiling-and-lighting-design", "false-ceiling-chandelier-weight", "colour-of-light"],
   },
   {
