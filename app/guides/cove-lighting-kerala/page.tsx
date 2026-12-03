@@ -12,7 +12,7 @@ import { RelatedGuides } from "@/components/ui/RelatedGuides";
 const TITLE = "Cove Lighting for Indian Homes (Kerala Tips)";
 const CRUMB = "Cove Lighting for Indian Homes (Kerala Tips)";
 const DESC =
-  "Cove lighting for Indian ceilings (Kerala tips): draw it before gypsum or POP closes, hide the strip behind a lip or profile, and put it on its own dimmer.";
+  "What is cove lighting, which type suits your room, how to get it without a false ceiling, and what you can DIY. Plan the lip before the ceiling closes.";
 const PATH = "/guides/cove-lighting-kerala";
 const CELESTIAL = "https://www.celestiallights.in";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
@@ -39,12 +39,16 @@ const faqs = [
   { q: "Can a cove replace downlights?", a: "No. A cove gives a soft wash on the ceiling. It is not enough on its own for tasks, for a dining table, or for a dark corner. You still need spots or a hanging piece where the work happens, each on its own switch." },
   { q: "When does the carpenter need the drawing?", a: "Before the gypsum or POP closes. The drawing should show the lip height, the depth of the recess, the corners, and where the driver sits, while the ceiling is still open." },
   { q: "Can I add a cove after the ceiling is finished?", a: "Sometimes, but it usually means opening the ceiling at the edge and making that good again. It is cleaner to draw the cove before the ceiling closes." },
+  { q: "What is the difference between cove and profile lighting?", a: "A cove is the recess or ledge that hides the light. A profile is the aluminium channel that holds the strip, often with a diffuser. A profile can also be fixed on a surface with no cove at all." },
+  { q: "Can I add cove lighting to a room with no false ceiling?", a: "Yes. Use a wall-mounted ledge or pelmet, a surface profile where the wall meets the ceiling, or a strip on top of tall cabinets. Each still needs a lip or a diffuser to hide the strip, and a neat feed." },
 ];
 
 const faqBodies = [
   <>No. A cove gives a soft wash on the ceiling. It is not enough on its own for tasks, for a dining table, or for a dark corner. You still need spots or a hanging piece where the work happens, each on its own switch.</>,
   <>Before the gypsum or POP closes. The drawing should show the lip height, the depth of the recess, the corners, and where the driver sits, while the ceiling is still open.</>,
   <>Sometimes, but it usually means opening the ceiling at the edge and making that good again. It is cleaner to draw the cove before the ceiling closes.</>,
+  <>A cove is the recess or ledge that hides the light. A profile is the aluminium channel that holds the strip, often with a diffuser. A profile can also be fixed on a surface with no cove at all.</>,
+  <>Yes. Use a wall-mounted ledge or pelmet, a surface profile where the wall meets the ceiling, or a strip on top of tall cabinets. Each still needs a lip or a diffuser to hide the strip, and a neat feed.</>,
 ];
 
 const articleSchema = {
@@ -104,7 +108,10 @@ export default function CoveLightingGuide() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="lede" style={{ marginTop: 22 }}>
-              Cove lighting is a hidden strip that washes the ceiling. Draw the recess, the lip, and the driver while the gypsum or POP is still open. If you can see the strip from the sofa, the lip is too shallow or the profile has no diffuser. Elor plans the ceiling. Design services are free*. *T&C apply.
+              Cove lighting is a hidden strip that washes the ceiling or a wall with a soft glow. You can get it without a false ceiling, using a ledge, a pelmet or a surface profile. A small plug-in strip is a fair DIY job. Anything wired into the mains is the electrician's job.
+            </p>
+            <p className="lede" style={{ marginTop: 16 }}>
+              Draw the recess, the lip, and the driver while the gypsum or POP is still open. If you can see the strip from the sofa, the lip is too shallow or the profile has no diffuser. Elor plans the ceiling. Design services are free*.
             </p>
           </Reveal>
         </div>
@@ -147,11 +154,28 @@ export default function CoveLightingGuide() {
         <div className="wrap">
           <div className="register">
             <div className="register-row">
-              <h2>What a cove is, and what a profile is</h2>
+              <h2>What is cove lighting?</h2>
               <div>
-                <p>A cove is a recess in the false ceiling, usually at the edge or in a tray, that hides a strip of light and washes the ceiling above it. The light is meant to be seen as a glow, not as a row of dots.</p>
+                <p>Cove lighting is light hidden in a ledge or a recess and aimed at the ceiling or a wall. You see a glow on the surface, not the strip that makes it. The light bounces back soft, so it rarely glares. It is a mood and background light. It makes a ceiling look higher and a room feel calmer in the evening, but it is not the light you read or cook by.</p>
+                <h3 style={{ marginTop: 24 }}>What a cove is, and what a profile is</h3>
+                <p style={{ marginTop: 16 }}>A cove is a recess in the false ceiling, usually at the edge or in a tray, that hides a strip of light and washes the ceiling above it. The light is meant to be seen as a glow, not as a row of dots.</p>
                 <p style={{ marginTop: 16 }}>A profile is the aluminium channel that holds the strip, often with a diffuser in front of it. The diffuser spreads the light so the individual lamps do not show. A cove and a profile often work together: the recess hides the hardware, and the profile keeps the strip straight and even.</p>
                 <p style={{ marginTop: 16 }}>This is not the same job as a downlight or a chandelier. Those light the room or the table. A cove lights the ceiling.</p>
+              </div>
+            </div>
+            <div className="register-row">
+              <h2>What are the types of cove lighting?</h2>
+              <div>
+                <p>The types of cove lighting differ by where the strip hides and which surface it lights. Five are common in Indian homes:</p>
+                <ul className="check-list" style={{ marginTop: 16 }}>
+                  <li><span className="tick">✓</span><span><strong>Ceiling-edge (perimeter) cove.</strong> A recess runs along the edge of the false ceiling and lights the ceiling band above it.</span></li>
+                  <li><span className="tick">✓</span><span><strong>Tray or raised-ceiling cove.</strong> The centre of the ceiling steps up, and the strip hides in the step. The raised panel glows, which makes the room feel taller.</span></li>
+                  <li><span className="tick">✓</span><span><strong>Wall cove or wall wash.</strong> The strip is aimed down or up a wall instead of at the ceiling. It suits a textured or laterite wall.</span></li>
+                  <li><span className="tick">✓</span><span><strong>Floating ceiling or pelmet cove.</strong> A panel or a pelmet stands a little away from the wall or ceiling, and light spills out around its edge.</span></li>
+                  <li><span className="tick">✓</span><span><strong>Cove inside furniture.</strong> A strip on top of a wardrobe, behind a headboard, or behind a TV unit. It is the easiest cove to add late, since it needs no ceiling work.</span></li>
+                </ul>
+                <p style={{ marginTop: 16 }}>The strip itself comes in two common forms. One is a strip set in an aluminium profile with a diffuser in front. The other is a COB-style strip, which gives a continuous line of light with no visible dots.</p>
+                <p style={{ marginTop: 16 }}>A cove is only one part of a ceiling. For downlights, spots and the decorative piece, see <Link href="/guides/ceiling-and-lighting-design" style={{ color: "var(--gold)" }}>ceiling and lighting design</Link>. For how a cove fits each room, see <Link href="/guides/living-room-lighting-design" style={{ color: "var(--gold)" }}>living room lighting design</Link> and <Link href="/guides/bedroom-lighting-design" style={{ color: "var(--gold)" }}>bedroom lighting design</Link>.</p>
               </div>
             </div>
             <div className="register-row">
@@ -201,16 +225,53 @@ export default function CoveLightingGuide() {
               </div>
             </div>
             <div className="register-row">
+              <h2>Can you have cove lighting without a false ceiling?</h2>
+              <div>
+                <p>Yes. Cove lighting without a false ceiling is common in flats. You build a small hiding place for the strip instead of a recess, in one of three ways:</p>
+                <ul className="check-list" style={{ marginTop: 16 }}>
+                  <li><span className="tick">✓</span><span><strong>A wall-mounted ledge or pelmet near the ceiling.</strong> A narrow shelf or box runs along the wall a little below the ceiling. The strip sits on top and washes the ceiling. It looks close to a real cove, but the ledge shows and collects dust.</span></li>
+                  <li><span className="tick">✓</span><span><strong>A surface profile at the wall and ceiling joint.</strong> A slim profile with a diffuser is fixed where the wall meets the ceiling. It gives a clean line of light. The drawback is that you see the profile, so it reads as a lit line, not a hidden glow.</span></li>
+                  <li><span className="tick">✓</span><span><strong>Light on top of tall cabinets.</strong> A strip on top of a wardrobe or a kitchen cabinet that stops short of the ceiling. It only works where the cabinets run, and dust on top shows in the light.</span></li>
+                </ul>
+                <p style={{ marginTop: 16 }}>Two rules still apply. The ledge or cabinet needs a lip, or a profile with a diffuser, so the strip is hidden from the sofa or the bed. And the feed still has to reach it neatly. Plan where the socket or point goes before the wall is painted.</p>
+              </div>
+            </div>
+            <div className="register-row">
+              <h2>Can you do cove lighting yourself?</h2>
+              <div>
+                <p>DIY cove lighting is fine for a small, ready-made setup.</p>
+                <p style={{ marginTop: 16 }}><strong>A fair DIY job:</strong></p>
+                <ul className="check-list" style={{ marginTop: 8 }}>
+                  <li><span className="tick">✓</span>a ready plug-in or low-voltage strip, set into a profile, on an existing ledge, pelmet or cabinet top</li>
+                </ul>
+                <p style={{ marginTop: 16 }}><strong>The electrician's job:</strong></p>
+                <ul className="check-list" style={{ marginTop: 8 }}>
+                  <li><span className="tick">✓</span>anything wired into the mains</li>
+                  <li><span className="tick">✓</span>a driver fitted inside the ceiling</li>
+                  <li><span className="tick">✓</span>a new recess or ledge cut into a finished ceiling</li>
+                </ul>
+                <p style={{ marginTop: 16 }}>This guide does not give wiring steps. If the strip needs a new point, a switch or a driver in the ceiling, call a licensed electrician.</p>
+                <p style={{ marginTop: 16 }}>Most DIY coves that look wrong have one of these problems:</p>
+                <ul className="check-list" style={{ marginTop: 16 }}>
+                  <li><span className="tick">✓</span><span><strong>The strip shows from the seat.</strong> The lip is too low, or there is no lip at all.</span></li>
+                  <li><span className="tick">✓</span><span><strong>Dots show on the wall or ceiling.</strong> There is no diffuser, or the strip is too close to the surface it lights.</span></li>
+                  <li><span className="tick">✓</span><span><strong>The driver has no access.</strong> It is pushed into a ledge or a cabinet top where no one can reach it later.</span></li>
+                  <li><span className="tick">✓</span><span><strong>Mixed colours of light.</strong> A cool white strip next to warm white spots makes the room look patchy. See <Link href="/guides/colour-of-light" style={{ color: "var(--gold)" }}>colour of light</Link>.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div className="register-row">
               <h2>POP, gypsum, and damp rooms</h2>
               <div>
                 <p>A cove is a finish detail in the ceiling, not a structure. It does not change the rule that a chandelier is fixed to the slab, not to the gypsum or the POP.</p>
-                <p style={{ marginTop: 16 }}>In a damp room, or in a house close to the sea, be careful with the fittings and the drivers. The cautious notes are in <Link href="/guides/coastal-lighting-kerala" style={{ color: "var(--gold)" }}>coastal lighting in Kerala</Link> and <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP ratings for outdoor lights</Link>. Ask the electrician to choose a fitting that suits the room.</p>
+                <p style={{ marginTop: 16 }}>In a damp room, or in a house close to the sea, be careful with the fittings and the drivers. This matters in many Kerala homes, where the coast and the monsoon bring damp into ceilings. The cautious notes are in <Link href="/guides/coastal-lighting-kerala" style={{ color: "var(--gold)" }}>coastal lighting in Kerala</Link> and <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP ratings for outdoor lights</Link>. Ask the electrician to choose a fitting that suits the room.</p>
               </div>
             </div>
             <div className="register-row">
               <h2>Ready profiles, or a plan for the whole ceiling</h2>
               <div>
-                <p>Look for ready profiles, diffusers, and strips at <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>. Elor plans the ceiling, including the recess, the lip, and how the cove sits with the rest of the lights.</p>
+                <p>Look for ready profiles, diffusers, and strips at <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights, our sister store</a>. Elor plans the ceiling, including the recess, the lip, and how the cove sits with the rest of the lights.</p>
+                <p style={{ marginTop: 16 }}>If you are planning more than one room, start with <Link href="/guides/home-lighting-design" style={{ color: "var(--gold)" }}>home lighting design</Link>, which covers the whole house.</p>
                 <p style={{ marginTop: 16 }}>If the ceiling is still open, <Link href="/consultation" style={{ color: "var(--gold)" }}>book a lighting consultation</Link> and draw the cove with the rest of the house.</p>
               </div>
             </div>
@@ -251,7 +312,7 @@ export default function CoveLightingGuide() {
         <div className="wrap-tight">
           <h2 className="h-lg">More guides</h2>
           <p className="lede" style={{ marginTop: 16 }}>
-            <Link href="/guides/ceiling-and-lighting-design" style={{ color: "var(--gold)" }}>Ceiling and lighting design</Link> ·             <Link href="/guides/downlight-placement" style={{ color: "var(--gold)" }}>How to place downlights</Link> ·             <Link href="/guides/false-ceiling-chandelier-weight" style={{ color: "var(--gold)" }}>False-ceiling chandelier weight</Link> ·             <Link href="/guides/colour-of-light" style={{ color: "var(--gold)" }}>Colour of light</Link> ·             <Link href="/guides" style={{ color: "var(--gold)" }}>All lighting guides</Link>
+            <Link href="/guides/ceiling-and-lighting-design" style={{ color: "var(--gold)" }}>Ceiling and lighting design</Link> ·             <Link href="/guides/downlight-placement" style={{ color: "var(--gold)" }}>How to place downlights</Link> ·             <Link href="/guides/false-ceiling-chandelier-weight" style={{ color: "var(--gold)" }}>False-ceiling chandelier weight</Link> ·             <Link href="/guides/colour-of-light" style={{ color: "var(--gold)" }}>Colour of light</Link> ·             <Link href="/guides/living-room-lighting-design" style={{ color: "var(--gold)" }}>Living room lighting design</Link> ·             <Link href="/guides/bedroom-lighting-design" style={{ color: "var(--gold)" }}>Bedroom lighting design</Link> ·             <Link href="/guides" style={{ color: "var(--gold)" }}>All lighting guides</Link>
           </p>
         </div>
       </section>
