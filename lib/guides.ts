@@ -280,7 +280,7 @@ const entries: GuideEntry[] = [
     tag: "Technical",
     image: "/images/guides/outdoor-balcony-lighting-kerala/kerala-villa-facade-lighting.webp",
     imageAlt: "A tropical modern villa at night, with warm facade uplights, path lights along the driveway, and a lit balcony",
-    modified: "2026-11-19",
+    modified: "2026-12-07",
     related: ["ip-rating-for-outdoor-lights", "coastal-lighting-kerala", "home-lighting-design"],
   },
   {

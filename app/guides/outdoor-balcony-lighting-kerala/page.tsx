@@ -12,7 +12,8 @@ import { RelatedGuides } from "@/components/ui/RelatedGuides";
 const TITLE = "Outdoor Lighting for Indian Homes (Kerala Tips)";
 const CRUMB = "Outdoor Lighting for Indian Homes (Kerala Tips)";
 const DESC =
-  "Balcony and outdoor lighting for Indian homes (Kerala tips): light the seat and steps, choose fittings for the monsoon, and plan points before the plaster.";
+  "Outdoor lighting for Indian homes: light the sit-out, balcony, gate and elevation, choose fittings for the monsoon, and lay points before the plaster.";
+const H1 = "Outdoor, balcony, gate and facade lighting for Indian homes (Kerala tips)";
 const PATH = "/guides/outdoor-balcony-lighting-kerala";
 const CELESTIAL = "https://www.celestiallights.in";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
@@ -39,18 +40,20 @@ const faqs = [
   { q: "Can I use an indoor wall light on a balcony?", a: "Not on an open balcony. An indoor fitting is not made for rain, and a Kerala monsoon will reach it. Under a deep covered sit-out it may sit out of the rain, but a fitting meant for outdoor use is the safer choice. Check the rating in the IP guide." },
   { q: "When should outdoor points be decided?", a: "Before the plaster and the paving. The facade, steps, gate, and sit-out need wires laid while the walls and floor are open. Adding a point later means cutting plaster or lifting tiles." },
   { q: "Do fairy lights count as the outdoor plan?", a: "No. Fairy lights and rope lights are fine for a festival or a wedding. They do not light the seat, the door, or the steps, so they should not be the main outdoor lighting. Plan the useful light first." },
+  { q: "Should gate lights be on a timer?", a: "Only if you want them to be. You can use a switch inside the house, a timer, or a dusk sensor. A switch gives you full control. A timer or a sensor saves you from walking to the switch each evening. The choice is yours." },
 ];
 
 const faqBodies = [
   <>Not on an open balcony. An indoor fitting is not made for rain, and a Kerala monsoon will reach it. Under a deep covered sit-out it may sit out of the rain, but a fitting meant for outdoor use is the safer choice. Check the rating in the IP guide.</>,
   <>Before the plaster and the paving. The facade, steps, gate, and sit-out need wires laid while the walls and floor are open. Adding a point later means cutting plaster or lifting tiles.</>,
   <>No. Fairy lights and rope lights are fine for a festival or a wedding. They do not light the seat, the door, or the steps, so they should not be the main outdoor lighting. Plan the useful light first.</>,
+  <>Only if you want them to be. You can use a switch inside the house, a timer, or a dusk sensor. A switch gives you full control. A timer or a sensor saves you from walking to the switch each evening. The choice is yours.</>,
 ];
 
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Outdoor, balcony and facade lighting for Indian homes (Kerala tips)",
+  headline: H1,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
@@ -99,12 +102,12 @@ export default function OutdoorBalconyLightingGuide() {
           </Reveal>
           <Reveal delay={0.06}>
             <h1 className="h-xl" style={{ marginTop: 18 }}>
-              Outdoor, balcony and facade lighting for Indian homes (Kerala tips)
+              {H1}
             </h1>
           </Reveal>
           <Reveal delay={0.12}>
             <p className="lede" style={{ marginTop: 22 }}>
-              Balcony lighting starts with the chair, the door, and the steps, not a string of decorative dots. A covered sit-out and an open balcony are different jobs, so pick a fitting made for weather and a finish that can take salt air. Buy ready fittings at Celestial. Elor plans the house. Design services are free*. *T&C apply.
+              Outdoor and balcony lighting starts with the chair, the door, the steps, and the gate, not a string of decorative dots. A covered sit-out and an open balcony are different jobs, so pick a fitting made for weather and a finish that can take salt air. Buy ready fittings at Celestial. Elor plans the house. Design services are free*.
             </p>
           </Reveal>
         </div>
@@ -158,6 +161,8 @@ export default function OutdoorBalconyLightingGuide() {
                   <li><span className="tick">✓</span><strong>Open balcony:</strong> a wall light that suits open rain, placed where it lights the floor and the chair, not the neighbour.</li>
                   <li><span className="tick">✓</span><strong>Facade:</strong> a soft graze up or down the wall, on its own circuit, with a timer or sensor if you want it to come on at dusk.</li>
                   <li><span className="tick">✓</span><strong>Steps and path:</strong> low light at each step or along the edge, aimed down.</li>
+                  <li><span className="tick">✓</span><strong>Gate and pillars:</strong> a light on each gate pillar, aimed at the gate and the ground, not out at the road.</li>
+                  <li><span className="tick">✓</span><strong>House number:</strong> a small light on the number, so the house can be found after dark.</li>
                   <li><span className="tick">✓</span><strong>A little garden:</strong> a few points on a tree or a planter, aimed down or across, not into windows.</li>
                 </ul>
               </div>
@@ -204,6 +209,34 @@ export default function OutdoorBalconyLightingGuide() {
               </div>
             </div>
             <div className="register-row">
+              <h2>Gate lighting: how should a gate and compound wall be lit?</h2>
+              <div>
+                <p>Light the gate so you can see who is there. From the door, the latch, the bell, and a visitor&apos;s face should all be clear. Good gate lighting design is less about the fitting and more about where it sits and where it points.</p>
+                <ul className="check-list" style={{ marginTop: 16 }}>
+                  <li><span className="tick">✓</span><strong>Gate pillars.</strong> Fix a pillar light on top of each pillar, or a wall light on the inner face. Aim it at the gate and the ground in front of it.</li>
+                  <li><span className="tick">✓</span><strong>No glare.</strong> The facade rule applies here too. The light should not shine into the road or into the eyes of someone standing at the gate.</li>
+                  <li><span className="tick">✓</span><strong>House number.</strong> A small light on the number helps a visitor or a delivery rider find the right house at night.</li>
+                  <li><span className="tick">✓</span><strong>Compound wall.</strong> Space the lights evenly along the wall and keep them low and soft. A calm, even line looks better than a few bright spots.</li>
+                </ul>
+                <p style={{ marginTop: 16 }}>You can switch the gate lights from inside the house, put them on a timer, or use a dusk sensor. Each works. The choice is yours.</p>
+                <p style={{ marginTop: 16 }}>The honest drawback is distance. The gate sits at the far end of the plot, so the cable to the pillars must go in before the compound wall is plastered and before the paving is laid. Miss it, and the paving comes up later.</p>
+              </div>
+            </div>
+            <div className="register-row">
+              <h2>What is elevation lighting, and how much does a house front need?</h2>
+              <div>
+                <p>In India, &quot;elevation&quot; means the front of the house, the face you see from the gate. Elevation lighting is the light on that face. Most house fronts need less of it than people expect. Build it up in layers:</p>
+                <ol style={{ marginTop: 16, paddingLeft: 20, listStyle: "decimal" }}>
+                  <li style={{ marginTop: 8 }}><strong>The entrance first.</strong> The front door, the sit-out, and the steps, as in the first section. This is the light you use every night. For the steps up to the door, see <Link href="/guides/staircase-lighting-design" style={{ color: "var(--gold)" }}>staircase lighting design</Link>.</li>
+                  <li style={{ marginTop: 8 }}><strong>Then a soft graze on a few vertical parts.</strong> A pair of columns, a feature wall, or a tall window bay. Use the up-down light described above. Pick a few, not every wall.</li>
+                  <li style={{ marginTop: 8 }}><strong>Nothing that floods the road.</strong> If light spills past the gate, the front is over-lit.</li>
+                </ol>
+                <p style={{ marginTop: 16 }}>Keep one warm white across the whole front, gate pillars included, so it reads as one house. The numbers are in <Link href="/guides/colour-of-light" style={{ color: "var(--gold)" }}>warm white vs cool white</Link>.</p>
+                <p style={{ marginTop: 16 }}>In Kerala, many fronts have laterite or stone cladding. A rough surface like this takes a graze well, because the light picks out the texture. Sloping tiled roofs are usually left unlit. The light stays on the walls below.</p>
+                <p style={{ marginTop: 16 }}>One drawback to plan for: each lit element needs its own point, laid before the plaster. So decide the elevation lighting while the front is still on the drawing, not after it is painted.</p>
+              </div>
+            </div>
+            <div className="register-row">
               <h2>Which finishes last near the sea?</h2>
               <div>
                 <p>The rating keeps water and dust out of the fitting. It says nothing about salt air eating the body, the screws, or the bracket. In Kochi, Kannur, Kozhikode, or anywhere on the coast, ask for the finish and the fixings as well as the rating.</p>
@@ -220,8 +253,8 @@ export default function OutdoorBalconyLightingGuide() {
             <div className="register-row">
               <h2>Ready outdoor fittings, or a plan for the house?</h2>
               <div>
-                <p>If you only need a wall light for the sit-out or a light by the door, look at ready outdoor fittings at <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>. Ask for the rating and the finish with the photo. Celestial gives wholesale best rates and can match any quote.</p>
-                <p style={{ marginTop: 16 }}>If you are lighting the facade, the balcony, the steps, and the garden together, Elor can draw it as one plan, with each point marked before the plaster.</p>
+                <p>If you only need a wall light for the sit-out or a light by the door, look at ready outdoor fittings at <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights, our sister store</a>. Ask for the rating and the finish with the photo. Celestial gives wholesale best rates and can match any quote.</p>
+                <p style={{ marginTop: 16 }}>If you are lighting the facade, the balcony, the steps, the gate, and the garden together, Elor can draw it as one plan, with each point marked before the plaster.</p>
                 <p style={{ marginTop: 16 }}>If the walls are still open, <Link href="/consultation" style={{ color: "var(--gold)" }}>book a lighting consultation</Link> and plan the outside with the rest of the house.</p>
               </div>
             </div>
@@ -262,7 +295,7 @@ export default function OutdoorBalconyLightingGuide() {
         <div className="wrap-tight">
           <h2 className="h-lg">More guides</h2>
           <p className="lede" style={{ marginTop: 16 }}>
-            <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP ratings for outdoor lights</Link> ·             <Link href="/guides/coastal-lighting-kerala" style={{ color: "var(--gold)" }}>Coastal lighting in Kerala</Link> ·             <Link href="/guides/home-lighting-design" style={{ color: "var(--gold)" }}>Home lighting design</Link> ·             <Link href="/guides/colour-of-light" style={{ color: "var(--gold)" }}>Colour of light</Link> ·             <Link href="/guides" style={{ color: "var(--gold)" }}>All lighting guides</Link>
+            <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP ratings for outdoor lights</Link> ·             <Link href="/guides/coastal-lighting-kerala" style={{ color: "var(--gold)" }}>Coastal lighting in Kerala</Link> ·             <Link href="/guides/home-lighting-design" style={{ color: "var(--gold)" }}>Home lighting design</Link> ·             <Link href="/guides/colour-of-light" style={{ color: "var(--gold)" }}>Colour of light</Link> · <Link href="/guides/staircase-lighting-design" style={{ color: "var(--gold)" }}>Staircase lighting design</Link> · <Link href="/guides/wall-lighting-design" style={{ color: "var(--gold)" }}>Wall lighting design</Link> ·             <Link href="/guides" style={{ color: "var(--gold)" }}>All lighting guides</Link>
           </p>
         </div>
       </section>
