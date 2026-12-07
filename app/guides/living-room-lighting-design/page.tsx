@@ -16,8 +16,9 @@ const CRUMB = "Living Room Lighting Design";
 const DESC =
   "Living room lighting design for Indian homes: draw the seating and fan first, then plan cove, spots and one decorative piece on separate switches.";
 const PATH = "/guides/living-room-lighting-design";
-const OG_IMAGE = "/images/guides/how-a-lighting-plan-is-built/layered-living-room-lighting.webp";
-const OG_ALT = "A city-apartment living room with a hidden ceiling cove, recessed downlights, a pendant over the coffee table, and a wash on a stone wall";
+const HERO_IMAGE = "/images/guides/living-room-lighting-design/living-room-lighting-diagram.webp";
+const HERO_ALT =
+  "Diagram of a living room lit in layers: a ceiling cove, downlights, a pendant over the coffee table and a wall wash behind the sofa";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
 const others = guideArticles.filter((item) => item.slug !== "living-room-lighting-design");
 function plain(text: string) {
@@ -125,6 +126,7 @@ const articleSchema = {
   "@type": "Article",
   headline: H1,
   description: DESC,
+  image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
   publisher: {
     "@type": "Organization",
@@ -153,7 +155,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESC,
-    images: [{ url: OG_IMAGE, width: 1600, height: 893, alt: OG_ALT }],
+    images: [{ url: HERO_IMAGE, width: 1200, height: 800, alt: HERO_ALT }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESC,
+    images: [{ url: HERO_IMAGE, alt: HERO_ALT }],
   },
 };
 
@@ -196,6 +204,27 @@ export default function LivingRoomLightingDesignGuide() {
               <Rich text={"This guide covers living room ceiling lighting design in order: the layers, the fan, the TV wall and the switches. It is for homes anywhere in India, with a Kerala section near the end."} />
             </p>
           </Reveal>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap-tight">
+          <div
+            style={{
+              position: "relative",
+              aspectRatio: "3 / 2",
+              borderRadius: 18,
+              overflow: "hidden",
+            }}
+          >
+            <Image
+              src={HERO_IMAGE}
+              alt={HERO_ALT}
+              fill
+              priority
+              sizes="(max-width: 760px) 100vw, 760px"
+            />
+          </div>
         </div>
       </section>
 

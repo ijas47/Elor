@@ -16,8 +16,9 @@ const CRUMB = "Hallway Lighting Design";
 const DESC =
   "Hallway lighting design for Indian homes: light the walls so a corridor does not feel like a tunnel, switch from both ends, and keep a low light for night.";
 const PATH = "/guides/hallway-lighting-design";
-const OG_IMAGE = "/photos/lobby-wide.jpg";
-const OG_ALT = "A lobby with lit wall panels, linear ceiling lights and a crystal ceiling piece over two curved sofas";
+const HERO_IMAGE = "/images/guides/hallway-lighting-design/hallway-lighting-diagram.webp";
+const HERO_ALT =
+  "Diagram of a hallway with wall lights spaced evenly along one wall, small ceiling lights and a switch at each end";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
 const others = guideArticles.filter((item) => item.slug !== "hallway-lighting-design");
 function plain(text: string) {
@@ -131,6 +132,7 @@ const articleSchema = {
   "@type": "Article",
   headline: H1,
   description: DESC,
+  image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
   publisher: {
     "@type": "Organization",
@@ -159,7 +161,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESC,
-    images: [{ url: OG_IMAGE, width: 2000, height: 1333, alt: OG_ALT }],
+    images: [{ url: HERO_IMAGE, width: 1200, height: 800, alt: HERO_ALT }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESC,
+    images: [{ url: HERO_IMAGE, alt: HERO_ALT }],
   },
 };
 
@@ -211,6 +219,27 @@ export default function HallwayLightingDesignGuide() {
               <Rich text={"A corridor, an entrance foyer and the passage to the bedrooms are often left to the end of the plan. Then they get one bright point in the ceiling and feel like a tunnel. This guide covers where the lights go, how to switch them, and what to do about colour, art and the foyer."} />
             </p>
           </Reveal>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap-tight">
+          <div
+            style={{
+              position: "relative",
+              aspectRatio: "3 / 2",
+              borderRadius: 18,
+              overflow: "hidden",
+            }}
+          >
+            <Image
+              src={HERO_IMAGE}
+              alt={HERO_ALT}
+              fill
+              priority
+              sizes="(max-width: 760px) 100vw, 760px"
+            />
+          </div>
         </div>
       </section>
 

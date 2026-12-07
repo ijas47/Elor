@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -14,6 +15,9 @@ const CRUMB = "Wall lighting design";
 const DESC =
   "Wall lighting design for Indian homes: which wall light does which job, heights and spacing, and why the point goes in before the plaster.";
 const PATH = "/guides/wall-lighting-design";
+const HERO_IMAGE = "/images/guides/wall-lighting-design/wall-lighting-diagram.webp";
+const HERO_ALT =
+  "Wall lighting design: a stone wall grazed from above, a picture light, an up-down wall light and a bedside reading light";
 const { updated: UPDATED } = guideDates(PATH);
 const { modified: MODIFIED } = guideDates(PATH);
 
@@ -119,6 +123,7 @@ const articleSchema = {
   "@type": "Article",
   headline: H1,
   description: DESC,
+  image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
   publisher: {
     "@type": "Organization",
@@ -147,6 +152,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESC,
+    images: [{ url: HERO_IMAGE, width: 1200, height: 800, alt: HERO_ALT }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESC,
+    images: [{ url: HERO_IMAGE, alt: HERO_ALT }],
   },
 };
 
@@ -186,6 +198,27 @@ export default function WallLightingDesignGuide() {
               <Rich text={"A wall light added after the paint means cutting a finished wall. This guide is for home owners and interior designers anywhere in India who are building or redoing a house. It covers the types of wall light, height and spacing, room by room use, and what the electrician and the mason need from you."} />
             </p>
           </Reveal>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap-tight">
+          <div
+            style={{
+              position: "relative",
+              aspectRatio: "3 / 2",
+              borderRadius: 18,
+              overflow: "hidden",
+            }}
+          >
+            <Image
+              src={HERO_IMAGE}
+              alt={HERO_ALT}
+              fill
+              priority
+              sizes="(max-width: 760px) 100vw, 760px"
+            />
+          </div>
         </div>
       </section>
 

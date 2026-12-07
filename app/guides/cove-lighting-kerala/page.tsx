@@ -24,6 +24,10 @@ const BODY_IMAGE = "/images/guides/cove-lighting-kerala/hidden-led-cove-strip.we
 const BODY_ALT =
   "A hidden LED strip set in the lip of a gypsum cove, washing the ceiling with warm light";
 
+const TYPES_IMAGE = "/images/guides/cove-lighting-kerala/cove-types-diagram.webp";
+const TYPES_ALT =
+  "Types of cove lighting: ceiling edge, tray, wall cove and a ledge without a false ceiling";
+
 export const metadata: Metadata = {
   title: TITLE,
   description: DESC,
@@ -174,6 +178,23 @@ export default function CoveLightingGuide() {
                   <li><span className="tick">✓</span><span><strong>Floating ceiling or pelmet cove.</strong> A panel or a pelmet stands a little away from the wall or ceiling, and light spills out around its edge.</span></li>
                   <li><span className="tick">✓</span><span><strong>Cove inside furniture.</strong> A strip on top of a wardrobe, behind a headboard, or behind a TV unit. It is the easiest cove to add late, since it needs no ceiling work.</span></li>
                 </ul>
+                <figure style={{ marginTop: 24, marginBottom: 0 }}>
+                  <div
+                    style={{
+                      position: "relative",
+                      aspectRatio: "3 / 2",
+                      borderRadius: 18,
+                      overflow: "hidden",
+                    }}
+                  >
+                    <Image
+                      src={TYPES_IMAGE}
+                      alt={TYPES_ALT}
+                      fill
+                      sizes="(max-width: 760px) 100vw, 640px"
+                    />
+                  </div>
+                </figure>
                 <p style={{ marginTop: 16 }}>The strip itself comes in two common forms. One is a strip set in an aluminium profile with a diffuser in front. The other is a COB-style strip, which gives a continuous line of light with no visible dots.</p>
                 <p style={{ marginTop: 16 }}>A cove is only one part of a ceiling. For downlights, spots and the decorative piece, see <Link href="/guides/ceiling-and-lighting-design" style={{ color: "var(--gold)" }}>ceiling and lighting design</Link>. For how a cove fits each room, see <Link href="/guides/living-room-lighting-design" style={{ color: "var(--gold)" }}>living room lighting design</Link> and <Link href="/guides/bedroom-lighting-design" style={{ color: "var(--gold)" }}>bedroom lighting design</Link>.</p>
               </div>
