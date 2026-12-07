@@ -8,9 +8,9 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Reveal } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 
-const TITLE = "Celestial Lights Kannur";
+const TITLE = "Celestial Lights Kannur | Open Mon-Sat 9:30 AM-8:30 PM";
 const DESC =
-  "Celestial Lights Kannur at Philips Building, 670005. Buy the ready collection on the floor. Design services are free*. *T&C apply. Walk in or book.";
+  "Celestial Lights Kannur, Philips Building, 670005. Open Mon-Sat, 9:30 AM to 8:30 PM. Ready lights at wholesale best rates. Design services are free*.";
 const PATH = "/stores/kannur";
 const CELESTIAL = "https://www.celestiallights.in";
 const IMAGE = "/lifestyle/hero-4.jpg";
@@ -86,9 +86,24 @@ const faqSchema = {
 };
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESC,
   alternates: { canonical: PATH },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: PATH,
+    siteName: site.name,
+    title: TITLE,
+    description: DESC,
+    images: [{ url: "/photos/crystal-low.jpg", width: 2800, height: 1866, alt: "A crystal chandelier seen from below in a tall room" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESC,
+    images: ["/photos/crystal-low.jpg"],
+  },
 };
 
 export default function KannurStorePage() {
