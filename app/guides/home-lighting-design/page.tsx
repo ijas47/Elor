@@ -69,6 +69,7 @@ const roomLinks = [
   { label: "Bathroom", href: "/guides/bathroom-lighting-design" },
   { label: "Staircase", href: "/guides/staircase-lighting-design" },
   { label: "Hallway", href: "/guides/hallway-lighting-design" },
+  { label: "Wall lights", href: "/guides/wall-lighting-design" },
   { label: "False ceiling", href: "/guides/ceiling-and-lighting-design" },
   { label: "Outdoor and balcony", href: "/guides/outdoor-balcony-lighting-kerala" },
 ];
