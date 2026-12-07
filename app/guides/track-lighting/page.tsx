@@ -24,6 +24,10 @@ const BODY_IMAGE = "/images/guides/track-lighting/track-lights-aimed-at-laterite
 const BODY_ALT =
   "Track lights aimed at a laterite wall and a painting, lighting the surface without flooding the room";
 
+const TYPES_IMAGE = "/images/guides/track-lighting/track-types-diagram.webp";
+const TYPES_ALT =
+  "Types of track lighting: surface, recessed, suspended and magnetic track";
+
 export const metadata: Metadata = {
   title: TITLE,
   description: DESC,
@@ -172,6 +176,23 @@ export default function TrackLightingGuide() {
                   <li><span className="tick">✓</span><span><strong>Suspended track.</strong> The rail hangs on rods or cables below the ceiling. It suits a tall room, or a long counter where the light needs to come down closer.</span></li>
                   <li><span className="tick">✓</span><span><strong>Magnetic track.</strong> A slimmer rail that holds the heads with magnets. You can slide a head along it with less hardware showing.</span></li>
                 </ul>
+                <figure style={{ marginTop: 24, marginBottom: 0 }}>
+                  <div
+                    style={{
+                      position: "relative",
+                      aspectRatio: "3 / 2",
+                      borderRadius: 18,
+                      overflow: "hidden",
+                    }}
+                  >
+                    <Image
+                      src={TYPES_IMAGE}
+                      alt={TYPES_ALT}
+                      fill
+                      sizes="(max-width: 760px) 100vw, 640px"
+                    />
+                  </div>
+                </figure>
                 <p style={{ marginTop: 16 }}>The trade-off is simple. Surface track forgives a late decision. Recessed and magnetic track look tidier but need the plan early.</p>
                 <h3 style={{ marginTop: 24 }}>How is ordinary track different from magnetic track?</h3>
                 <p style={{ marginTop: 16 }}>Ordinary track is a rail you clip or slide heads onto. Magnetic track is a slimmer rail that holds the heads with magnets, so they can be moved along it with less hardware showing.</p>

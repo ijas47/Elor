@@ -25,6 +25,10 @@ const BODY_IMAGE = "/images/guides/outdoor-balcony-lighting-kerala/facade-up-dow
 const BODY_ALT =
   "A black up-down wall light on a white facade, throwing a beam up and down the wall";
 
+const GATE_IMAGE = "/images/guides/outdoor-balcony-lighting-kerala/gate-elevation-lighting-diagram.webp";
+const GATE_ALT =
+  "Gate and elevation lighting for an Indian house: pillar lights, house number light and a soft graze on the front";
+
 export const metadata: Metadata = {
   title: TITLE,
   description: DESC,
@@ -233,6 +237,23 @@ export default function OutdoorBalconyLightingGuide() {
                 </ol>
                 <p style={{ marginTop: 16 }}>Keep one warm white across the whole front, gate pillars included, so it reads as one house. The numbers are in <Link href="/guides/colour-of-light" style={{ color: "var(--gold)" }}>warm white vs cool white</Link>.</p>
                 <p style={{ marginTop: 16 }}>In Kerala, many fronts have laterite or stone cladding. A rough surface like this takes a graze well, because the light picks out the texture. Sloping tiled roofs are usually left unlit. The light stays on the walls below.</p>
+                <figure style={{ marginTop: 24, marginBottom: 0 }}>
+                  <div
+                    style={{
+                      position: "relative",
+                      aspectRatio: "3 / 2",
+                      borderRadius: 18,
+                      overflow: "hidden",
+                    }}
+                  >
+                    <Image
+                      src={GATE_IMAGE}
+                      alt={GATE_ALT}
+                      fill
+                      sizes="(max-width: 760px) 100vw, 640px"
+                    />
+                  </div>
+                </figure>
                 <p style={{ marginTop: 16 }}>One drawback to plan for: each lit element needs its own point, laid before the plaster. So decide the elevation lighting while the front is still on the drawing, not after it is painted.</p>
               </div>
             </div>

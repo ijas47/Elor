@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -14,6 +15,9 @@ const CRUMB = "Wardrobe Lighting Design";
 const DESC =
   "Wardrobe lighting design for Indian homes: profile lights inside, door or sensor switching, a lit dressing mirror, and a drawing for the carpenter first.";
 const PATH = "/guides/wardrobe-lighting-design";
+const HERO_IMAGE = "/images/guides/wardrobe-lighting-design/wardrobe-lighting-diagram.webp";
+const HERO_ALT =
+  "Wardrobe lighting design with profile lights at the shelves and a mirror lit from both sides";
 const { updated: UPDATED } = guideDates(PATH);
 const { modified: MODIFIED } = guideDates(PATH);
 
@@ -111,6 +115,7 @@ const articleSchema = {
   "@type": "Article",
   headline: H1,
   description: DESC,
+  image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
   publisher: {
     "@type": "Organization",
@@ -139,6 +144,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description: DESC,
+    images: [{ url: HERO_IMAGE, width: 1200, height: 800, alt: HERO_ALT }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESC,
+    images: [{ url: HERO_IMAGE, alt: HERO_ALT }],
   },
 };
 
@@ -178,6 +190,27 @@ export default function WardrobeLightingDesignGuide() {
               <Rich text={"This guide is for anyone in India fitting out a bedroom with a carpenter or a modular wardrobe maker. It covers hinged and sliding wardrobes, lofts, and walk-in dressing rooms. The hard part is getting the channel, the cable and the driver into the wardrobe before the laminate goes on."} />
             </p>
           </Reveal>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap-tight">
+          <div
+            style={{
+              position: "relative",
+              aspectRatio: "3 / 2",
+              borderRadius: 18,
+              overflow: "hidden",
+            }}
+          >
+            <Image
+              src={HERO_IMAGE}
+              alt={HERO_ALT}
+              fill
+              priority
+              sizes="(max-width: 760px) 100vw, 760px"
+            />
+          </div>
         </div>
       </section>
 
