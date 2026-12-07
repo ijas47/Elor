@@ -333,6 +333,16 @@ const entries: GuideEntry[] = [
     modified: "2026-12-03",
     related: ["bedroom-lighting-design", "home-lighting-design", "colour-of-light", "how-a-lighting-plan-is-built"],
   },
+  {
+    slug: "wall-lighting-design",
+    title: "Wall Lighting Design for Indian Homes",
+    dek: "Give every wall light one job, pick the type and height on the drawing, and fix the point before the plaster.",
+    tag: "Technical",
+    image: "/photos/lobby-wide.jpg",
+    imageAlt: "A lobby with lit wall panels, linear ceiling lights and a crystal ceiling piece over two curved sofas",
+    modified: "2026-12-07",
+    related: ["hallway-lighting-design", "staircase-lighting-design", "living-room-lighting-design", "how-a-lighting-plan-is-built"],
+  },
 ];
 
 export interface Guide extends GuideEntry {

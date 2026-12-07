@@ -274,7 +274,7 @@ export default function StaircaseLightingDesignGuide() {
 
             <Row title="How should the landing and the stair wall be lit?">
               <Para first text="The landing is where people turn, stop, and sometimes look back down into the void, so it wants its own light rather than borrowed spill from the chandelier. A wall light at the turn, at a height nobody's head will meet, marks the change of direction." />
-              <Para text="Staircase wall lights work best when they do one clear job: mark the turn, light a picture, or wash the wall. On a long straight flight, the wall beside the stair is often the best surface in the house for a picture light or a quiet wash. Keep the fittings shallow enough that a shoulder or a bag does not catch them on a narrow stair." />
+              <Para text="Staircase wall lights work best when they do one clear job: mark the turn, light a picture, or wash the wall. On a long straight flight, the wall beside the stair is often the best surface in the house for a picture light or a quiet wash. Keep the fittings shallow enough that a shoulder or a bag does not catch them on a narrow stair. For the types, heights and spacing, see [wall lighting design](/guides/wall-lighting-design)." />
               <Para text="If the landing opens onto a corridor, see [hallway lighting design](/guides/hallway-lighting-design)." />
             </Row>
 

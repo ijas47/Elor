@@ -250,7 +250,7 @@ export default function HallwayLightingDesignGuide() {
               <Para text={"Agree one colour of light for the whole house, and use it in the passages too. The Kelvin numbers to agree are in the [colour of light guide](/guides/colour-of-light)."} />
             </Row>
             <Row title={"How do you light art, niches and wall finishes in a hallway?"}>
-              <Para first text={"A long hallway wall is often the best place in the house for a picture or a niche. Give it its own light. A picture light over a single frame, or a wall washer along a gallery wall, lights the art and the passage at the same time."} />
+              <Para first text={"A long hallway wall is often the best place in the house for a picture or a niche. Give it its own light. A picture light over a single frame, or a wall washer along a gallery wall, lights the art and the passage at the same time. The types, heights and spacing are in [wall lighting design](/guides/wall-lighting-design)."} />
               <Para text={"Textured walls, such as stone, exposed brick or a rough plaster, show more when light grazes across them from close to the wall. Flat light from the middle of the ceiling hides that texture."} />
               <Para text={"The catch: art lights and wall washers need their points planned early, and they add switches. Put them on their own switch so they can be off during the day."} />
             </Row>

@@ -223,7 +223,7 @@ export default function LivingRoomLightingDesignGuide() {
             <Row title={"How should the TV wall be lit?"}>
               <Para first text={"Keep bright fittings from showing in the screen or shining into the viewer's eyes. Use a soft wash behind or beside the TV, on a dimmer."} />
               <Para text={"Sit on the sofa and look at the screen with the lights on. A downlight that shows as a bright dot in the screen is in the wrong place. Move it, or put it on a switch that stays off during TV time."} />
-              <Para text={"A soft light behind or beside the TV cuts the contrast between a bright screen and a dark wall. It can come from the cove, a hidden strip in the TV unit, or a wall light at the side. If you can see the lamp from where you sit, it is the wrong fitting. The reasons are in [why downlights glare](/guides/why-downlights-glare)."} />
+              <Para text={"A soft light behind or beside the TV cuts the contrast between a bright screen and a dark wall. It can come from the cove, a hidden strip in the TV unit, or a wall light at the side. If you can see the lamp from where you sit, it is the wrong fitting. The reasons are in [why downlights glare](/guides/why-downlights-glare). Wall lights for a feature wall are covered in [wall lighting design](/guides/wall-lighting-design)."} />
               <Para text={"The drawback: a TV wall wash needs its own feed point. If the TV unit is built later, tell the carpenter where it is."} />
             </Row>
             <Row title={"Should a living room use track lights?"}>
