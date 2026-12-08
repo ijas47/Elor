@@ -177,6 +177,13 @@ export default function ArchitectsAndDesigners() {
               ))}
             </ul>
           </Reveal>
+          <Reveal delay={0.18}>
+            <p style={{ marginTop: 24 }}>
+              For retail fit-outs, our{" "}
+              <a href="/guides/shop-lighting-design" style={{ color: "var(--gold)" }}>shop lighting design guide</a>{" "}
+              covers display and accent light, colour for what the shop sells, and the shopfront at night.
+            </p>
+          </Reveal>
         </div>
       </section>
 
