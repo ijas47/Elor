@@ -43,7 +43,16 @@ const nextConfig = {
     formats: ["image/avif", "image/webp"],
   },
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      {
+        // Slide JPEGs under /social/ are fetched by Meta when a post is
+        // published. noindex keeps those URLs out of search. They stay on
+        // robots.txt allow so the fetch itself is not blocked.
+        source: "/social/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
+    ];
   },
   // The three city guides moved to /stores/{city} when store pages became the
   // canonical local entity. Permanent so link equity and any existing index
