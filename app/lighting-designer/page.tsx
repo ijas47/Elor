@@ -84,7 +84,7 @@ export default function LightingDesignerPage() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="lede" style={{ marginTop: 22 }}>
-              Elor is a lighting design studio. As your lighting designer, we write the lighting plan for a home, a hotel or a shop anywhere in India. It can start on a video call or at our Kannur store (Calicut and Kochi are opening soon). We also make the custom pieces the plan needs. To start, book a consultation or send us a WhatsApp.
+              Elor is a lighting design studio. As your lighting designer, we write the lighting plan for a home, a hotel or a shop anywhere in India. It can start on a video call or at our Kannur store (Calicut and Kochi are opening soon). We also make the custom pieces the plan needs. If you are fitting out a shop or showroom, read our{" "}<Link href="/guides/shop-lighting-design" style={{ color: "var(--gold)" }}>shop lighting design guide</Link>. To start, book a consultation or send us a WhatsApp.
             </p>
           </Reveal>
           <Reveal delay={0.18}>

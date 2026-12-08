@@ -343,6 +343,16 @@ const entries: GuideEntry[] = [
     modified: "2026-12-07",
     related: ["hallway-lighting-design", "staircase-lighting-design", "living-room-lighting-design", "how-a-lighting-plan-is-built"],
   },
+  {
+    slug: "shop-lighting-design",
+    title: "Shop Lighting Design in India: Light the Product",
+    dek: "Light the product, not the ceiling: soft general light, accent on displays and the back wall, true colour for what you sell, and a plan before the ceiling closes.",
+    tag: "Technical",
+    image: "/images/guides/shop-lighting-design/shop-lighting-diagram.webp",
+    imageAlt: "Shop lighting design: general light, accent light on displays and the back wall, and a lit shopfront",
+    modified: "2026-12-08",
+    related: ["track-lighting", "colour-of-light", "wall-lighting-design", "how-a-lighting-plan-is-built"],
+  },
 ];
 
 export interface Guide extends GuideEntry {
