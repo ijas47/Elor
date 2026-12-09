@@ -30,10 +30,13 @@ const facts = [
 ];
 
 const assets = [
-  { name: "Logo mark", href: "/brand/logo-mark.svg", note: "Icon only, SVG" },
-  { name: "Wordmark, light background", href: "/brand/logo-wordmark.svg", note: "SVG" },
-  { name: "Wordmark, dark background", href: "/brand/logo-wordmark-dark.svg", note: "SVG" },
-  { name: "Wordmark, gold", href: "/brand/logo-wordmark-gold.svg", note: "SVG" },
+  { name: "Logo mark", href: "/brand/logo-mark.svg", note: "Crystal cluster, gold, SVG" },
+  { name: "Wordmark, dark background", href: "/brand/logo-wordmark.svg", note: "White, SVG" },
+  { name: "Wordmark, light background", href: "/brand/logo-wordmark-dark.svg", note: "Black, SVG" },
+  { name: "Wordmark, gold", href: "/brand/logo-wordmark-gold.svg", note: "Gold, SVG" },
+  { name: "Lockup, dark background", href: "/brand/logo-stacked.svg", note: "ELOR + Lighting Pvt. Ltd., white, SVG" },
+  { name: "Lockup, light background", href: "/brand/logo-stacked-dark.svg", note: "ELOR + Lighting Pvt. Ltd., black, SVG" },
+  { name: "Lockup, gold", href: "/brand/logo-stacked-gold.svg", note: "ELOR + Lighting Pvt. Ltd., gold, SVG" },
 ];
 
 const pressSchema = {

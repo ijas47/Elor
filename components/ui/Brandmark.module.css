@@ -6,9 +6,8 @@
   color: currentColor;
 }
 
-/* The crystal cluster overshoots the cap band, so cap height is only ~65% of
-   the artwork box. 26px here puts the caps at roughly 17px, level with the nav
-   type beside it. */
+/* Official wordmark is 302×117. Caps sit at ~68% of the box; 26px here puts
+   them around 18px, level with the nav type beside it. */
 .mark {
   height: 26px;
   width: auto;
