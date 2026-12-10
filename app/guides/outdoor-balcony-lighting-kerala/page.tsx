@@ -175,7 +175,7 @@ export default function OutdoorBalconyLightingGuide() {
               <h2>Covered sit-out vs an open balcony: what is the difference?</h2>
               <div>
                 <p>Rain reaches them differently, so they need different fittings. A sit-out under a slab gets splashes and blown spray. An open balcony, a terrace, or the sides of a courtyard open to the sky take driven monsoon rain from the side. A fitting that is fine under the slab can fail on an open wall.</p>
-                <p style={{ marginTop: 16 }}>The rating number for each spot, and what to do when a spot sits between two, is in <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP ratings for outdoor lights</Link>. Mark each point as covered or open on the drawing, then take the number from that guide. Check that the rating is printed on the fitting or its data sheet before it goes up.</p>
+                <p style={{ marginTop: 16 }}>The rating number for each spot, and what to do when a spot sits between two, is in the <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP rating chart for lights</Link>. Mark each point as covered or open on the drawing, then take the number from that guide. Check that the rating is printed on the fitting or its data sheet before it goes up.</p>
                 <p style={{ marginTop: 16 }}>One honest drawback: a covered sit-out often looks more open than it is. If the monsoon blows in from one side, treat that wall as open.</p>
               </div>
             </div>

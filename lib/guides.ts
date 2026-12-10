@@ -35,12 +35,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "ip-rating-for-outdoor-lights",
-    title: "Outdoor Light IP Ratings in India (Kerala Tips)",
+    title: "Outdoor Light IP Ratings: IP65 vs IP66 Chart",
     dek: "IP44 under cover, IP65 where monsoon rain reaches, IP66/67 by the pool. And why the number is not enough on the coast.",
     tag: "Technical",
     image: "/images/guides/ip-rating-for-outdoor-lights/facade-terrace-lighting.webp",
     imageAlt: "A house facade at night with warm light lining each terrace edge",
-    modified: "2026-11-19",
+    modified: "2026-12-10",
     related: ["home-lighting-design", "staircase-lighting-design", "brass-chandelier", "coastal-lighting-kerala"],
   },
   {
