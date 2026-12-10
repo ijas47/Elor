@@ -3,7 +3,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { site } from "@/lib/site";
 import { elorContact } from "@/lib/brands";
-import { breadcrumbSchema } from "@/lib/schema";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Reveal } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
@@ -11,7 +10,9 @@ import { MagneticButton } from "@/components/motion/MagneticButton";
 const TITLE = "Lighting Designer for Homes Across India";
 const H1 = "Lighting designer for homes, hotels and shops across India";
 const DESC =
-  "Lighting designer for any site in India. Elor plans each light before the ceiling closes, on video or in Kannur. Design services are free*.";
+  "Lighting designer and lighting design company for homes, hotels and shops in India. We plan each light before the ceiling closes. Design services are free*.";
+const ANSWER =
+  "Elor Lighting is a lighting design studio based in Kerala. We plan the lighting for homes, hotels and shops across India before the ceiling closes. You get a fixture-by-fixture plan with every light point, colour of light, dimming zones and a transparent estimate. Start on a video call or at our Kannur store. Design services are free*.";
 const PATH = "/lighting-designer";
 const CELESTIAL = "https://www.celestiallights.in";
 const HERO_IMAGE = "/photos/living-room.jpg";
@@ -26,12 +27,12 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "What does a lighting designer cost?",
-    a: "The first session is free and carries no obligation. A firm estimate comes with the plan, so you know the cost before you agree to anything.",
+    q: "How much does a lighting designer cost in India?",
+    a: "The first session is free. Design services are free*. A firm estimate for the lights comes with the plan, so you know the cost before you agree to anything.",
   },
   {
     q: "Do I need a lighting designer for a small flat?",
-    a: "Not always. If you are changing one or two lights, you may not need a full plan. But if the ceiling is about to close, a plan saves you from points in the wrong place. We take single rooms as well as full houses, and a residential lighting designer can tell you quickly if a plan is worth it.",
+    a: "Not always. If you are changing one or two lights, you may not need a full plan. But if the ceiling is about to close, a plan saves you from points in the wrong place. We take single rooms as well as full houses.",
   },
   {
     q: "Can you work with my architect?",
@@ -39,7 +40,7 @@ const faqs = [
   },
   {
     q: "Do you work outside Kerala?",
-    a: "Yes. As a lighting designer in India, we design for any site in the country and supply our own fittings. The design can be done without a visit. Installation needs the site: we install custom lights and give installation support for everything else.",
+    a: "Yes. We design for any site in India and supply our own fittings. The design can be done without a visit. Installation needs the site: we install custom lights and give installation support for everything else.",
   },
   {
     q: "What should I send to start?",
@@ -47,29 +48,55 @@ const faqs = [
   },
 ];
 
-const serviceSchema = {
+const schema = {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "@id": `${site.domain}${PATH}#service`,
-  name: H1,
-  serviceType: "Lighting design",
-  url: `${site.domain}${PATH}`,
-  description:
-    "Elor is a lighting design studio that writes the lighting plan for homes, hotels and shops anywhere in India, starting on a video call or at the Kannur store, and makes the custom pieces the plan needs.",
-  provider: { "@type": "Organization", name: site.name, url: site.domain },
-  areaServed: { "@type": "Country", name: "India" },
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${site.domain}${PATH}#webpage`,
+      url: `${site.domain}${PATH}`,
+      name: `${TITLE} | Elor Lighting`,
+      headline: H1,
+      description: DESC,
+      inLanguage: "en-IN",
+      dateModified: "2026-12-10",
+      isPartOf: { "@type": "WebSite", name: site.name, url: site.domain },
+      about: { "@id": `${site.domain}${PATH}#service` },
+      breadcrumb: { "@id": `${site.domain}${PATH}#breadcrumb` },
+      primaryImageOfPage: { "@type": "ImageObject", url: `${site.domain}${HERO_IMAGE}` },
+    },
+    {
+      "@type": "Service",
+      "@id": `${site.domain}${PATH}#service`,
+      name: H1,
+      serviceType: "Lighting design",
+      url: `${site.domain}${PATH}`,
+      description: ANSWER,
+      provider: {
+        "@type": "Organization",
+        "@id": `${site.domain}/#organization`,
+        name: site.name,
+        url: site.domain,
+        telephone: elorContact.phone,
+        email: site.email,
+      },
+      areaServed: { "@type": "Country", name: "India" },
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${site.domain}${PATH}#breadcrumb`,
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: site.domain },
+        { "@type": "ListItem", position: 2, name: "Lighting designer", item: `${site.domain}${PATH}` },
+      ],
+    },
+  ],
 };
 
 export default function LightingDesignerPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(breadcrumbSchema([{ name: "Lighting designer", path: PATH }])),
-        }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
       <section className="page-hero">
         <div className="wrap-tight">
@@ -83,8 +110,9 @@ export default function LightingDesignerPage() {
             </h1>
           </Reveal>
           <Reveal delay={0.12}>
-            <p className="lede" style={{ marginTop: 22 }}>
-              Elor is a lighting design studio. As your lighting designer, we write the lighting plan for a home, a hotel or a shop anywhere in India. It can start on a video call or at our Kannur store (Calicut and Kochi are opening soon). We also make the custom pieces the plan needs. If you are fitting out a shop or showroom, read our{" "}<Link href="/guides/shop-lighting-design" style={{ color: "var(--gold)" }}>shop lighting design guide</Link>. To start, book a consultation or send us a WhatsApp.
+            <p className="lede" style={{ marginTop: 22 }}>{ANSWER}</p>
+            <p style={{ marginTop: 16 }}>
+              Need a lighting designer for a home, or a lighting design company for a hotel or shop? The work is the same at heart. We decide how each space should look at night, then place every light to get there. We also make the custom pieces the plan needs. Fitting out a shop or showroom? Read our{" "}<Link href="/guides/shop-lighting-design" style={{ color: "var(--gold)" }}>shop lighting design guide</Link>.
             </p>
           </Reveal>
           <Reveal delay={0.18}>
@@ -135,10 +163,17 @@ export default function LightingDesignerPage() {
             <div className="register-row">
               <h2>What do you get in an Elor lighting plan?</h2>
               <div>
-                <p>
-                  You get a fixture-by-fixture plan. It shows the position of every light, its colour temperature, the dimming zones, and a transparent estimate.
+                <p>You get a fixture-by-fixture plan. It covers four things:</p>
+                <ul className="check-list" style={{ marginTop: 12 }}>
+                  <li><span className="tick">✓</span><span>The position of every light.</span></li>
+                  <li><span className="tick">✓</span><span>The colour temperature of each light.</span></li>
+                  <li><span className="tick">✓</span><span>The dimming zones.</span></li>
+                  <li><span className="tick">✓</span><span>A transparent estimate, so you see the cost before you agree to anything.</span></li>
+                </ul>
+                <p style={{ marginTop: 16 }}>
+                  Want to see how this works in one room? Our{" "}
+                  <Link href="/guides/living-room-lighting-design" style={{ color: "var(--gold)" }}>living room lighting design guide</Link> walks through the layers.
                 </p>
-                <p style={{ marginTop: 16 }}>Design services are free*.</p>
               </div>
             </div>
 
@@ -147,12 +182,11 @@ export default function LightingDesignerPage() {
               <div>
                 <p>Our lighting design services follow four steps.</p>
                 <ol style={{ marginTop: 12, paddingLeft: 20, display: "grid", gap: 8 }}>
-                  <li><strong>Consult.</strong> A free first session at your site, in a store, or on video. We listen before we recommend.</li>
+                  <li><strong>Consult.</strong> The first session is free. It can be at your site, in our Kannur store, or on video. We listen before we recommend.</li>
                   <li><strong>Design.</strong> The fixture-by-fixture plan, with positions, colour temperature, dimming zones and a transparent estimate.</li>
                   <li><strong>Supply.</strong> Lights from our own range. You can see them glowing in a store before you commit. Delivered pan-India.</li>
                   <li><strong>Install.</strong> We install custom lights and give installation support for everything else.</li>
                 </ol>
-                <p style={{ marginTop: 16 }}>You pay only if you ask us to go ahead.</p>
               </div>
             </div>
 
@@ -160,10 +194,10 @@ export default function LightingDesignerPage() {
               <h2>Can you work with me anywhere in India?</h2>
               <div>
                 <p>
-                  Yes. Our office and centres are in Kerala. We design for any site in India. Send the floor plan, the ceiling section, and a photo of the site or a light you like. A video call covers the same first consultation you would get at our Kannur store.
+                  Yes. Our office is in Kerala, and we design for any site in India. Send the floor plan, the ceiling section, and a photo of the site or a light you like. A video call covers the same first consultation you would get at our Kannur store.
                 </p>
                 <p style={{ marginTop: 16 }}>
-                  One honest limit: we do not keep a showroom in other cities. To see the range under real light, you visit Kannur, or we walk you through it on video. More on our{" "}
+                  We do not keep a showroom in other cities. To see the range under real light, you visit Kannur, or we walk you through it on video. Installation also needs someone on site. More on our{" "}
                   <Link href="/india" style={{ color: "var(--gold)" }}>across India page</Link>.
                 </p>
               </div>
@@ -173,7 +207,7 @@ export default function LightingDesignerPage() {
               <h2>Do you work as a lighting design studio for architects and interior designers?</h2>
               <div>
                 <p>
-                  Yes. We work from your drawings, a render, a CAD file or a dimensioned sketch. We model the scheme in DIALux and send spec sheets before anything is built. For hotels and multi-unit projects, fixtures can be delivered in phases to match your handover. The details are on our{" "}
+                  Yes. We work from your drawings, a render, a CAD file or a dimensioned sketch. We send spec sheets before anything is built. For hotels and multi-unit projects, fixtures can be delivered in phases to match your handover. The details are on our{" "}
                   <Link href="/for/architects-and-designers" style={{ color: "var(--gold)" }}>page for architects and designers</Link>.
                 </p>
               </div>
@@ -200,26 +234,32 @@ export default function LightingDesignerPage() {
             </div>
 
             <div className="register-row">
-              <h2>Lighting consultant or lighting designer: is there a difference?</h2>
+              <h2>How do we compare with a lighting consultant or a showroom?</h2>
               <div>
                 <p>
-                  People often use the two words for the same job. A lighting consultant usually advises and draws the plan. A lighting designer may also pick and supply the fittings. At Elor, the lighting design consultant who writes your plan works with the team that supplies and makes the lights. So the plan you sign off is the plan that gets built.
+                  A lighting consultant usually advises and draws the plan. Many people use "consultant" and "designer" for the same job. A showroom sells lights. It may not plan where the points go in your ceiling.
+                </p>
+                <p style={{ marginTop: 16 }}>
+                  At Elor, the person who writes your plan works with the team that supplies and makes the lights. So the plan you sign off is the plan that gets built.
+                </p>
+                <p style={{ marginTop: 16 }}>
+                  If you only need one or two lights swapped, a full plan is more than you need. A shop visit may be enough.
                 </p>
               </div>
             </div>
 
             <div className="register-row">
-              <h2>Where can I visit you?</h2>
+              <h2>Lighting design in Kerala: where can I visit you?</h2>
               <div>
-                <p>The Celestial Lights centre in Kannur is open. Bring your drawings and see the lights lit. The Kozhikode and Kochi centres are opening soon.</p>
+                <p>Looking for a lighting designer in Kerala? Our Kannur store is open now. Bring your drawings and see the lights lit before you choose.</p>
                 <ul className="check-list" style={{ marginTop: 12 }}>
-                  <li><span className="tick">✓</span><span><strong>Kannur:</strong> Celestial Lights, Philips Building, Kannur, Kerala 670005. Open Mon-Sat, 9:30 AM to 8:30 PM IST</span></li>
+                  <li><span className="tick">✓</span><span><strong>Kannur (open):</strong> Celestial Lights, Philips Building, Kannur, Kerala 670005. Mon-Sat, 9:30 AM to 8:30 PM IST. Details on the <Link href="/stores/kannur" style={{ color: "var(--gold)" }}>Kannur store page</Link>.</span></li>
                   <li><span className="tick">✓</span><span><strong>Kozhikode (Calicut):</strong> Celestial Lights, opening soon</span></li>
                   <li><span className="tick">✓</span><span><strong>Kochi:</strong> Elor Lighting centre, opening soon</span></li>
                 </ul>
                 <p style={{ marginTop: 16 }}>
-                  Full details are on{" "}
-                  <Link href="/stores" style={{ color: "var(--gold)" }}>our stores page</Link>.
+                  Live outside Kerala? The same plan can be done on a video call. All store details are on our{" "}
+                  <Link href="/stores" style={{ color: "var(--gold)" }}>stores page</Link>.
                 </p>
               </div>
             </div>
