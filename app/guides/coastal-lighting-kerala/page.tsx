@@ -230,7 +230,7 @@ export default function CoastalLightingGuide() {
               The first digit is dust, the second is water. For Kerala, the
               second one usually decides anything. Every rating, and what to
               specify outside, is in the{" "}
-              <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP rating guide</Link>
+              <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP rating chart for lights</Link>
               . This page stays the salt and humidity guide; that one stays the codes.
             </p>
           </Reveal>

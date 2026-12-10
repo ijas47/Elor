@@ -201,7 +201,7 @@ export default function BathroomLightingGuide() {
               <h2>What rating does a damp bathroom need?</h2>
               <div>
                 <p>A Kerala bathroom stays humid for months. Use a fitting meant for moisture, especially near the shower. Do not treat an ordinary indoor ceiling light as good enough for that place.</p>
-                <p style={{ marginTop: 16 }}>The rating system is explained in <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP rating for outdoor lights</Link>. That guide already says a fitting near the shower wants IP44 or better. A qualified electrician should confirm the rating and the wiring for your room.</p>
+                <p style={{ marginTop: 16 }}>The rating system is explained in <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP rating chart for lights</Link>. That guide already says a fitting near the shower wants IP44 or better. A qualified electrician should confirm the rating and the wiring for your room.</p>
                 <p style={{ marginTop: 16 }}>Near the coast, or in a bathroom that stays wet through the monsoon, metal finishes also matter. What fails first in salt air is in the <Link href="/guides/coastal-lighting-kerala" style={{ color: "var(--gold)" }}>coastal guide</Link>.</p>
               </div>
             </div>
