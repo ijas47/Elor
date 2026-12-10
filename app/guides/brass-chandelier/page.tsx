@@ -222,7 +222,8 @@ export default function BrassChandelierGuide() {
               <h2>Does a brass chandelier suit a pooja room?</h2>
               <div>
                 <p>
-                  It can, because brass is already the material of the lamps and vessels in most pooja rooms. Keep the piece small and the light warm and low, so it supports the lamp rather than outshining it. Many families prefer the pooja area lit softly from the side or the ceiling edge, with no fitting directly above the idols; ask the family what they want before placing anything. Smoke and oil from the lamp settle on any fitting nearby, so choose a design that is easy to reach and wipe.
+                  It can, because brass is already the material of the lamps and vessels in most pooja rooms. Keep the piece small and the light warm and low, so it supports the lamp rather than outshining it. Many families prefer the pooja area lit softly from the side or the ceiling edge, with no fitting directly above the idols; ask the family what they want before placing anything. Smoke and oil from the lamp settle on any fitting nearby, so choose a design that is easy to reach and wipe. Where the light should fall, and how to plan it, is in our guide to{" "}
+                  <Link href="/guides/pooja-room-lighting-design" style={{ color: "var(--gold)" }}>pooja room lighting</Link>.
                 </p>
               </div>
             </div>

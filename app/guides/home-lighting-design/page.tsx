@@ -67,6 +67,7 @@ const roomLinks = [
   { label: "Bedroom", href: "/guides/bedroom-lighting-design" },
   { label: "Wardrobe", href: "/guides/wardrobe-lighting-design" },
   { label: "Bathroom", href: "/guides/bathroom-lighting-design" },
+  { label: "Pooja room", href: "/guides/pooja-room-lighting-design" },
   { label: "Staircase", href: "/guides/staircase-lighting-design" },
   { label: "Hallway", href: "/guides/hallway-lighting-design" },
   { label: "Wall lights", href: "/guides/wall-lighting-design" },
