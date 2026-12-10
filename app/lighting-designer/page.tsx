@@ -17,12 +17,22 @@ const PATH = "/lighting-designer";
 const CELESTIAL = "https://www.celestiallights.in";
 const HERO_IMAGE = "/photos/living-room.jpg";
 const HERO_ALT = "A living room at night with lit display shelves and warm seating";
+const OG_IMAGE = "/images/lighting-designer/lighting-designer-hero.webp";
+const OG_ALT = "A gold line drawing of a living and dining room at night with a ceiling plan of light points, downlights, cove light, a pendant and wall lights";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESC,
   alternates: { canonical: PATH },
-  openGraph: { title: TITLE, description: DESC },
+  openGraph: {
+    title: TITLE,
+    description: DESC,
+    images: [{ url: OG_IMAGE, width: 1200, height: 800, alt: OG_ALT }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [{ url: OG_IMAGE, alt: OG_ALT }],
+  },
 };
 
 const faqs = [
