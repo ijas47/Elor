@@ -230,7 +230,7 @@ const entries: GuideEntry[] = [
     tag: "Pricing",
     image: "/images/guides/chandelier-pricing-guide/custom-statement-chandelier.webp",
     imageAlt: "A large custom chandelier of dark hanging shards in a double-height lobby",
-    modified: "2026-11-19",
+    modified: "2026-12-10",
     related: ["how-to-choose-a-custom-chandelier", "crystal-vs-glass-chandelier", "brass-chandelier", "home-lighting-design"],
   },
   {
