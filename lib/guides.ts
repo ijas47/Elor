@@ -140,7 +140,7 @@ const entries: GuideEntry[] = [
     tag: "Technical",
     image: "/images/guides/how-a-lighting-plan-is-built/layered-living-room-lighting.webp",
     imageAlt: "A city-apartment living room with a hidden ceiling cove, recessed downlights, a pendant over the coffee table, and a wash on a stone wall",
-    modified: "2026-11-19",
+    modified: "2026-12-14",
     related: ["home-lighting-design", "kitchen-lighting-design", "bedroom-lighting-design"],
   },
   {

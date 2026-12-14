@@ -183,6 +183,11 @@ export default function ArchitectsAndDesigners() {
               <a href="/guides/shop-lighting-design" style={{ color: "var(--gold)" }}>shop lighting design guide</a>{" "}
               covers display and accent light, colour for what the shop sells, and the shopfront at night.
             </p>
+            <p style={{ marginTop: 16 }}>
+              For the ceiling drawing itself, our guide to planning a{" "}
+              <a href="/guides/how-a-lighting-plan-is-built" style={{ color: "var(--gold)" }}>lighting layout</a>{" "}
+              shows what goes on a reflected ceiling plan and in what order.
+            </p>
           </Reveal>
         </div>
       </section>

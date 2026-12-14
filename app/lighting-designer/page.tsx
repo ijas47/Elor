@@ -165,7 +165,7 @@ export default function LightingDesignerPage() {
                 </ul>
                 <p style={{ marginTop: 16 }}>
                   The full order we follow is in{" "}
-                  <Link href="/guides/how-a-lighting-plan-is-built" style={{ color: "var(--gold)" }}>how a lighting plan is built</Link>.
+                  <Link href="/guides/how-a-lighting-plan-is-built" style={{ color: "var(--gold)" }}>lighting layout</Link>.
                 </p>
               </div>
             </div>
