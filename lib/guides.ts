@@ -185,12 +185,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "false-ceiling-chandelier-weight",
-    title: "Can a False Ceiling Hold a Chandelier?",
+    title: "Can a False Ceiling Hold a Chandelier? Load Limit",
     dek: "What gypsum, POP and RCC each carry, what fixtures weigh, and why the anchor goes in before the ceiling closes.",
     tag: "Technical",
     image: "/images/guides/false-ceiling-chandelier-weight/double-height-crystal-chandelier.webp",
     imageAlt: "A rectangular crystal chandelier hanging in a double-height living room, with a warm cove along the curtains",
-    modified: "2026-11-19",
+    modified: "2026-12-14",
     related: ["ceiling-and-lighting-design", "chandelier-with-ceiling-fan", "staircase-lighting-design", "chandelier-size-calculator"],
   },
   {

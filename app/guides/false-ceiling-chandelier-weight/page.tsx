@@ -10,13 +10,24 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 
-const TITLE = "Can a False Ceiling Hold a Chandelier?";
-const META_TITLE = "Can a False Ceiling Hold a Chandelier?";
+const TITLE = "Can a False Ceiling Hold a Chandelier? Load Limit";
+const META_TITLE = "Can a False Ceiling Hold a Chandelier? Load Limit";
 const DESC =
-  "A false ceiling cannot hold a chandelier. Treat POP as zero load. Gypsum may take a few kilograms at a framing intersection. The anchor goes in the slab.";
+  "No. POP carries no load and gypsum only a few kg at a joint, while a mid-size crystal chandelier weighs 15 to 30 kg. Anchor it in the RCC slab. Here is how.";
 const PATH = "/guides/false-ceiling-chandelier-weight";
 const CELESTIAL = "https://www.celestiallights.in";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
+const rowHeadStyle = {
+  padding: "14px 18px",
+  borderBottom: "1px solid var(--line)",
+  verticalAlign: "top",
+  textAlign: "left",
+  fontSize: 14,
+  letterSpacing: 0,
+  textTransform: "none",
+  fontWeight: 500,
+  color: "var(--text)",
+} as const;
 const HERO_IMAGE = "/images/guides/false-ceiling-chandelier-weight/double-height-crystal-chandelier.webp";
 const HERO_ALT =
   "A rectangular crystal chandelier hanging in a double-height living room, with a warm cove along the curtains";
@@ -62,6 +73,10 @@ const steps: { h: string; p: string; extra?: ReactNode }[] = [
 
 const faqs = [
   {
+    q: "How much weight can a false ceiling hold?",
+    a: "Very little. Treat a POP ceiling as zero load. A gypsum ceiling takes a few kg, and only at a properly supported framing intersection. That is enough for a downlight or a small pendant, nothing with mass. Anything heavier goes into the RCC slab, on an anchor rated for at least four times the fixture weight. A 30 kg chandelier means 120 kg or more.",
+  },
+  {
     q: "How much weight can a gypsum false ceiling hold?",
     a: "Only a few kilograms, and only at a properly supported framing intersection, enough for a light fitting or a small pendant. A gypsum ceiling's GI framework is engineered to carry the boards themselves plus a modest service load, not a concentrated point load. Anything heavier goes into the slab above.",
   },
@@ -103,7 +118,7 @@ const howToSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: TITLE,
+  headline: META_TITLE,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
@@ -156,19 +171,59 @@ export default function FalseCeilingGuide() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="lede" style={{ marginTop: 22 }}>
-              A gypsum or POP false ceiling cannot hold a chandelier. A gypsum
-              ceiling can carry its own boards and a light fitting of a few
-              kilograms, only at a framing intersection. POP should carry
-              nothing. Every chandelier has to be anchored into the RCC slab
-              above, ideally before the ceiling closes. If the ceiling is
-              already finished, the slab can still be opened at the mounting
-              point and made good.
+              No. A gypsum or POP false ceiling cannot hold a chandelier. Treat
+              POP as zero load. Gypsum takes only a few kg, and only at a
+              framing intersection. Every chandelier has to be anchored into the
+              RCC slab above, ideally before the ceiling closes. If the ceiling
+              is already finished, the ceiling can still be opened at the
+              mounting point.
             </p>
           </Reveal>
           <Reveal delay={0.16}>
             <p className="lede" style={{ marginTop: 16 }}>
               That is why this is a decision for the start of a fit-out, not
               the end.
+            </p>
+          </Reveal>
+          <Reveal delay={0.18}>
+            <p className="lede" style={{ marginTop: 16 }}>
+              Gypsum ceiling load capacity and POP ceiling weight capacity, in short:
+            </p>
+          </Reveal>
+          <Reveal delay={0.2}>
+            <div className="spec-wrap">
+              <table className="spec-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Ceiling</th>
+                    <th scope="col">What it can carry</th>
+                    <th scope="col">Where the chandelier anchor goes</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row" style={rowHeadStyle}>POP</th>
+                    <td>Treat as zero load</td>
+                    <td>The RCC slab</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" style={rowHeadStyle}>Gypsum board</th>
+                    <td>A few kg, only at a properly supported framing intersection</td>
+                    <td>The RCC slab for anything heavier</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" style={rowHeadStyle}>RCC slab</th>
+                    <td>The anchor point</td>
+                    <td>Here. Rate the anchor for at least four times the fixture weight.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </Reveal>
+          <Reveal delay={0.22}>
+            <p className="lede" style={{ marginTop: 16 }}>
+              For how to hang a chandelier on a false ceiling, see the{" "}
+              <a href="#what-should-you-do-before-the-ceiling-closes">four steps below</a>.
             </p>
           </Reveal>
         </div>
@@ -298,7 +353,7 @@ export default function FalseCeilingGuide() {
 
       <section className="sec">
         <div className="wrap-tight">
-          <Reveal><h2 className="h-lg">What should you do before the ceiling closes?</h2></Reveal>
+          <Reveal><h2 className="h-lg" id="what-should-you-do-before-the-ceiling-closes">What should you do before the ceiling closes?</h2></Reveal>
         </div>
         <div className="wrap">
           <Stagger className="register">
@@ -333,9 +388,9 @@ export default function FalseCeilingGuide() {
           <Reveal delay={0.06}>
             <p className="lede" style={{ marginTop: 16 }}>
               Elor Lighting designs the lighting plan and the custom pieces.
-              Ready lights are sold by our sister shop,{" "}
-              <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>.
-              {" "}Design services are free*. *T&C apply.
+              Ready lights are sold by{" "}
+              <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights, our sister store</a>.
+              {" "}Design services are free*.
             </p>
           </Reveal>
           <Reveal delay={0.1}>
@@ -343,8 +398,7 @@ export default function FalseCeilingGuide() {
               <Link href="/consultation">Book a consultation</Link> if you want
               the anchor and the circuit specified before the boards go up, or
               if the ceiling is already finished and you need it opened safely.
-              If a ready fitting is the right size and weight, buy it from{" "}
-              <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>.
+              If a ready fitting is the right size and weight, buy it from Celestial Lights.
               {" "}If the piece has to be made to measure, start on{" "}
               <Link href="/customisation">customisation</Link>.
             </p>
@@ -359,7 +413,6 @@ export default function FalseCeilingGuide() {
           <Reveal delay={0.16}>
             <div className="cta-ctas" style={{ justifyContent: "flex-start", marginTop: 28 }}>
               <MagneticButton href="/consultation" variant="gold">Book a Consultation <span className="arr">→</span></MagneticButton>
-              <MagneticButton href={CELESTIAL} variant="ghost" external>See Celestial Lights</MagneticButton>
             </div>
           </Reveal>
         </div>
