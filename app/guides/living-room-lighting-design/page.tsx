@@ -10,7 +10,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 import { guideArticles } from "@/lib/guide-articles";
 
-const TITLE = "Living Room Lighting Design for Indian Homes: 10 Ideas";
+const TITLE = "Living Room Lighting Design for Indian Homes";
 const H1 = "Living room lighting design: plan the ceiling around the seating";
 const CRUMB = "Living Room Lighting Design";
 const DESC =
