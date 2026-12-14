@@ -10,7 +10,7 @@ import { Reveal } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 
-const TITLE = "False Ceiling Lighting Design: Types and Ideas for India";
+const TITLE = "False Ceiling Lights: Design Ideas for India";
 const H1 = "False ceiling and POP lighting design: plan the ceiling around the light";
 const CRUMB = "Ceiling and Lighting Design";
 const DESC =
