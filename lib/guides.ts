@@ -45,12 +45,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "chandelier-for-living-room",
-    title: "Living Room Chandeliers in India (Kerala Tips)",
+    title: "Living Room Chandelier: Jhumar and Modern Designs",
     dek: "Size it to the seating, clear the fan, and put the anchor in the slab before the ceiling closes.",
     tag: "Buying Guide",
     image: "/images/guides/chandelier-for-living-room/living-room-crystal-chandelier.webp",
     imageAlt: "A crystal chandelier hanging over a seating group in a tall living room, with a warm wash along the curtains",
-    modified: "2026-11-19",
+    modified: "2026-12-14",
     related: ["chandelier-with-ceiling-fan", "how-to-choose-a-custom-chandelier", "home-lighting-design"],
   },
   {
