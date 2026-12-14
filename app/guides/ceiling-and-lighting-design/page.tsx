@@ -10,11 +10,11 @@ import { Reveal } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 
-const TITLE = "False Ceiling and POP Lighting Design in India";
+const TITLE = "False Ceiling Lighting Design: Types and Ideas for India";
 const H1 = "False ceiling and POP lighting design: plan the ceiling around the light";
 const CRUMB = "Ceiling and Lighting Design";
 const DESC =
-  "False ceiling and POP lighting design for Indian homes: draw the furniture first, then plan cove, spots and the chandelier on separate circuits.";
+  "Types of false ceiling lights for Indian homes: cove, profile, spots, panels, track and a chandelier fixed to the slab, and where each one goes. POP and gypsum.";
 const PATH = "/guides/ceiling-and-lighting-design";
 const CELESTIAL = "https://www.celestiallights.in";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
@@ -24,6 +24,9 @@ const HERO_ALT =
 const BODY_IMAGE = "/images/guides/ceiling-and-lighting-design/cove-and-ceiling-layers.webp";
 const BODY_ALT =
   "A lounge with recessed coves and linear ceiling lights running above a brass and glass partition";
+const TYPES_IMAGE = "/images/guides/ceiling-and-lighting-design/types-of-false-ceiling-lights-diagram.webp";
+const TYPES_ALT =
+  "Types of false ceiling lights: cove, profile, downlight, spot, panel, track and a pendant fixed to the slab";
 
 function plain(text: string) {
   return text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1");
@@ -87,10 +90,55 @@ const ticks = [
   "The chandelier is fixed to the slab, not the gypsum or POP.",
 ];
 
-const layerTicks = [
-  "**Cove or profile light.** An LED strip hidden in a lip or a channel at the edge of the ceiling. It washes the ceiling and walls with soft light. The [cove guide](/guides/cove-lighting-kerala) covers the lip and the profile.",
-  "**Recessed spots.** Downlights set into the board, also sold as recessed lighting or concealed lights. They light a task, a path, or a wall. Place them where the furniture needs them, not in a regular grid across the room. Where each one goes is in [the downlight placement guide](/guides/downlight-placement), and why some of them hurt your eyes is in [why a downlight glares](/guides/why-downlights-glare).",
-  "**A hanging piece.** The chandelier or pendant over the seating or the table. It hangs from the slab through the false ceiling.",
+const typeRows = [
+  {
+    type: "Cove light",
+    does: "An LED strip hidden in a lip at the edge of the ceiling. It washes the ceiling and walls with soft light.",
+    where: "The edge of the ceiling, or the step of a tray ceiling.",
+    guide: "[Cove and profile lighting](/guides/cove-lighting-kerala)",
+  },
+  {
+    type: "Profile light",
+    does: "An LED strip in an aluminium channel set into the board, often with a diffuser so the dots do not show. It gives a clean line of light.",
+    where: "A straight run in the board, or where the wall meets the ceiling.",
+    guide: "[Cove and profile lighting](/guides/cove-lighting-kerala)",
+  },
+  {
+    type: "Recessed downlight (concealed light)",
+    does: "A fitting set into the board, also sold as recessed or concealed lights. It lights a task, a path, or a wall from above.",
+    where: "Over the furniture and the walkways, not in a grid. Keep it out of the fan's sweep.",
+    guide: "[Downlight placement](/guides/downlight-placement)",
+  },
+  {
+    type: "Spot light",
+    does: "An adjustable fitting you aim. It picks out a picture, a shelf, or a wall.",
+    where: "Aimed at the object, never at the face of someone seated.",
+    guide: "[Downlight placement](/guides/downlight-placement)",
+  },
+  {
+    type: "Surface or panel light",
+    does: "A flat fitting set into the board or fixed on it. It gives plain general light and needs less depth than a downlight with a deep baffle. It has no baffle to hide the lamp, so check it from where people sit.",
+    where: "Where the ceiling is shallow and the room needs general light.",
+    guide: "[Why a downlight glares](/guides/why-downlights-glare)",
+  },
+  {
+    type: "Track light",
+    does: "A rail with heads you can move or aim.",
+    where: "Along an art wall or a kitchen run, or in a room that will be rearranged. The feed and driver go in before the ceiling closes.",
+    guide: "[Track lighting](/guides/track-lighting)",
+  },
+  {
+    type: "Wall washer",
+    does: "A fitting set back from a wall that spreads even light across it, top to bottom.",
+    where: "Facing a flat art wall or a long gallery wall.",
+    guide: "[Wall lighting design](/guides/wall-lighting-design)",
+  },
+  {
+    type: "Pendant or chandelier",
+    does: "The decorative piece, the one people notice. It hangs from the slab through the false ceiling, on its own circuit.",
+    where: "Over the seating or the table, centred on the furniture.",
+    guide: "[False ceiling chandelier weight](/guides/false-ceiling-chandelier-weight)",
+  },
 ];
 
 const shelfTicks = [
@@ -104,6 +152,14 @@ const faqs = [
   {
     q: "What lights go in a false ceiling?",
     a: "Usually three: a cove or profile light at the edge, recessed spots for tasks and paths, and a hanging piece over the seating or table. Each goes on its own circuit, and the spots follow the furniture, not a grid.",
+  },
+  {
+    q: "What are the types of false ceiling lights?",
+    a: "Cove lights, profile lights, recessed downlights, spot lights, panel lights, track lights, wall washers, and pendants or chandeliers. Together they do three jobs: a soft wash, light for tasks and paths, and a decorative piece. Give each job its own circuit.",
+  },
+  {
+    q: "Which light is best for a false ceiling?",
+    a: "No single light is best. Use a cove or profile for the soft wash, spots where the furniture needs them, and the decorative piece on its own circuit. Fix any chandelier to the slab, not the board.",
   },
   {
     q: "Which lights are best for a POP ceiling?",
@@ -146,7 +202,7 @@ const faqs = [
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: H1,
+  headline: TITLE,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
@@ -221,7 +277,7 @@ export default function CeilingLightingDesignGuide() {
           </Reveal>
           <Reveal delay={0.14}>
             <p className="lede" style={{ marginTop: 22 }}>
-              False ceiling lights are not one fitting. A POP or gypsum false ceiling usually needs three: a hidden cove or profile for a soft wash, spots that do not glare, and a decorative piece on its own circuit. Draw the furniture first, and fix the chandelier anchor to the slab, not the board.
+              False ceiling lights come in eight common types: cove, profile, recessed downlight, spot, panel, track, wall washer, and pendant or chandelier. In a POP or gypsum ceiling they do three jobs: a soft wash, task light, and a decorative piece, each on its own circuit. Draw the furniture first. Fix the chandelier to the slab, not the board.
             </p>
           </Reveal>
           <Reveal delay={0.16}>
@@ -255,21 +311,79 @@ export default function CeilingLightingDesignGuide() {
       <section className="sec" style={{ paddingTop: 0 }}>
         <div className="wrap">
           <div className="register">
-            <Row title="What false ceiling lights go into a home ceiling?">
-              <p>Three kinds, and you will hear them by their shop names.</p>
-              <ul className="check-list" style={{ marginTop: 16 }}>
-                {layerTicks.map((t) => (
-                  <li key={t.slice(0, 24)}>
-                    <span className="tick">✓</span>
-                    <span>
-                      <Bold text={t} />
-                    </span>
-                  </li>
-                ))}
-              </ul>
-              <Para text="The names are the same for a gypsum board ceiling and a POP (plaster of Paris) ceiling. What changes the result is not the shop name but the order you plan them in. That order is the rest of this page." />
+            <Row title="Types of false ceiling lights">
+              <p>A false ceiling has three jobs to light: a soft wash, tasks and paths, and one decorative piece. The types of false ceiling lights that do those jobs are cove lights, profile lights, recessed downlights, spot lights, panel lights, track lights, wall washers, and pendants or chandeliers.</p>
+              <Para text="You will hear them by their shop names. The names are the same for a gypsum board ceiling and a POP (plaster of Paris) ceiling." />
             </Row>
+          </div>
+        </div>
+      </section>
 
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap-tight">
+          <div className="spec-wrap">
+              <table className="spec-table">
+                <caption style={{ textAlign: "left", padding: "14px 18px 0", color: "var(--text)" }}>Types of false ceiling lights</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Type</th>
+                    <th scope="col">What it does</th>
+                    <th scope="col">Where it goes</th>
+                    <th scope="col">Guide</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {typeRows.map((r) => (
+                    <tr key={r.type}>
+                      <th
+                        scope="row"
+                        style={{
+                          padding: "14px 18px",
+                          borderBottom: "1px solid var(--line)",
+                          verticalAlign: "top",
+                          textAlign: "left",
+                          fontSize: 14,
+                          letterSpacing: 0,
+                          textTransform: "none",
+                          fontWeight: 500,
+                          color: "var(--text)",
+                        }}
+                      >
+                        {r.type}
+                      </th>
+                      <td>{r.does}</td>
+                      <td>{r.where}</td>
+                      <td>
+                        <Rich text={r.guide} />
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <figure style={{ marginTop: 24, marginBottom: 0 }}>
+              <div
+                style={{
+                  position: "relative",
+                  aspectRatio: "3 / 2",
+                  borderRadius: 18,
+                  overflow: "hidden",
+                }}
+              >
+                <Image src={TYPES_IMAGE} alt={TYPES_ALT} fill sizes="(max-width: 760px) 100vw, 480px" />
+              </div>
+            </figure>
+            <Para text="All of these go on one drawing, the reflected ceiling plan. That is the lighting detail drawing for the ceiling, and [how a lighting plan is built](/guides/how-a-lighting-plan-is-built) shows how it is made. What changes the result is the order you plan the lights in, more than the shop name. That order is the rest of this page." />
+            <h3 className="h-md" style={{ marginTop: 36 }}>Which light is best for a false ceiling?</h3>
+            <p className="lede" style={{ marginTop: 12 }}>
+              No single light is best. Most rooms need a mix, one type for each job: a cove or profile for the soft wash, spots or downlights where the furniture needs them, and the decorative piece on its own circuit. Each type has a weak spot on its own. A cove is calm, but it does not light a worktop or a book. Shallow downlights glare from the sofa. A chandelier alone leaves the walls dark. Pick the mix for the furniture first, then pick fittings deep enough for the ceiling you have.
+            </p>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <div className="register">
             <Row title="What is ceiling and lighting design?">
               <Para first text="It is the order of the work, not a folder of photographs. A false ceiling in most Indian homes, Kerala included, is gypsum or POP hung below the RCC slab, and the lighting decides how deep it needs to be, where it steps, and where the openings go. If the ceiling is drawn first and the lights are fitted into whatever space is left, the result is spots in the wrong places, a cove that shows its LED strip, and a chandelier with nothing solid above it." />
               <Para text="The drawing that settles this is a reflected ceiling plan: the ceiling seen from below, with every light, every fan, every anchor, and every circuit marked. The method behind it is [how a lighting plan is built](/guides/how-a-lighting-plan-is-built)." />

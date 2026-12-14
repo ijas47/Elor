@@ -60,7 +60,7 @@ const entries: GuideEntry[] = [
     tag: "Technical",
     image: "/images/guides/ceiling-and-lighting-design/lobby-false-ceiling-lighting.webp",
     imageAlt: "A lobby with a crystal chandelier in a wooden tray ceiling, linear coves, and wall lights on either side of the lifts",
-    modified: "2026-11-27",
+    modified: "2026-12-14",
     related: ["home-lighting-design", "kitchen-lighting-design", "chandelier-with-ceiling-fan"],
   },
   {
