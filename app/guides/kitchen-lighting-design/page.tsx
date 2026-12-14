@@ -232,7 +232,7 @@ export default function KitchenLightingDesignGuide() {
           <div className="register">
             <Row title={"What lighting does a kitchen need?"}>
               <Para first text={"Three jobs. Task light on the worktop, where you chop and cook. A pendant or linear piece over the island or the table, which is as much about how the room looks as what it lights. And general light, so the floor, the cupboards, and the corners are visible."} />
-              <Para text={"Each goes on its own switch. One fitting in the middle of the ceiling tries to do all three and does none of them well. Good lighting design for a kitchen starts by giving each job its own light and its own circuit. How the circuits are grouped across a whole house is set out in [how a lighting plan is built](/guides/how-a-lighting-plan-is-built)."} />
+              <Para text={"Each goes on its own switch. One fitting in the middle of the ceiling tries to do all three and does none of them well. Good lighting design for a kitchen starts by giving each job its own light and its own circuit. How the circuits are grouped across a whole house is set out in the [lighting plan](/guides/how-a-lighting-plan-is-built)."} />
             </Row>
             <Row title={"Why do I cook in my own shadow?"}>
               <Para first text={"Because the light is behind you. A ceiling light in the middle of the kitchen sits behind anyone facing the counter, so their head and shoulders throw a shadow onto the board."} />

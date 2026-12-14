@@ -396,7 +396,10 @@ export default function ColourOfLightGuide() {
           <Reveal delay={0.12}>
             <p className="lede" style={{ marginTop: 22 }}>
               The circuits for those layers, and the anchor for anything heavy,
-              go in before the ceiling boards. The{" "}
+              go in before the ceiling boards. How the layers fit on one drawing is
+              in our guide to{" "}
+              <a href="/guides/how-a-lighting-plan-is-built">ambient, task and accent lighting</a>.
+              The{" "}
               <a href="/guides/false-ceiling-chandelier-weight">false-ceiling guide</a>{" "}
               is the sequence. Salt air changes which metal you can use outside
               and in a coastal room. That is the{" "}

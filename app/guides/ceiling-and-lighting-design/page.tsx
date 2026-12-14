@@ -386,7 +386,7 @@ export default function CeilingLightingDesignGuide() {
           <div className="register">
             <Row title="What is ceiling and lighting design?">
               <Para first text="It is the order of the work, not a folder of photographs. A false ceiling in most Indian homes, Kerala included, is gypsum or POP hung below the RCC slab, and the lighting decides how deep it needs to be, where it steps, and where the openings go. If the ceiling is drawn first and the lights are fitted into whatever space is left, the result is spots in the wrong places, a cove that shows its LED strip, and a chandelier with nothing solid above it." />
-              <Para text="The drawing that settles this is a reflected ceiling plan: the ceiling seen from below, with every light, every fan, every anchor, and every circuit marked. The method behind it is [how a lighting plan is built](/guides/how-a-lighting-plan-is-built)." />
+              <Para text="The drawing that settles this is a reflected ceiling plan: the ceiling seen from below, with every light, every fan, every anchor, and every circuit marked. The method behind it is the [lighting plan](/guides/how-a-lighting-plan-is-built)." />
             </Row>
 
             <Row title="Why should the furniture be drawn before the ceiling?">

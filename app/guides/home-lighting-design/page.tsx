@@ -254,7 +254,7 @@ export default function HomeLightingDesignGuide() {
               paras={[
                 "It is a drawing for the whole house that says where every light goes, which switch controls it, what it is fixed to, and what colour it is. This holds for a flat in Bengaluru or a villa in Kannur. House lighting design is the same search and the same job.",
                 "It is different from picking fittings room by room in a showroom. The plan makes the choices that must be made before the electrician and the ceiling contractor finish: points, circuits, anchors and depths. Once those are buried in a wall or a ceiling, they are hard to change.",
-                "The order we draw a plan in is set out in [how a lighting plan is built](/guides/how-a-lighting-plan-is-built).",
+                "The order we draw a plan in is set out in [how to plan a lighting layout](/guides/how-a-lighting-plan-is-built).",
               ]}
             />
             <Row
