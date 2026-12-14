@@ -135,7 +135,7 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "how-a-lighting-plan-is-built",
-    title: "How a Lighting Plan Is Built: Layers, Walls and Scenes",
+    title: "Lighting Layout and Plan for Indian Homes",
     dek: "What gets light, in what order, and why the ceiling is the last thing drawn. The method behind an Elor plan.",
     tag: "Technical",
     image: "/images/guides/how-a-lighting-plan-is-built/layered-living-room-lighting.webp",

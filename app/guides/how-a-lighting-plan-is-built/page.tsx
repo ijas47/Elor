@@ -9,8 +9,8 @@ import { Reveal, Stagger, StaggerItem } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 
-const TITLE = "Lighting Layout and Plan for Indian Homes: Layers, Scenes";
-const META_TITLE = "Lighting Layout and Plan for Indian Homes: Layers, Scenes";
+const TITLE = "Lighting Layout and Plan for Indian Homes";
+const META_TITLE = "Lighting Layout and Plan for Indian Homes";
 const DESC =
   "Lighting layout for Indian homes: start from the furniture, mark ambient, task and accent light on a reflected ceiling plan, one circuit each, then the scenes.";
 const PATH = "/guides/how-a-lighting-plan-is-built";
@@ -491,7 +491,7 @@ export default function LightingPlanGuide() {
             <p className="lede" style={{ marginTop: 16 }}>
               <Link href="/lighting-designer">Elor draws the plan</Link> and makes custom pieces. Ready fittings are at{" "}
               <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights, our sister store</a>
-              . Design services are free*. *T&C apply. The Kerala whole-house plan, room by room, is in the{" "}
+              . Design services are free*. The Kerala whole-house plan, room by room, is in the{" "}
               <Link href="/guides/home-lighting-design">home lighting design guide</Link>
               . This page stays the method and the order of the drawing.
             </p>
