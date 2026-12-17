@@ -9,11 +9,11 @@ import { Reveal } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 
-const TITLE = "Outdoor Lighting for Indian Homes (Kerala Tips)";
-const CRUMB = "Outdoor Lighting for Indian Homes (Kerala Tips)";
+const TITLE = "Outdoor and Balcony Lighting Ideas for Homes";
+const CRUMB = "Outdoor and Balcony Lighting";
 const DESC =
-  "Outdoor lighting for Indian homes: light the sit-out, balcony, gate and elevation, choose fittings for the monsoon, and lay points before the plaster.";
-const H1 = "Outdoor, balcony, gate and facade lighting for Indian homes (Kerala tips)";
+  "Outdoor and balcony lighting ideas for Indian homes: light the seat, door and steps first, then the gate and facade, with fittings rated for monsoon rain.";
+const H1 = "Outdoor and balcony lighting ideas for Indian homes";
 const PATH = "/guides/outdoor-balcony-lighting-kerala";
 const CELESTIAL = "https://www.celestiallights.in";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
@@ -41,23 +41,27 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
+  { q: "What lights are best for a balcony?", a: "A fitting rated for the spot, in warm white, aimed at the floor and the seat. A covered sit-out and an open balcony need different ratings, and the IP guide gives the number for each. Skip floodlights. They light the road and the neighbour more than your chair." },
   { q: "Can I use an indoor wall light on a balcony?", a: "Not on an open balcony. An indoor fitting is not made for rain, and a Kerala monsoon will reach it. Under a deep covered sit-out it may sit out of the rain, but a fitting meant for outdoor use is the safer choice. Check the rating in the IP guide." },
+  { q: "How do I light a balcony without wiring?", a: "This guide does not cover plug-in or solar lights. A wired point is the better plan. If the walls are still open, mark a point for the balcony on the drawing before the plaster. Adding one later means cutting plaster or lifting tiles." },
   { q: "When should outdoor points be decided?", a: "Before the plaster and the paving. The facade, steps, gate, and sit-out need wires laid while the walls and floor are open. Adding a point later means cutting plaster or lifting tiles." },
   { q: "Do fairy lights count as the outdoor plan?", a: "No. Fairy lights and rope lights are fine for a festival or a wedding. They do not light the seat, the door, or the steps, so they should not be the main outdoor lighting. Plan the useful light first." },
   { q: "Should gate lights be on a timer?", a: "Only if you want them to be. You can use a switch inside the house, a timer, or a dusk sensor. A switch gives you full control. A timer or a sensor saves you from walking to the switch each evening. The choice is yours." },
 ];
 
 const faqBodies = [
+  <>A fitting rated for the spot, in warm white, aimed at the floor and the seat. A covered sit-out and an open balcony need different ratings, and the IP guide gives the number for each. Skip floodlights. They light the road and the neighbour more than your chair.</>,
   <>Not on an open balcony. An indoor fitting is not made for rain, and a Kerala monsoon will reach it. Under a deep covered sit-out it may sit out of the rain, but a fitting meant for outdoor use is the safer choice. Check the rating in the IP guide.</>,
+  <>This guide does not cover plug-in or solar lights. A wired point is the better plan. If the walls are still open, mark a point for the balcony on the drawing before the plaster. Adding one later means cutting plaster or lifting tiles.</>,
   <>Before the plaster and the paving. The facade, steps, gate, and sit-out need wires laid while the walls and floor are open. Adding a point later means cutting plaster or lifting tiles.</>,
   <>No. Fairy lights and rope lights are fine for a festival or a wedding. They do not light the seat, the door, or the steps, so they should not be the main outdoor lighting. Plan the useful light first.</>,
   <>Only if you want them to be. You can use a switch inside the house, a timer, or a dusk sensor. A switch gives you full control. A timer or a sensor saves you from walking to the switch each evening. The choice is yours.</>,
 ];
 
 const articleSchema = {
-  "@context": "https://schema.org",
   "@type": "Article",
-  headline: H1,
+  "@id": `${site.domain}${PATH}#article`,
+  headline: TITLE,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
@@ -69,10 +73,11 @@ const articleSchema = {
   datePublished: "2026-11-19",
   dateModified: MODIFIED,
   mainEntityOfPage: `${site.domain}${PATH}`,
+  inLanguage: "en-IN",
+  about: "Outdoor, balcony, gate and facade lighting for Indian homes",
 };
 
 const faqSchema = {
-  "@context": "https://schema.org",
   "@type": "FAQPage",
   mainEntity: faqs.map((f) => ({
     "@type": "Question",
@@ -81,22 +86,21 @@ const faqSchema = {
   })),
 };
 
+const { "@context": _bcContext, ...breadcrumbRest } = breadcrumbSchema([
+  { name: "Guides", path: "/guides" },
+  { name: CRUMB, path: PATH },
+]);
+const breadcrumbNode = { ...breadcrumbRest, "@id": `${site.domain}${PATH}#breadcrumb` };
+
+const pageSchema = {
+  "@context": "https://schema.org",
+  "@graph": [articleSchema, breadcrumbNode, faqSchema],
+};
+
 export default function OutdoorBalconyLightingGuide() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            breadcrumbSchema([
-              { name: "Guides", path: "/guides" },
-              { name: CRUMB, path: PATH },
-            ])
-          ),
-        }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <section className="page-hero">
         <div className="wrap-tight">
@@ -111,7 +115,10 @@ export default function OutdoorBalconyLightingGuide() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="lede" style={{ marginTop: 22 }}>
-              Outdoor and balcony lighting starts with the chair, the door, the steps, and the gate, not a string of decorative dots. A covered sit-out and an open balcony are different jobs, so pick a fitting made for weather and a finish that can take salt air. Buy ready fittings at Celestial. Elor plans the house. Design services are free*.
+              The best balcony lighting ideas start with the chair, the door, and the steps, not a string of decorative dots. A covered sit-out and an open balcony are different jobs, so use a fitting made for the rain that reaches each spot, and a finish that can take salt air near the sea. Decorative lights come last.
+            </p>
+            <p className="lede" style={{ marginTop: 16 }}>
+              Buy ready fittings at Celestial. Elor plans the house. Design services are free*.
             </p>
           </Reveal>
         </div>
@@ -172,6 +179,26 @@ export default function OutdoorBalconyLightingGuide() {
               </div>
             </div>
             <div className="register-row">
+              <h2>Balcony lighting ideas that work in rain and at night</h2>
+              <div>
+                <p>Good balcony lighting ideas light the chair, the door, and the floor, with a fitting that suits the rain at that spot. Keep one warm white, aim every light at your own space, and save decorative strings for festivals.</p>
+                <ol style={{ marginTop: 16, paddingLeft: 20, listStyle: "decimal" }}>
+                  <li style={{ marginTop: 8 }}><strong>A wall light over the chair.</strong> It puts light on a face and a cup without glare. Where it suits: a covered sit-out, an open balcony, or a small flat balcony. On an open balcony, pick one made for open rain.</li>
+                  <li style={{ marginTop: 8 }}><strong>A ceiling light under the slab.</strong> One light over the seat, so the sitting area is lit from above. Where it suits: a covered sit-out, where there is a slab over the seat.</li>
+                  <li style={{ marginTop: 8 }}><strong>Low light at each step.</strong> A low light near the edge of each step, aimed down, so nobody trips on a wet night. Where it suits: steps up to the sit-out or the front door, and any balcony with a change in level.</li>
+                  <li style={{ marginTop: 8 }}><strong>A light at the door, on a switch by the door.</strong> Enough light to find the keys and see who is there. Where it suits: a covered sit-out, and any balcony door you use after dark.</li>
+                  <li style={{ marginTop: 8 }}><strong>A planter or a small tree, lit across.</strong> A few points aimed down or across the leaves, never into windows. Where it suits: a sit-out or an open balcony with plants, or one big planter on a small flat balcony.</li>
+                  <li style={{ marginTop: 8 }}><strong>One warm white everywhere.</strong> Use the same warm white on the balcony and the sit-out, so the front looks like one house. The numbers are in our <Link href="/guides/colour-of-light" style={{ color: "var(--gold)" }}>colour of light guide</Link>. Where it suits: every spot.</li>
+                  <li style={{ marginTop: 8 }}><strong>A soft graze on one feature wall.</strong> An up-down light on one wall with texture, such as laterite, stone, or timber. Where it suits: a covered sit-out wall or the facade. Skip it on a short, plain balcony wall, where it only makes two bright marks.</li>
+                  <li style={{ marginTop: 8 }}><strong>A fitting rated for the spot.</strong> A covered sit-out and an open balcony need different ratings. Take the number from the <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP rating chart for outdoor lights</Link>. Where it suits: an open balcony most of all, and a covered sit-out where the monsoon blows in from one side.</li>
+                  <li style={{ marginTop: 8 }}><strong>A timer or a dusk sensor, if you want one.</strong> The light comes on at dusk without a walk to the switch. Where it suits: the facade and the gate. A switch by the door is fine for the seat.</li>
+                  <li style={{ marginTop: 8 }}><strong>Fairy lights for festivals only.</strong> Fine for a festival or a wedding, but they do not light the seat, the door, or the steps. Where it suits: any balcony, after the useful light is in.</li>
+                </ol>
+                <h3 style={{ marginTop: 24 }}>Balcony light design for a small flat balcony</h3>
+                <p style={{ marginTop: 12 }}>Use one wall light that lights the floor and the chair, not the neighbour. If rain reaches that wall, it needs an outdoor-rated fitting, so check the rating in the IP guide. Skip the floodlight. It lights the road and the window next door more than your chair. When you shop for balcony lights, ask for the rating with the photo. The honest drawback: one wall light will not reach every plant pot. Add a planter light only if a point was planned for it.</p>
+              </div>
+            </div>
+            <div className="register-row">
               <h2>Covered sit-out vs an open balcony: what is the difference?</h2>
               <div>
                 <p>Rain reaches them differently, so they need different fittings. A sit-out under a slab gets splashes and blown spray. An open balcony, a terrace, or the sides of a courtyard open to the sky take driven monsoon rain from the side. A fitting that is fine under the slab can fail on an open wall.</p>
@@ -180,7 +207,7 @@ export default function OutdoorBalconyLightingGuide() {
               </div>
             </div>
             <div className="register-row">
-              <h2>What is an up-down light on a facade?</h2>
+              <h2>Facade lighting design: what is an up-down light?</h2>
               <div>
                 <p>An up-down light is a wall light that throws light both up and down the wall from one fitting. On a facade it is used to graze the wall: the light runs along the surface and shows the texture of laterite, plaster, or timber. It is not a floodlight.</p>
                 <p style={{ marginTop: 16 }}>A floodlight on a pole or a parapet lights the whole front at once. It also lights the road, the neighbour&apos;s bedroom window, and the eyes of anyone at the gate. A graze stays on your wall.</p>
@@ -210,12 +237,14 @@ export default function OutdoorBalconyLightingGuide() {
                     />
                   </div>
                 </figure>
+                <h3 style={{ marginTop: 24 }}>Outdoor wall light design: up-down or down-only?</h3>
+                <p style={{ marginTop: 12 }}>An up-down light grazes the wall and shows its texture, so it suits laterite, stone, or a pair of columns. A down-only light lights the floor and the door, which is what an entrance needs most. Aim both at your own wall, never at the road. The types of wall light, and where each one fails, are in the <Link href="/guides/wall-lighting-design" style={{ color: "var(--gold)" }}>wall lighting design guide</Link>.</p>
               </div>
             </div>
             <div className="register-row">
-              <h2>Gate lighting: how should a gate and compound wall be lit?</h2>
+              <h2>Gate and compound wall light design</h2>
               <div>
-                <p>Light the gate so you can see who is there. From the door, the latch, the bell, and a visitor&apos;s face should all be clear. Good gate lighting design is less about the fitting and more about where it sits and where it points.</p>
+                <p>Good compound wall light design starts at the gate: light it so you can see who is there. From the door, the latch, the bell, and a visitor&apos;s face should all be clear. Good gate lighting design is less about the fitting and more about where it sits and where it points.</p>
                 <ul className="check-list" style={{ marginTop: 16 }}>
                   <li><span className="tick">✓</span><strong>Gate pillars.</strong> Fix a pillar light on top of each pillar, or a wall light on the inner face. Aim it at the gate and the ground in front of it.</li>
                   <li><span className="tick">✓</span><strong>No glare.</strong> The facade rule applies here too. The light should not shine into the road or into the eyes of someone standing at the gate.</li>
@@ -307,7 +336,6 @@ export default function OutdoorBalconyLightingGuide() {
         <div className="wrap-tight">
           <div className="cta-ctas" style={{ marginTop: 30 }}>
             <MagneticButton href="/consultation" variant="gold">Book a consultation <span className="arr">→</span></MagneticButton>
-            <MagneticButton href={CELESTIAL} variant="ghost" external>See the range <span className="arr">→</span></MagneticButton>
           </div>
         </div>
       </section>
