@@ -275,12 +275,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "outdoor-balcony-lighting-kerala",
-    title: "Outdoor Lighting for Indian Homes (Kerala Tips)",
+    title: "Outdoor and Balcony Lighting Ideas for Homes",
     dek: "Light the seat, the door and the steps first, and choose fittings for the monsoon before the plaster goes on.",
     tag: "Technical",
     image: "/images/guides/outdoor-balcony-lighting-kerala/kerala-villa-facade-lighting.webp",
     imageAlt: "A tropical modern villa at night, with warm facade uplights, path lights along the driveway, and a lit balcony",
-    modified: "2026-12-07",
+    modified: "2026-12-17",
     related: ["ip-rating-for-outdoor-lights", "coastal-lighting-kerala", "home-lighting-design"],
   },
   {
