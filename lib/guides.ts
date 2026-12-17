@@ -245,12 +245,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "downlight-placement",
-    title: "Downlight Placement in India (Kerala Tips)",
+    title: "Downlight and Spot Light Placement for Homes",
     dek: "Start from the furniture, hide the lamp in a deep fitting, and plan the spots with the fan, cove and chandelier.",
     tag: "Technical",
     image: "/images/guides/downlight-placement/downlights-over-living-room-seating.webp",
     imageAlt: "Recessed downlights placed over a sofa and coffee table, with a ceiling fan on a separate point",
-    modified: "2026-11-19",
+    modified: "2026-12-17",
     related: ["why-downlights-glare", "cove-lighting-kerala", "ceiling-and-lighting-design"],
   },
   {
