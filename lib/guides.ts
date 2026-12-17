@@ -325,12 +325,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "wardrobe-lighting-design",
-    title: "Wardrobe Lighting Design for Indian Homes",
+    title: "Wardrobe Lighting: Profile and Sensor Light Ideas",
     dek: "Light the shelves from the front, switch with the door or a sensor, and give the carpenter the drawing before the shutters go on.",
     tag: "Technical",
     image: "/images/guides/bedroom-lighting-design/bedroom-dome-pendant.webp",
     imageAlt: "A bedroom with a black ribbed dome pendant lighting the desk beside the bed",
-    modified: "2026-12-03",
+    modified: "2026-12-17",
     related: ["bedroom-lighting-design", "home-lighting-design", "colour-of-light", "how-a-lighting-plan-is-built"],
   },
   {
