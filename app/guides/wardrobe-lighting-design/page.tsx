@@ -9,12 +9,23 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Reveal } from "@/components/motion/Reveal";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 
-const TITLE = "Wardrobe Lighting Design for Indian Homes";
-const H1 = "Wardrobe lighting design: light the shelves from the front";
+const TITLE = "Wardrobe Lighting: Profile and Sensor Light Ideas";
+const H1 = "Wardrobe lighting: light the shelves from the front";
 const CRUMB = "Wardrobe Lighting Design";
 const DESC =
-  "Wardrobe lighting design for Indian homes: profile lights inside, door or sensor switching, a lit dressing mirror, and a drawing for the carpenter first.";
+  "Wardrobe lighting ideas for Indian homes: profile lights at the shelf front, a sensor or door switch, a lit dressing mirror, and a drawing for the carpenter.";
 const PATH = "/guides/wardrobe-lighting-design";
+const rowHeadStyle = {
+  padding: "14px 18px",
+  borderBottom: "1px solid var(--line)",
+  verticalAlign: "top",
+  textAlign: "left",
+  fontSize: 14,
+  letterSpacing: 0,
+  textTransform: "none",
+  fontWeight: 500,
+  color: "var(--text)",
+} as const;
 const HERO_IMAGE = "/images/guides/wardrobe-lighting-design/wardrobe-lighting-diagram.webp";
 const HERO_ALT =
   "Wardrobe lighting design with profile lights at the shelves and a mirror lit from both sides";
@@ -106,14 +117,16 @@ function Numbered({ items }: { items: string[] }) {
 const faqs = [
   { q: "What is the best light for inside a wardrobe?", a: "An LED strip in an aluminium profile with a diffuser, placed at the shelf front or along the hanging rail. It gives an even line of light close to the clothes and stays hidden when the door is open." },
   { q: "Should wardrobe lights be warm or cool white?", a: "Match the rest of the bedroom, and keep one colour inside the wardrobe and at the mirror. Good colour rendering matters more than warm or cool, because it decides whether clothes look true." },
-  { q: "Can I add lights to a wardrobe that is already built?", a: "Yes, but with limits. Surface strips can be stuck or screwed on, and the cable can be run along an edge. Recessed profiles are much easier before the wardrobe is made, because they need cuts and a hidden cable route." },
+  { q: "Can I add a wardrobe profile light later?", a: "Yes, but with limits. On a wardrobe that is already built, a surface profile or strip can be stuck or screwed on, and the cable can be run along an edge. Recessed profiles are much easier before the wardrobe is made, because they need cuts and a hidden cable route." },
   { q: "Do wardrobe lights need a sensor?", a: "No. A hinged wardrobe works well with a door switch. Sensors suit sliding shutters and walk-ins. A walk-in dressing room should also have a wall switch." },
+  { q: "What is a wardrobe sensor light?", a: "It is a light that turns on when you open the wardrobe or reach in. It suits sliding shutters and walk-ins, where there is no single hinge for a door switch. The catch: if it is placed badly, it can switch on when you do not want it, or miss you." },
 ];
 
 const articleSchema = {
-  "@context": "https://schema.org",
   "@type": "Article",
-  headline: H1,
+  "@id": `${site.domain}${PATH}#article`,
+  headline: TITLE,
+  alternativeHeadline: H1,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
@@ -125,16 +138,27 @@ const articleSchema = {
   datePublished: "2026-12-03",
   dateModified: MODIFIED,
   mainEntityOfPage: `${site.domain}${PATH}`,
+  inLanguage: "en-IN",
 };
 
 const faqSchema = {
-  "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": `${site.domain}${PATH}#faq`,
   mainEntity: faqs.map((f) => ({
     "@type": "Question",
     name: f.q,
     acceptedAnswer: { "@type": "Answer", text: plain(f.a) },
   })),
+};
+
+const { "@context": _bcContext, ...breadcrumbNode } = breadcrumbSchema([
+  { name: "Guides", path: "/guides" },
+  { name: CRUMB, path: PATH },
+]);
+
+const pageSchema = {
+  "@context": "https://schema.org",
+  "@graph": [articleSchema, breadcrumbNode, faqSchema],
 };
 
 export const metadata: Metadata = {
@@ -157,19 +181,7 @@ export const metadata: Metadata = {
 export default function WardrobeLightingDesignGuide() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            breadcrumbSchema([
-              { name: "Guides", path: "/guides" },
-              { name: CRUMB, path: PATH },
-            ])
-          ),
-        }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <section className="page-hero">
         <div className="wrap-tight">
@@ -187,7 +199,7 @@ export default function WardrobeLightingDesignGuide() {
               <Rich text={"Wardrobe lighting design works best from the front and from inside, not from the middle of the room. Put a profile strip at each shelf front or along the hanging rail. Switch it with the door or a sensor. Light the mirror from both sides. Give the carpenter the drawing before the shutters go on."} />
             </p>
             <p className="lede" style={{ marginTop: 16 }}>
-              <Rich text={"This guide is for anyone in India fitting out a bedroom with a carpenter or a modular wardrobe maker. It covers hinged and sliding wardrobes, lofts, and walk-in dressing rooms. The hard part is getting the channel, the cable and the driver into the wardrobe before the laminate goes on."} />
+              <Rich text={"This guide is for anyone in India fitting out a bedroom with a carpenter or a modular wardrobe maker. It covers where to put a light in wardrobe shelves and rails, for hinged and sliding wardrobes, lofts, and walk-in dressing rooms. The hard part is getting the channel, the cable and the driver into the wardrobe before the laminate goes on."} />
             </p>
           </Reveal>
         </div>
@@ -228,28 +240,94 @@ export default function WardrobeLightingDesignGuide() {
               <Para text={"One test covers all of these. Open the door and look in from where you would stand. If you can see the bright dots of the strip, it is in the wrong place or needs a better cover."} />
               <Para text={"You do not need every spot. A small hinged wardrobe may only need one strip at the rail."} />
             </Row>
-            <Row title={"Profile lights, strips and the carpenter"}>
-              <Para first text={"A wardrobe profile light is an LED strip inside an aluminium channel with a diffuser on top. The channel holds the strip straight. The diffuser softens the dots into an even line. The profile can be cut into the shelf edge or the side panel, so it sits flush, or fixed on the surface."} />
+            <Row title={"Wardrobe lighting ideas by wardrobe type"}>
+              <Para first text={"The right wardrobe light depends on how the shutters open. Hinged doors suit a door switch, sliding shutters and walk-ins suit a sensor, and every type is lit at the shelf fronts and the rail."} />
+            </Row>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap-tight">
+          <div className="spec-wrap" style={{ marginTop: 0 }}>
+            <table className="spec-table">
+              <caption style={{ textAlign: "left", padding: "14px 18px 0", color: "var(--text)" }}>Wardrobe lighting ideas by wardrobe type</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Wardrobe type</th>
+                  <th scope="col">Where the light goes</th>
+                  <th scope="col">How it switches</th>
+                  <th scope="col">One note</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Hinged wardrobe</th>
+                  <td>A strip at each shelf front and one at the hanging rail. Vertical side strips if it is a tall hanging space with few shelves.</td>
+                  <td>Door switch</td>
+                  <td>A small one may only need one strip at the rail. The shutter must close fully, or the light stays on.</td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Sliding wardrobe</th>
+                  <td>Shelf-front strips and a strip at the hanging rail.</td>
+                  <td>Motion sensor</td>
+                  <td>There is no single hinge to trigger a door switch. A badly placed sensor can miss you.</td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Walk-in or dressing room</th>
+                  <td>Lights over the walkway, in front of the hanging space, plus lit shelves and rails.</td>
+                  <td>Motion sensor for the shelves, plus a wall switch</td>
+                  <td>Keep one colour of light throughout, and light the mirror from both sides.</td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Loft and top cabinets</th>
+                  <td>A small light inside the loft.</td>
+                  <td>Door switch or wall switch</td>
+                  <td>A glow on top of the wardrobe is a cove. It only works if the gap above is planned for it.</td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Glass or profile-frame shutters</th>
+                  <td>Strips hidden behind the shelf edge or the side panel.</td>
+                  <td>Door switch if hinged, sensor if sliding</td>
+                  <td>You can see the lights through the glass, so keep the colour the same on every shelf.</td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>A wardrobe that is already built</th>
+                  <td>Surface strips, stuck or screwed on, with the cable run along an edge.</td>
+                  <td>Door switch if hinged, sensor if sliding</td>
+                  <td>Recessed profiles are much easier before the wardrobe is made.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <div className="register">
+            <Row title={"What is a wardrobe profile light?"}>
+              <Para first text={"A wardrobe profile light is an LED strip inside an aluminium channel with a diffuser on top. The channel holds the strip straight. The diffuser softens the dots into an even line. The profile can be cut into the shelf edge or the side panel, so it sits flush, or fixed on the surface. So when you buy an LED light for wardrobe shelves, ask for the strip, the channel and the diffuser together."} />
               <Para text={"Recessed profiles look neat, but they are carpentry work. Before the laminate goes on, the carpenter needs to know three things:"} />
-              <Numbered items={["**Where the channel goes.** Which shelves, which side panels, and how deep the cut is.", "**How the cable runs.** Hidden behind the back panel or inside the carcass, not stapled across a shelf.", "**Where the driver sits.** The driver powers the strip. It needs a spot you can reach later, such as a loft or a panel you can open, not sealed behind a fixed board."]} />
+              <Bullets items={["**Where the channel goes.** Which shelves, which side panels, and how deep the cut is.", "**How the cable runs.** Hidden behind the back panel or inside the carcass, not stapled across a shelf.", "**Where the driver sits.** The driver powers the strip. It needs a spot you can reach later, such as a loft or a panel you can open, not sealed behind a fixed board."]} />
               <Para text={"Ask the electrician to bring a point to the wardrobe while the walls are still open. A point behind a wardrobe is much easier to plan than to add."} />
               <Para text={"The cleanest way is to draw the wardrobe with the rest of the bedroom. Our guide on [how a lighting plan is built](/guides/how-a-lighting-plan-is-built) shows how the drawing comes together."} />
             </Row>
-            <Row title={"Door switches and sensor lights"}>
+            <Row title={"Wardrobe sensor light or door switch: which one?"}>
               <Para first text={"You have three common ways to switch wardrobe lights:"} />
               <Bullets items={["**Door switch.** Suits hinged doors. The light comes on when you open the shutter and goes off when you close it. This is the simplest choice for most bedrooms.", "**Motion sensor.** Suits sliding shutters and walk-ins, where there is no single hinge to trigger a switch. It turns on when you reach in or walk past.", "**Wall switch.** Suits a walk-in dressing room you spend time in. You choose when it is on."]} />
               <Para text={"There are trade-offs. A door switch needs the shutter to close fully, or the light stays on. A sensor can switch on when you do not want it to, or miss you if it is placed badly. Pick the switching when you draw the wardrobe, because each needs its wire in a different place."} />
             </Row>
             <Row title={"How should a walk-in wardrobe or dressing room be lit?"}>
-              <Para first text={"Light it like a small room, with the shelves lit on top. A walk-in needs:"} />
+              <Para first text={"Light it like a small room, with the shelves lit on top. Walk in wardrobe lighting needs:"} />
               <Bullets items={["**General light** that does not cast your shadow on the rail. Lights placed over the walkway, in front of the hanging space, work better than one fitting in the middle.", "**Lit shelves and rails**, as above, so you can see the back of each shelf.", "**A mirror lit from both sides**, so you see your face and clothes without shadows.", "**One colour of light throughout.** Mixed colours make the same shirt look different on the rail and at the mirror."]} />
               <Para text={"Give the dressing room a wall switch even if the shelves use sensors. You will want it on while you get ready."} />
             </Row>
-            <Row title={"How should the dressing mirror be lit?"}>
+            <Row title={"How should a dressing table mirror light be placed?"}>
               <Para first text={"Light the mirror from either side of your face, not only from above. A light overhead puts shadows under the eyes and chin. Lights on both sides fill those shadows and show you as others see you. This matches the advice in our [bedroom lighting design](/guides/bedroom-lighting-design) and [bathroom lighting design](/guides/bathroom-lighting-design) guides."} />
               <Para text={"Colour matters here too. Choose light with good colour rendering, so a maroon kurta does not look brown and navy does not look black. The numbers to ask for are in [warm white vs cool white: Kelvin, CRI and beam angle](/guides/colour-of-light)."} />
             </Row>
-            <Row title={"Lofts, top cabinets and glass shutters"}>
+            <Row title={"How do you light lofts, top cabinets and glass shutters?"}>
               <Para first text={"A deep loft is hard to see into. A small light inside, on a door switch or a wall switch, saves you from using a phone torch to find a suitcase."} />
               <Para text={"Some people add a soft glow on top of the wardrobe, against the ceiling. That is a cove, and it works when the gap above the wardrobe is planned for it. The details are in our [cove lighting guide](/guides/cove-lighting-kerala)."} />
               <Para text={"Glass shutters and profile-frame shutters show the inside of the wardrobe. That means you see the lights too. Keep the strips hidden behind the shelf edge or the side panel, and keep the colour the same on every shelf."} />
@@ -259,7 +337,7 @@ export default function WardrobeLightingDesignGuide() {
               <Para text={"Lighting will not stop damp or mould. That is a matter of air and ventilation. If your home is near the coast, our guide to [coastal lighting](/guides/coastal-lighting-kerala) covers what lasts in salty, humid air."} />
             </Row>
             <Row title={"Ready fittings or a plan?"}>
-              <Para first text={"If the wardrobe is simple, ready profiles and strips may be enough. Look for them at [Celestial Lights, our sister store](https://www.celestiallights.in). It offers wholesale best rates and can match any quote."} />
+              <Para first text={"If the wardrobe is simple, ready profiles and strips may be enough. For ready fittings, talk to [Celestial Lights, our sister store](https://www.celestiallights.in). It offers wholesale best rates and can match any quote."} />
               <Para text={"If the wardrobe is still on paper, Elor can draw its lighting with the rest of the bedroom: the profiles, the cable route, the driver and the switching. The whole-house view is in [home lighting design](/guides/home-lighting-design)."} />
             </Row>
           </div>
@@ -293,7 +371,7 @@ export default function WardrobeLightingDesignGuide() {
           <p className="lede">
             <Rich text={"If the bedroom is still being planned, [book a lighting consultation](/consultation) and draw the wardrobe before the carpenter starts. Design services are free*."} />
           </p>
-          <h2 className="h-lg" style={{ marginTop: 40 }}>Related guides</h2>
+          <h2 className="h-lg" style={{ marginTop: 40 }}>More guides</h2>
           <p className="lede" style={{ marginTop: 16 }}>
             <span key="https://www.elorlighting.com/guides/bedroom-lighting-design">
               {""}<Link href="/guides/bedroom-lighting-design" style={{ color: "var(--gold)" }}>Bedroom lighting design</Link>
