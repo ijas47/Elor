@@ -285,12 +285,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "dining-room-lighting-design",
-    title: "Dining Room Lighting Design: Start With the Table",
+    title: "Dining Room Lighting Design and Table Light Ideas",
     dek: "Size the light to the table, hang it 75 to 90 cm above the top, and give it its own switch.",
     tag: "Technical",
     image: "/images/guides/chandelier-size-calculator/dining-chandelier-scale.webp",
     imageAlt: "A brass chandelier hanging over a dining table in a modern apartment, sized to the table rather than the whole room",
-    modified: "2026-11-20",
+    modified: "2026-12-18",
     related: ["chandelier-size-calculator", "chandelier-for-living-room", "chandelier-with-ceiling-fan", "home-lighting-design"],
   },
   {

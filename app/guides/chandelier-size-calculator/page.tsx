@@ -268,7 +268,8 @@ export default function SizeCalculatorGuide() {
             <p className="form-note" style={{ marginTop: 12 }}>
               Fan separation is centre-to-centre, using the upper diameter in each row. For living-room layouts, see{" "}
               <a href="/guides/chandelier-for-living-room">chandelier for a living room</a>. For fan clearance layouts, see{" "}
-              <a href="/guides/chandelier-with-ceiling-fan">chandelier with a ceiling fan</a>.
+              <a href="/guides/chandelier-with-ceiling-fan">chandelier with a ceiling fan</a>. For the light over the table, see{" "}
+              <a href="/guides/dining-room-lighting-design">dining room lighting design</a>.
             </p>
           </Reveal>
         </div>

@@ -390,7 +390,7 @@ export default function LivingRoomLightingDesignGuide() {
                   <Image src="/images/guides/colour-of-light/warm-living-dining-light.webp" alt={"Living room lighting idea: a living and dining room in warm light, with a glowing cove and a brass pendant"} fill sizes="(max-width: 760px) 100vw, 480px" style={{ objectFit: "cover" }} />
                 </div>
               </figure>
-              <Para text={"Many halls open straight into the dining area. Give each end its own ceiling feature and its own decorative light, so neither end is lit from the wrong place."} />
+              <Para text={"Many halls open straight into the dining area. Give each end its own ceiling feature and its own decorative light, so neither end is lit from the wrong place. The dining end is covered in our [dining room lighting design](/guides/dining-room-lighting-design) guide."} />
               <h3 style={{ marginTop: 24, fontSize: "1.05rem" }}>{"10. A sit-out lit as its own room"}</h3>
               <figure style={{ marginTop: 14, marginBottom: 0 }}>
                 <div
