@@ -40,7 +40,7 @@ const faqs = [
   { q: "Can I use an ordinary ceiling light in a bathroom?", a: "Not near the shower, and not if the room stays damp for months, as Kerala bathrooms often do. Use a fitting meant for moisture. A qualified electrician should confirm the rating and the wiring. How IP ratings work is in our IP rating guide. A Kerala bathroom fitting near the shower wants IP44 or better, as that guide already says." },
   { q: "Do I need a separate mirror circuit?", a: "Yes, if you can. The mirror light is the one you use to see your face. It should work without turning the whole ceiling on." },
   { q: "Can I put a light inside the shower?", a: "Only a fitting rated for that spot, and only if a qualified electrician agrees the point and the wiring. Our IP rating guide says a fitting near the shower wants IP44 or better. Do not assume any fitting is safe inside the shower until the electrician has checked it." },
-  { q: "Is design free?", a: "Design services are free*. *T&C apply. Elor writes the plan for the house." },
+  { q: "Is design free?", a: "Design services are free*. Elor writes the plan for the house." },
 ];
 
 const faqBodies = [
@@ -48,7 +48,7 @@ const faqBodies = [
   <>Not near the shower, and not if the room stays damp for months, as Kerala bathrooms often do. Use a fitting meant for moisture. A qualified electrician should confirm the rating and the wiring. How IP ratings work is in our <Link href="/guides/ip-rating-for-outdoor-lights" style={{ color: "var(--gold)" }}>IP rating guide</Link>. A Kerala bathroom fitting near the shower wants IP44 or better, as that guide already says.</>,
   <>Yes, if you can. The mirror light is the one you use to see your face. It should work without turning the whole ceiling on.</>,
   <>Only a fitting rated for that spot, and only if a qualified electrician agrees the point and the wiring. Our IP rating guide says a fitting near the shower wants IP44 or better. Do not assume any fitting is safe inside the shower until the electrician has checked it.</>,
-  <>Design services are free*. *T&C apply. Elor writes the plan for the house.</>,
+  <>Design services are free*. Elor writes the plan for the house.</>,
 ];
 
 const articleSchema = {
@@ -108,7 +108,7 @@ export default function BathroomLightingGuide() {
           </Reveal>
           <Reveal delay={0.12}>
             <p className="lede" style={{ marginTop: 22 }}>
-              Plan bathroom lighting before the tiles go on. Use a fitting rated for a damp room, especially near the shower. Light the mirror from the sides or a front-facing bar, not only a downlight above your head. Ready fittings are at <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>. Elor can plan the house. Design services are free*. *T&C apply.
+              Plan bathroom lighting before the tiles go on. Use a fitting rated for a damp room, especially near the shower. Light the mirror from the sides or a front-facing bar, not only a downlight above your head. Ready fittings are at <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>. Elor can plan the house. Design services are free*.
             </p>
           </Reveal>
         </div>

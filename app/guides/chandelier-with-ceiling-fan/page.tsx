@@ -141,7 +141,7 @@ export default function CeilingFanGuide() {
               blade tips, and the two never share a circuit. Ready pieces are
               at{" "}
               <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>.
-              {" "}Design services are free*. *T&C apply.
+              {" "}Design services are free*.
             </p>
           </Reveal>
         </div>

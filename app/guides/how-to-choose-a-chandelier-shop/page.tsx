@@ -242,7 +242,7 @@ export default function ChooseAShopGuide() {
               <li><span className="tick">✓</span>Firm pricing after design approval, before fabrication starts.</li>
               <li><span className="tick">✓</span>Ready pieces are at{" "}
                 <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>
-                . Design services are free*. *T&C apply.</li>
+                . Design services are free*.</li>
             </ul>
           </Reveal>
         </div>
