@@ -155,7 +155,7 @@ export default function SizeCalculatorGuide() {
               height from standard rules, not a final specification. Check
               ceiling-fan clearance and whether the false ceiling can take
               the weight. Elor measures on site before making a custom piece.
-              If a ready size fits, buy it from Celestial Lights. Design services are free*. *T&C apply.
+              If a ready size fits, buy it from Celestial Lights. Design services are free*.
             </p>
           </Reveal>
         </div>

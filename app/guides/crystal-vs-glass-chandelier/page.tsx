@@ -166,7 +166,7 @@ export default function MaterialsComparisonGuide() {
               Elor Lighting designs custom pieces and lighting plans. Ready
               fittings in these materials are sold by our sister shop,{" "}
               <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>.
-              {" "}Design services are free*. *T&C apply.
+              {" "}Design services are free*.
             </p>
           </Reveal>
         </div>

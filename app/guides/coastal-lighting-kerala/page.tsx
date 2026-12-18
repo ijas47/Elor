@@ -290,7 +290,7 @@ export default function CoastalLightingGuide() {
             <p className="lede" style={{ marginTop: 22 }}>
               Ready fittings are at{" "}
               <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights</a>
-              . Ask for the finish and the IP rating with the photo. Design services are free*. *T&C apply.
+              . Ask for the finish and the IP rating with the photo. Design services are free*.
             </p>
           </Reveal>
         </div>
