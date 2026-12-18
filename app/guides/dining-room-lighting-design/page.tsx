@@ -9,11 +9,22 @@ import { Reveal } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 
-const TITLE = "Dining Room Lighting Design: Start With the Table";
+const TITLE = "Dining Room Lighting Design and Table Light Ideas";
 const CRUMB = "Dining Room Lighting Design";
 const DESC =
-  "Dining room lighting design: centre the light on the table, hang it 75 to 90 cm above the top, give it its own switch, and keep it clear of the fan.";
+  "Dining room lighting ideas for Indian homes: size the hanging light to the table, hang it 75 to 90 cm above the top, and give the dining hall a soft fill.";
 const PATH = "/guides/dining-room-lighting-design";
+const rowHeadStyle = {
+  padding: "14px 18px",
+  borderBottom: "1px solid var(--line)",
+  verticalAlign: "top",
+  textAlign: "left",
+  fontSize: 14,
+  letterSpacing: 0,
+  textTransform: "none",
+  fontWeight: 500,
+  color: "var(--text)",
+} as const;
 const CELESTIAL = "https://www.celestiallights.in";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
 
@@ -49,12 +60,20 @@ const faqs = [
     q: "What if the table will move later?",
     a: "Mark two anchor points in the slab while the ceiling is still open, so the light can follow the table. A downlight centred on an empty drawing lands on nobody once the table moves, so plan from the furniture.",
   },
+  {
+    q: "Should I use one chandelier or three pendants over a dining table?",
+    a: "Use one chandelier over a round or square table, sized to half to two-thirds of the table's short side. Use a linear piece or more than one pendant over a long table, with each piece sized to the table so both ends get light. Hang either choice 75 to 90 cm above the tabletop, and keep 2.1 m head clearance anywhere people walk.",
+  },
+  {
+    q: "What is the best dining table hanging light?",
+    a: "The best dining table hanging light is one sized to your table, centred over it, and hung 75 to 90 cm above the top on its own switch. For ready pieces you can look at Celestial Lights, our sister store. If nothing ready fits your table, ceiling or finish, Elor makes a custom piece.",
+  },
 ];
 
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Dining room lighting design: start with the table",
+  headline: TITLE,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
@@ -126,7 +145,7 @@ export default function DiningRoomLightingDesignGuide() {
       <section className="sec" style={{ paddingTop: 0 }}>
         <div className="wrap-tight">
           <p className="lede">
-            Most dining tables in Indian homes do not sit in a room of their own. They share a long hall with the sofas, or sit between the living room and the kitchen. That is why a light picked for the whole room so often ends up too big, too high, or over the wrong spot. This guide is the dining plan. The{" "}
+            Most dining tables in Indian homes do not sit in a room of their own. They sit in a combined living-dining hall with the sofas, or between the living room and the kitchen. That is why a light picked for the whole room so often ends up too big, too high, or over the wrong spot. This guide is the dining plan. The{" "}
             <Link href="/guides/chandelier-size-calculator" style={link}>chandelier size calculator</Link> does the maths.
           </p>
         </div>
@@ -151,6 +170,14 @@ export default function DiningRoomLightingDesignGuide() {
               </div>
             </div>
             <div className="register-row">
+              <h2>Chandelier or pendants over the dining table?</h2>
+              <div>
+                <p>One chandelier suits a round or square table, while a long table works better with a linear piece or more than one pendant, each sized to the table. Both options follow the same rules: size the dining table light to the table, not the room, and hang it 75 to 90 cm above the tabletop.</p>
+                <p style={{ marginTop: 16 }}>A single dining room chandelier centres the light on a round or square table, so every seat gets the same pool of light. Put one round chandelier over a long table and the two ends go dim. A linear fitting or more than one pendant light over dining table spreads light along the full length instead.</p>
+                <p style={{ marginTop: 16 }}>The trade-off with multiple pendants is wiring. Each drop needs its ceiling point lined up with the table before the false ceiling closes, and every piece still has to respect the 2.1 m minimum head clearance rule anywhere people walk.</p>
+              </div>
+            </div>
+            <div className="register-row">
               <h2>What other light does a dining area need?</h2>
               <div>
                 <p>More than the piece over the table. When the chandelier is dimmed for dinner, the rest of the room should not go dark.</p>
@@ -162,6 +189,74 @@ export default function DiningRoomLightingDesignGuide() {
                 <p style={{ marginTop: 16 }}>In a combined hall, plan the living, dining and kitchen lights together so the ends of the room do not compete. The <Link href="/guides/chandelier-for-living-room" style={link}>living room guide</Link> covers the seating side.</p>
               </div>
             </div>
+            <div className="register-row">
+              <h2>Dining room lighting ideas for Indian homes</h2>
+              <div>
+                <p>Pick the fitting from your table shape and how the room around it works, not from a showroom photo. Good dining light design pairs the piece over the table with a soft fill and the right slab anchor, especially when the dining area sits inside a larger hall.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap-tight">
+          <div className="spec-wrap" style={{ marginTop: 0 }}>
+            <table className="spec-table">
+              <thead>
+                <tr>
+                  <th scope="col">Dining set-up</th>
+                  <th scope="col">What to hang</th>
+                  <th scope="col">What else the room needs</th>
+                  <th scope="col">Link</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Round or square table</th>
+                  <td>One dining room chandelier or single pendant, sized to half to two-thirds of the table&apos;s short side (a 1 m wide table takes a 50 to 65 cm fixture), hung 75 to 90 cm above the top.</td>
+                  <td>Its own switch, plus a soft fill from a cove or downlights on a separate dimmer, kept away from the seated eye.</td>
+                  <td><Link href="/guides/chandelier-size-calculator" style={link}>Chandelier size calculator</Link></td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Long table</th>
+                  <td>A linear piece that follows the table&apos;s length, or more than one pendant light over dining table, each sized to the table, hung 75 to 90 cm above the top.</td>
+                  <td>Separate dimmers for the table light and the room fill so the hall does not go dark when dinner lights are low.</td>
+                  <td><Link href="/guides/downlight-placement" style={link}>Downlight placement</Link></td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Dining end of a living-dining hall</th>
+                  <td>In dining hall lighting design, give the dining end its own table light centred on the table, kept clear of the seating fan (about 1.50 m centre to centre for a 1200 mm fan and a 60 cm fixture).</td>
+                  <td>Plan the seating light and dining light together so the two ends of the hall do not compete.</td>
+                  <td><Link href="/guides/living-room-lighting-design" style={link}>Living room lighting design</Link></td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Dining between kitchen and living room</th>
+                  <td>One table-sized fitting hung 75 to 90 cm above the top, with spots in a 24° to 36° beam if you want extra focus on the table.</td>
+                  <td>Match the kitchen at 3000K so dining light design keeps food looking the same on the counter and on the plate.</td>
+                  <td><Link href="/guides/colour-of-light" style={link}>Kelvin, CRI and beam angle</Link></td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>A table that may move</th>
+                  <td>Hang 75 to 90 cm above the seated position, or plan for 2.1 m minimum head clearance if the table moves aside and people walk under the fitting.</td>
+                  <td>Mark two anchor points in the slab while the ceiling is open so the light can follow the table.</td>
+                  <td><Link href="/guides/chandelier-with-ceiling-fan" style={link}>Chandelier with a ceiling fan</Link></td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>False ceiling over the table</th>
+                  <td>Any fitting sized to the table, anchored into the slab rather than the gypsum or POP finish.</td>
+                  <td>Mark the slab anchor while the ceiling is open and build the false ceiling around it.</td>
+                  <td><Link href="/guides/false-ceiling-chandelier-weight" style={link}>False-ceiling chandelier weight</Link></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <div className="register">
             <div className="register-row">
               <h2>How do ceiling fans and false ceilings change the plan?</h2>
               <div>
