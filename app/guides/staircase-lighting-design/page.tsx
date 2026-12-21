@@ -11,11 +11,11 @@ import { MagneticButton } from "@/components/motion/MagneticButton";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 import { guideArticles } from "@/lib/guide-articles";
 
-const TITLE = "Staircase Lighting Design for Indian Homes";
+const TITLE = "Staircase Lighting Design: Treads and Chandeliers";
 const H1 = "Staircase lighting design: light the tread, hang the void";
 const CRUMB = "Staircase Lighting Design";
 const DESC =
-  "Staircase lighting design for Indian homes: light each tread without glare, hang the void piece from the slab, and keep the fan clear of the cascade.";
+  "Staircase lighting design for Indian homes: stair lighting for each tread, a chandelier or cascade in the stair void, landing lights and night switches.";
 const PATH = "/guides/staircase-lighting-design";
 const CELESTIAL = "https://www.celestiallights.in";
 const HERO_IMAGE = "/images/guides/staircase-lighting-design/crystal-cascade-staircase.webp";
@@ -125,7 +125,7 @@ const faqs = [
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: H1,
+  headline: TITLE,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
@@ -247,7 +247,7 @@ export default function StaircaseLightingDesignGuide() {
               <Para text="The catch with wall and tread lights is timing. Each one needs a wire in the wall or the tread, so the points have to be marked before the plaster and the stone go on. Adding them later means cutting finished walls." />
             </Row>
 
-            <Row title="How does staircase lighting change by stair type?">
+            <Row title="Staircase lighting ideas by stair type">
               <Para first text="The rule stays the same on every stair: light the tread edge, hide the lamp, and switch from both ends. Where the light and the switch go depends on the shape of the stair." />
               <Sub
                 title="Straight flight against a wall"
