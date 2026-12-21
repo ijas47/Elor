@@ -305,12 +305,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "hallway-lighting-design",
-    title: "Hallway Lighting Design for Indian Homes",
+    title: "Hallway Lighting Design: Corridor and Foyer Ideas",
     dek: "Light the walls, space the fittings along the passage, and switch from both ends.",
     tag: "Technical",
     image: "/photos/lobby-wide.jpg",
     imageAlt: "A lobby with lit wall panels, linear ceiling lights and a crystal ceiling piece over two curved sofas",
-    modified: "2026-11-30",
+    modified: "2026-12-21",
     related: ["staircase-lighting-design", "bedroom-lighting-design", "downlight-placement", "home-lighting-design"],
   },
   {

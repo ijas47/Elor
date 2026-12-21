@@ -10,16 +10,27 @@ import { Reveal } from "@/components/motion/Reveal";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 import { guideArticles } from "@/lib/guide-articles";
 
-const TITLE = "Hallway Lighting Design for Indian Homes";
+const TITLE = "Hallway Lighting Design: Corridor and Foyer Ideas";
 const H1 = "Hallway lighting design: light the walls as well as the floor";
 const CRUMB = "Hallway Lighting Design";
 const DESC =
-  "Hallway lighting design for Indian homes: light the walls so a corridor does not feel like a tunnel, switch from both ends, and keep a low light for night.";
+  "Hallway lighting design for Indian homes: corridor lighting fixtures that light the walls, two-way switching, a foyer piece and a low night light.";
 const PATH = "/guides/hallway-lighting-design";
 const HERO_IMAGE = "/images/guides/hallway-lighting-design/hallway-lighting-diagram.webp";
 const HERO_ALT =
   "Diagram of a hallway with wall lights spaced evenly along one wall, small ceiling lights and a switch at each end";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
+const rowHeadStyle = {
+  padding: "14px 18px",
+  borderBottom: "1px solid var(--line)",
+  verticalAlign: "top",
+  textAlign: "left",
+  fontSize: 14,
+  letterSpacing: 0,
+  textTransform: "none",
+  fontWeight: 500,
+  color: "var(--text)",
+} as const;
 const others = guideArticles.filter((item) => item.slug !== "hallway-lighting-design");
 function plain(text: string) {
   return text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, "$1");
@@ -125,12 +136,16 @@ const faqs = [
     q: "Can I use a chandelier in a foyer?",
     a: "Yes, if the height allows. Keep the bottom at least 2.1 m above where people walk, fix it to the slab, not the false ceiling, and size it to the space. A double-height foyer is measured on site.",
   },
+  {
+    q: "Which hallway lighting fixtures are best for a narrow passage?",
+    a: "Use slim fittings that do not stick out, such as shallow wall lights set at a height nobody's head will meet. In a very tight passage where any wall fitting takes space, a slim ceiling fitting is often the better choice.",
+  },
 ];
 
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: H1,
+  headline: TITLE,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
@@ -216,7 +231,7 @@ export default function HallwayLightingDesignGuide() {
           </Reveal>
           <Reveal delay={0.16}>
             <p className="lede" style={{ marginTop: 16 }}>
-              <Rich text={"A corridor, an entrance foyer and the passage to the bedrooms are often left to the end of the plan. Then they get one bright point in the ceiling and feel like a tunnel. This guide covers where the lights go, how to switch them, and what to do about colour, art and the foyer."} />
+              <Rich text={"A corridor, an entrance foyer and the passage to the bedrooms are often left to the end of the plan. Then they get one bright point in the ceiling and feel like a tunnel. This guide covers which hallway lighting fixtures suit each space, where they go, how to switch them, and what to do about colour, art and the foyer."} />
             </p>
           </Reveal>
         </div>
@@ -250,7 +265,7 @@ export default function HallwayLightingDesignGuide() {
               <Para first text={"Light that falls only on the floor. A row of downlights pointing straight down leaves bright pools on the tiles and dark walls between them. The eye reads a space by its walls and ceiling, so the passage still feels dim, even when the floor is bright."} />
               <Para text={"The second cause is glare. In a room you sit down and look across. In a corridor you walk toward each fitting, so you look up into it at an angle, one lamp after another. If the lamp sits near the mouth of the fitting, you see it. The fix is a deeper fitting that holds the lamp up out of view, as set out in [why downlights glare](/guides/why-downlights-glare)."} />
             </Row>
-            <Row title={"Where should lights go in a corridor?"}>
+            <Row title={"Where should corridor lighting fixtures go?"}>
               <Para first text={"Along the full length, evenly, with light reaching the walls. One fitting in the middle of a long corridor leaves both ends dark, and those ends are where the doors are."} />
               <Para text={"Three things help most:"} />
               <Bullets items={["**Even spacing.** Set the fittings along the passage so there are no dark gaps between pools of light. How far apart they go depends on the fitting, the ceiling and the other lights. The [downlight placement guide](/guides/downlight-placement) covers how to set them, so this guide does not repeat it.", "**Light toward the walls.** Fittings set closer to the walls, or wall lights, put light on the surfaces you see. A middle line of downlights mostly lights the floor.", "**A lit end wall.** Light the wall at the far end. It gives the corridor a destination. A picture or a niche there makes a good target."]} />
@@ -268,6 +283,64 @@ export default function HallwayLightingDesignGuide() {
               <Para text={"Any hanging piece is fixed to the slab, not to a gypsum or POP false ceiling. That anchor has to go in before the ceiling closes."} />
               <Para text={"Keep a switch right by the front door, so nobody walks into a dark foyer to find the light."} />
             </Row>
+            <Row title={"Hallway lighting ideas for corridors, passages and foyers"}>
+              <Para first text={"Pick the fitting to match the width, ceiling height and use of the passage. Light the walls as well as the floor, and plan switching from both ends before the plaster closes."} />
+            </Row>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap-tight">
+          <div className="spec-wrap" style={{ marginTop: 0 }}>
+            <table className="spec-table">
+              <thead>
+                <tr>
+                  <th scope="col">Space</th>
+                  <th scope="col">Fixtures that suit it</th>
+                  <th scope="col">One note</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Long corridor</th>
+                  <td>Evenly spaced ceiling fittings set closer to the walls, or wall lights along the run, plus a light on the far end wall</td>
+                  <td>Use deep fittings so the lamp stays hidden as you walk, and wire two-way switching from both ends.</td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Narrow passage</th>
+                  <td>Shallow wall lights that do not stick out, or slim ceiling fittings in a very tight passage</td>
+                  <td>Keep wall fittings clear of shoulders, bags and head height.</td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Low-ceiling passage</th>
+                  <td>Slim ceiling fittings and shallow wall lights</td>
+                  <td>A low ceiling rules out anything that hangs.</td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Passage with a false ceiling</th>
+                  <td>A cove wash along the length, paired with main fittings</td>
+                  <td>Draw the cove lip before gypsum or POP closes, because a cove alone is not the only light a space needs.</td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Entrance foyer</th>
+                  <td>A chandelier or pendant if the height allows, sized to the space</td>
+                  <td>Keep the bottom at least 2.1 m above the floor, fix it to the slab rather than gypsum or POP, and put a switch by the front door.</td>
+                </tr>
+                <tr>
+                  <th scope="row" style={rowHeadStyle}>Passage to the bedrooms (night route)</th>
+                  <td>A small light near the floor or a dim, warm light along the path on its own switch</td>
+                  <td>An optional sensor can turn it on at night, if it is aimed so it does not trigger by mistake.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <div className="register">
             <Row title={"How should a hallway be switched?"}>
               <Para first text={"From both ends. A passage has a door or a room at each end, so it needs two-way switching: you switch the light on where you enter and off where you leave."} />
               <Para text={"Then add a low night setting on its own switch. The passage to the bedrooms and the bathroom gets used at night, often half asleep. A small light near the floor, or a dim light along the path, lets someone walk to the bathroom without turning on the main light. Keep it warm and dim. The [bedroom lighting guide](/guides/bedroom-lighting-design) gives the same advice for the path from the bed, and it matters most where an elderly parent sleeps."} />
