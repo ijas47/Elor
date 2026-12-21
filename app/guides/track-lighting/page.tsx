@@ -9,10 +9,10 @@ import { Reveal } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 import { RelatedGuides } from "@/components/ui/RelatedGuides";
 
-const TITLE = "Track Lighting for Indian Homes: Types and Uses";
+const TITLE = "Track Lighting Design: Kitchen and Pendant Ideas";
 const CRUMB = "Track Lighting for Indian Homes: Types and Uses";
 const DESC =
-  "Types of track lighting for Indian homes: surface, recessed, suspended and magnetic track, when it suits a kitchen, and what to plan before the ceiling closes.";
+  "Track lighting design for Indian homes: ceiling mounted track, kitchen track lighting, pendant heads on a track, and what to plan before the ceiling closes.";
 const PATH = "/guides/track-lighting";
 const CELESTIAL = "https://www.celestiallights.in";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
@@ -45,6 +45,7 @@ const faqs = [
   { q: "Can I fit track after the false ceiling is finished?", a: "Surface track can sometimes be added on the finished ceiling, but the feed still has to reach it neatly. Recessed track, and a hidden driver, are much easier to plan while the ceiling is open. Do not count on cutting a clean line later." },
   { q: "What is the difference between track and magnetic track?", a: "Ordinary track is a rail you clip or slide heads onto. Magnetic track is a slimmer rail that holds the heads with magnets, so you can move them with less hardware showing." },
   { q: "Is track lighting better than downlights in a kitchen?", a: "It depends on the run and the furniture. Track suits a long worktop where you want to aim the light. Fixed downlights or under-cabinet light are often simpler in a small kitchen that will not change." },
+  { q: "Can pendants hang from a track?", a: "On some systems, yes, if the system allows pendant drops. Check before you plan on them, because not every track rail takes hanging heads." },
 ];
 
 const faqBodies = [
@@ -53,12 +54,13 @@ const faqBodies = [
   <>Surface track can sometimes be added on the finished ceiling, but the feed still has to reach it neatly. Recessed track, and a hidden driver, are much easier to plan while the ceiling is open. Do not count on cutting a clean line later.</>,
   <>Ordinary track is a rail you clip or slide heads onto. Magnetic track is a slimmer rail that holds the heads with magnets, so you can move them with less hardware showing.</>,
   <>It depends on the run and the furniture. Track suits a long worktop where you want to aim the light. Fixed downlights or under-cabinet light are often simpler in a small kitchen that will not change.</>,
+  <>On some systems, yes, if the system allows pendant drops. Check before you plan on them, because not every track rail takes hanging heads.</>,
 ];
 
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Track lighting for a home: types, magnetic track and where to use it",
+  headline: TITLE,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
@@ -107,12 +109,12 @@ export default function TrackLightingGuide() {
           </Reveal>
           <Reveal delay={0.06}>
             <h1 className="h-xl" style={{ marginTop: 18 }}>
-              Track lighting for a home: types, magnetic track and where to use it
+              Track lighting design for a home: types, magnetic track and where to use it
             </h1>
           </Reveal>
           <Reveal delay={0.12}>
             <p className="lede" style={{ marginTop: 22 }}>
-              Track lighting is a rail with heads you can move or aim. The main types of track lighting are surface, recessed, suspended and magnetic track. Pick one by the ceiling you have and how much hardware you want to see. Then plan the feed before the false ceiling closes, and aim the heads away from people&apos;s eyes.
+              Track lighting is a rail with heads you can move or aim. Good track lighting design starts with the ceiling you have and how much hardware you want to see, choosing between surface, recessed, suspended and magnetic track. Plan the feed before the false ceiling closes, and aim the heads away from people&apos;s eyes.
             </p>
             <p className="lede" style={{ marginTop: 16 }}>
               Elor plans the ceiling. Design services are free*.
@@ -171,7 +173,7 @@ export default function TrackLightingGuide() {
               <div>
                 <p>There are four types of track lighting you will meet in a home. They differ in how the rail meets the ceiling and how much of it you see.</p>
                 <ul className="check-list" style={{ marginTop: 16 }}>
-                  <li><span className="tick">✓</span><span><strong>Surface-mounted track.</strong> The rail is fixed onto the finished ceiling. It is the easiest type to add later, but you see the whole rail, and the feed still has to reach it neatly.</span></li>
+                  <li><span className="tick">✓</span><span><strong>Surface-mounted track (also called ceiling mounted track).</strong> The rail is fixed onto the finished ceiling. It is the easiest type to add later, but you see the whole rail, and the feed still has to reach it neatly.</span></li>
                   <li><span className="tick">✓</span><span><strong>Recessed track.</strong> The rail sits flush inside a false ceiling, so only a slot shows. It looks the cleanest, but it has to be drawn before the ceiling closes. It cannot be cut in by eye later.</span></li>
                   <li><span className="tick">✓</span><span><strong>Suspended track.</strong> The rail hangs on rods or cables below the ceiling. It suits a tall room, or a long counter where the light needs to come down closer.</span></li>
                   <li><span className="tick">✓</span><span><strong>Magnetic track.</strong> A slimmer rail that holds the heads with magnets. You can slide a head along it with less hardware showing.</span></li>
@@ -196,18 +198,19 @@ export default function TrackLightingGuide() {
                 <p style={{ marginTop: 16 }}>The trade-off is simple. Surface track forgives a late decision. Recessed and magnetic track look tidier but need the plan early.</p>
                 <h3 style={{ marginTop: 24 }}>How is ordinary track different from magnetic track?</h3>
                 <p style={{ marginTop: 16 }}>Ordinary track is a rail you clip or slide heads onto. Magnetic track is a slimmer rail that holds the heads with magnets, so they can be moved along it with less hardware showing.</p>
-                <p style={{ marginTop: 16 }}>That is the practical difference for a home. The electrician and the fitting you choose decide the details. ### Heads that go on a track</p>
+                <p style={{ marginTop: 16 }}>That is the practical difference for a home. The electrician and the fitting you choose decide the details.</p>
+                <h3 style={{ marginTop: 24 }}>Heads that go on a track</h3>
                 <p style={{ marginTop: 16 }}>The rail is only half the choice. The heads do the work.</p>
                 <ul className="check-list" style={{ marginTop: 16 }}>
                   <li><span className="tick">✓</span><span><strong>Spot heads</strong> throw a narrow pool of light at one thing, like a painting or a spot on the worktop.</span></li>
                   <li><span className="tick">✓</span><span><strong>Flood or linear heads</strong> spread light wider, along a wall or a long counter.</span></li>
-                  <li><span className="tick">✓</span><span><strong>Pendant drops</strong> hang from the track on some systems, if the system allows it. Check before you plan on them.</span></li>
+                  <li><span className="tick">✓</span><span><strong>Pendant drops</strong> hang from the track on some systems, if the system allows it. Check before you plan on them, because not every rail takes hanging heads. Where allowed, pendant drops suit a counter or dining table where the light needs to come down closer.</span></li>
                 </ul>
                 <p style={{ marginTop: 16 }}>Count the heads you need today, and leave room on the run for the ones you may add later.</p>
               </div>
             </div>
             <div className="register-row">
-              <h2>Is track lighting good for a kitchen?</h2>
+              <h2>Is track lighting good for a kitchen? Kitchen track lighting for worktops</h2>
               <div>
                 <p>Track lighting for a kitchen works when the light has to reach a long worktop and you want to aim it. It suits a long, straight worktop run. It also suits an open kitchen where the heads can be turned toward the counter, or a kitchen you may rearrange.</p>
                 <p style={{ marginTop: 16 }}>Where the run goes matters most. Put the track in front of the person at the counter, with the heads aimed at the worktop. A track behind the cook throws the cook&apos;s own shadow onto the board. Near the hob, choose heads with finishes that are easy to wipe, because steam and oil settle on them.</p>
