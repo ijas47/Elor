@@ -105,6 +105,7 @@ for (const f of files) {
 
   if (!isHtml) continue;
 
+  const pageNodes = [];
   for (const block of raw.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)) {
     let data;
     try {
@@ -113,20 +114,54 @@ for (const f of files) {
       fail("jsonld-parses", r, `invalid JSON-LD: ${e.message}`, "Build schema objects in lib/schema.ts and serialise with JSON.stringify.");
       continue;
     }
-    const nodes = [];
     const visit = (n) => {
       if (Array.isArray(n)) return n.forEach(visit);
       if (n && typeof n === "object") {
-        nodes.push(n);
+        pageNodes.push(n);
         Object.values(n).forEach(visit);
       }
     };
     visit(data);
-    for (const n of nodes) {
-      if (!n.telephone || typeof n.name !== "string") continue;
-      const d = digitsOf(n.telephone);
-      if (/elor/i.test(n.name) && d !== ELOR_PHONE) fail("schema-phone-owner", r, `${n["@type"]} "${n.name}" has telephone ${n.telephone}`, "Elor entities use site.phone.");
-      if (/celestial/i.test(n.name) && d !== CELESTIAL_PHONE) fail("schema-phone-owner", r, `${n["@type"]} "${n.name}" has telephone ${n.telephone}`, "Celestial entities use site.celestialPhone.");
+  }
+  for (const n of pageNodes) {
+    if (!n.telephone || typeof n.name !== "string") continue;
+    const d = digitsOf(n.telephone);
+    if (/elor/i.test(n.name) && d !== ELOR_PHONE) fail("schema-phone-owner", r, `${n["@type"]} "${n.name}" has telephone ${n.telephone}`, "Elor entities use site.phone.");
+    if (/celestial/i.test(n.name) && d !== CELESTIAL_PHONE) fail("schema-phone-owner", r, `${n["@type"]} "${n.name}" has telephone ${n.telephone}`, "Celestial entities use site.celestialPhone.");
+  }
+  const byId = new Map();
+  for (const n of pageNodes) {
+    if (typeof n["@id"] === "string") byId.set(n["@id"], n);
+  }
+  const breadcrumbLists = pageNodes.filter((n) => n["@type"] === "BreadcrumbList");
+  if (r !== "index" && breadcrumbLists.length === 0) {
+    fail("breadcrumb-present", r, "no BreadcrumbList in JSON-LD", "Emit breadcrumbSchema() on every non-home page.");
+  }
+  if (breadcrumbLists.length > 1) {
+    fail("breadcrumb-one-list", r, `${breadcrumbLists.length} BreadcrumbList nodes`, "Keep exactly one BreadcrumbList. A dangling breadcrumb @id counts as a second list to Google.");
+  }
+  for (const n of breadcrumbLists) {
+    if (!Array.isArray(n.itemListElement) || n.itemListElement.length === 0) {
+      fail("breadcrumb-itemListElement", r, "BreadcrumbList is missing a non-empty itemListElement", "Build the list with breadcrumbSchema() and give any @id reference a matching BreadcrumbList.");
+    }
+  }
+  for (const n of pageNodes) {
+    const ref = n.breadcrumb;
+    if (!ref || typeof ref !== "object" || typeof ref["@id"] !== "string") continue;
+    const target = byId.get(ref["@id"]);
+    if (!target || target["@type"] !== "BreadcrumbList" || !Array.isArray(target.itemListElement) || target.itemListElement.length === 0) {
+      fail("breadcrumb-id-resolves", r, `breadcrumb @id ${ref["@id"]} does not resolve to a BreadcrumbList with itemListElement`, "Put the same @id on the BreadcrumbList, or drop the WebPage breadcrumb reference.");
+    }
+  }
+
+  if (r === "stores/kannur") {
+    const title = /<title>([^<]*)<\/title>/.exec(raw);
+    if (!title || decode(title[1]) !== "Celestial Lights Kannur | Open Mon-Sat 9:30 AM-8:30 PM") {
+      fail("kannur-dedicated-page", r, `title is "${title ? decode(title[1]) : "missing"}"`, "Serve app/stores/kannur/page.tsx, not the [city] template.");
+    }
+    const faqCount = [...raw.matchAll(/<summary>/g)].length;
+    if (faqCount !== 7) {
+      fail("kannur-dedicated-page", r, `FAQ has ${faqCount} questions, expected 7`, "Serve the refreshed Kannur page with the 7-question FAQ.");
     }
   }
 

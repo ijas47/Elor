@@ -137,12 +137,13 @@ export default function KannurStorePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            breadcrumbSchema([
+          __html: JSON.stringify({
+            ...breadcrumbSchema([
               { name: "Stores", path: "/stores" },
               { name: "Kannur", path: PATH },
-            ])
-          ),
+            ]),
+            "@id": `${site.domain}${PATH}#breadcrumb`,
+          }),
         }}
       />
 
