@@ -10,7 +10,8 @@ import { Reveal } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 
 /**
- * Shared template for the three store pages (/stores/kannur|kochi|kozhikode).
+ * Shared template for /stores/kochi and /stores/kozhikode. Kannur is rendered
+ * by app/stores/kannur/page.tsx so this template must not generate that path.
  *
  * These are the ONLY pages that carry `LightingStore` schema. The estate index
  * at /stores lists them as an ItemList instead, so each physical store maps to

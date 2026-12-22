@@ -1,4 +1,6 @@
-/** The Kannur store is open. The Kochi and Kozhikode stores are opening soon. */
+/** The Kannur store is open. The Kochi and Kozhikode stores are opening soon.
+ * Live Kannur copy is in app/stores/kannur/page.tsx. The Kannur record below
+ * is unused by routing and must not be treated as the page source. */
 export type StoreCity = "Kannur" | "Kochi" | "Kozhikode";
 
 export interface StoreCityFAQ {

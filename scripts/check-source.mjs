@@ -37,6 +37,12 @@ const rules = [
     rx: /\u2014/g,
     fix: "No em dashes in source, comments included. Agents copy them into page text. Rewrite with a full stop or a comma.",
   },
+  {
+    id: "kannur-single-route",
+    test: (f) => f === "app/stores/[city]/page.tsx",
+    rx: /\bkannur\s*:/g,
+    fix: "Do not list kannur in the [city] slug map. /stores/kannur is served only by app/stores/kannur/page.tsx.",
+  },
 ];
 
 const failures = [];

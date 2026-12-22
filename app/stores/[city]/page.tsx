@@ -3,10 +3,11 @@ import { notFound } from "next/navigation";
 import { StoreCityPage } from "@/components/sections/StoreCityPage";
 import { storeCities, type StoreCity } from "@/lib/storeCities";
 
-// One route for all three store pages. Adding a fourth store means adding a
-// record to lib/site.ts's `stores` and lib/storeCities.ts. No new page file.
+// Kochi and Kozhikode only. Kannur has its own page at app/stores/kannur.
+// Next.js App Router production builds let generateStaticParams overwrite a
+// static sibling with the same path, so listing kannur here made /stores/kannur
+// flip between the dedicated page and this template.
 const slugToCity: Record<string, StoreCity> = {
-  kannur: "Kannur",
   kochi: "Kochi",
   kozhikode: "Kozhikode",
 };
