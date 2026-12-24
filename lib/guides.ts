@@ -363,6 +363,16 @@ const entries: GuideEntry[] = [
     modified: "2026-12-10",
     related: ["brass-chandelier", "colour-of-light", "cove-lighting-kerala", "wardrobe-lighting-design"],
   },
+  {
+    slug: "pendant-lights-guide",
+    title: "Pendant Lights for Indian Homes: Room Guide",
+    dek: "Hang dining and island pendants 30 to 36 inches above the surface, keep every drop clear of ceiling fan blades, and mark ceiling points before the false ceiling closes.",
+    tag: "Technical",
+    image: "/images/guides/pendant-lights-guide/pendant-lights-hero.webp",
+    imageAlt: "Three warm pendant lights hanging 30 to 36 inches above a wooden dining table in an Indian home",
+    modified: "2026-12-24",
+    related: ["dining-room-lighting-design", "kitchen-lighting-design", "chandelier-with-ceiling-fan"],
+  },
 ];
 
 export interface Guide extends GuideEntry {
