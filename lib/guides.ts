@@ -265,12 +265,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "bathroom-lighting-design",
-    title: "Bathroom Lighting for Indian Homes (Kerala Tips)",
+    title: "Bathroom Lighting Design Ideas for Homes",
     dek: "Plan the points before the tiles go on, light the face from the sides, and use a fitting rated for a damp room.",
     tag: "Technical",
     image: "/images/guides/bathroom-lighting-design/kerala-bathroom-vanity-lighting.webp",
     imageAlt: "A bathroom with a stone vanity, a mirror lit from both sides, and a recessed downlight over the shower",
-    modified: "2026-11-19",
+    modified: "2026-12-24",
     related: ["home-lighting-design", "ip-rating-for-outdoor-lights", "colour-of-light"],
   },
   {
