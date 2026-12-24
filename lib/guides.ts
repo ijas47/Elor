@@ -235,12 +235,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "cove-lighting-kerala",
-    title: "Cove Lighting for Indian Homes (Kerala Tips)",
+    title: "Cove and Profile Lighting Ideas for Homes",
     dek: "Draw the recess before the ceiling closes, hide the strip behind a lip, and keep it on its own dimmer.",
     tag: "Technical",
     image: "/images/guides/cove-lighting-kerala/kerala-living-room-cove-lighting.webp",
     imageAlt: "A living room with laterite walls, teak seating, and warm cove light washing a tray ceiling",
-    modified: "2026-12-03",
+    modified: "2026-12-24",
     related: ["ceiling-and-lighting-design", "false-ceiling-chandelier-weight", "colour-of-light"],
   },
   {
