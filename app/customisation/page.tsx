@@ -10,7 +10,8 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 
 // ELO-132 refresh of /customisation. Custom-fabrication page: no Celestial
 // mention or link in the page body. Photos: only the hero that was already
-// live on this page. The reused guide photos wait for Omar's confirmation.
+// live on this page. The four reused guide photos were added after Omar
+// confirmed on 25 Dec 2026 that the photos in the Google Drive are Elor's own work.
 
 const PATH = "/customisation";
 const TITLE = "Custom Chandeliers in India, Made to Your Design";
@@ -215,6 +216,42 @@ export default function Customisation() {
                   <li><span className="tick">✓</span><span><strong>Cluster pendants</strong>, a group of lights hung together as one piece.</span></li>
                   <li><span className="tick">✓</span><span><strong>Statement ceiling pieces</strong> for lobbies, banquet halls and hotels, including matching sets across rooms.</span></li>
                 </ul>
+                <figure style={{ marginTop: 24, marginBottom: 0 }}>
+                  <div
+                    style={{
+                      position: "relative",
+                      aspectRatio: "4 / 3",
+                      borderRadius: 18,
+                      overflow: "hidden",
+                    }}
+                  >
+                    <Image src="/images/guides/chandelier-pricing-guide/dining-chandelier.webp" alt="A brass chandelier hanging over a dining table in a modern apartment" fill sizes="(max-width: 760px) 100vw, 480px" />
+                  </div>
+                </figure>
+                <figure style={{ marginTop: 16, marginBottom: 0 }}>
+                  <div
+                    style={{
+                      position: "relative",
+                      aspectRatio: "4 / 3",
+                      borderRadius: 18,
+                      overflow: "hidden",
+                    }}
+                  >
+                    <Image src="/images/guides/staircase-lighting-design/crystal-cascade-staircase.webp" alt="A red crystal cascade chandelier hung in a spiral stair" fill sizes="(max-width: 760px) 100vw, 480px" />
+                  </div>
+                </figure>
+                <figure style={{ marginTop: 16, marginBottom: 0 }}>
+                  <div
+                    style={{
+                      position: "relative",
+                      aspectRatio: "4 / 3",
+                      borderRadius: 18,
+                      overflow: "hidden",
+                    }}
+                  >
+                    <Image src="/images/guides/how-to-choose-a-custom-chandelier/custom-lobby-chandelier.webp" alt="A large custom chandelier of dark hanging shards in a double-height lobby" fill sizes="(max-width: 760px) 100vw, 480px" />
+                  </div>
+                </figure>
                 <p>
                   Each material has a trade-off. Crystal sparkles, but it shows dust faster, more so in a room with a fan. Untreated brass pits in salt air, so on the coast the finish has to be chosen for the room. The <Link href="/guides/brass-chandelier" style={linkStyle}>brass chandelier guide</Link> explains that choice.
                 </p>
@@ -238,6 +275,18 @@ export default function Customisation() {
                   <li><span className="tick">✓</span><span><strong>Ceiling already finished?</strong> It can still be done. We open a small section at the mounting point, set the anchor and make good the ceiling. It is more work than doing it early.</span></li>
                   <li><span className="tick">✓</span><span><strong>Got a ceiling fan?</strong> Hang the two on separate points, with at least 600 mm of clear air between the chandelier&rsquo;s edge and the blade tips.</span></li>
                 </ul>
+                <figure style={{ marginTop: 24, marginBottom: 0 }}>
+                  <div
+                    style={{
+                      position: "relative",
+                      aspectRatio: "4 / 3",
+                      borderRadius: 18,
+                      overflow: "hidden",
+                    }}
+                  >
+                    <Image src="/images/guides/false-ceiling-chandelier-weight/chandelier-from-recessed-ceiling-tray.webp" alt="A crystal chandelier hanging from a recessed ceiling tray in a double-height living room" fill sizes="(max-width: 760px) 100vw, 480px" />
+                  </div>
+                </figure>
                 <p>
                   The full details are in our guides to <Link href="/guides/false-ceiling-chandelier-weight" style={linkStyle}>false ceiling chandelier weight</Link> and <Link href="/guides/chandelier-with-ceiling-fan" style={linkStyle}>a chandelier with a ceiling fan</Link>.
                 </p>
