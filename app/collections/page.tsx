@@ -121,7 +121,8 @@ export default function Collections() {
                   {site.shopLabel}. Have a quote for the same lights from
                   somewhere else?{" "}
                   <a href="https://www.celestiallights.in" target="_blank" rel="noopener noreferrer">Celestial Lights, our sister store</a>
-                  , can match any quote.
+                  , can match any quote. For lights outside the house, see our{" "}
+                  <a href="/guides/outdoor-balcony-lighting-kerala" style={linkStyle}>outdoor and balcony lighting guide</a>.
                 </p>
               </Reveal>
               <Reveal delay={0.18}>
