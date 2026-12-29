@@ -14,7 +14,7 @@ const TITLE = "Living Room Lighting Design for Indian Homes";
 const H1 = "Living room lighting design: plan the ceiling around the seating";
 const CRUMB = "Living Room Lighting Design";
 const DESC =
-  "Living room lighting design for Indian homes: 10 ideas for the living hall, with cove, downlights, warm 2700K to 3000K light, the fan and switching.";
+  "Living room lighting design for Indian homes: layers, cove, downlights, the fan, and 10 ideas for the living hall. Warm white, 2700K to 3000K.";
 const PATH = "/guides/living-room-lighting-design";
 const HERO_IMAGE = "/images/guides/living-room-lighting-design/living-room-lighting-diagram.webp";
 const HERO_ALT =
@@ -62,7 +62,7 @@ function Row({ title, children }: { title: string; children: ReactNode }) {
 function Para({ text, first = false }: { text: string; first?: boolean }) {
   return (
     <p style={first ? undefined : { marginTop: 16 }}>
-      <Rich text={text} />
+      <Bold text={text} />
     </p>
   );
 }
@@ -93,6 +93,10 @@ function Bullets({ items }: { items: string[] }) {
 
 const faqs = [
   {
+    q: "What is living room light design?",
+    a: "Living room light design is the plan for the lights in a living room or living hall. It sets three layers: general light from a cove or a few downlights, task light where people read, and accent light on a wall or painting, plus a chandelier if you want one. It uses warm white, 2700K to 3000K, and places each light from the sofa, the TV wall and the fan, each on its own switch.",
+  },
+  {
     q: "What is the best lighting for a living room?",
     a: "Layers on separate switches: a soft general light such as a cove, task light where people read, an accent on a wall or art, and one decorative piece if you want one. Place them around the seating and the fan, not in a grid. Use warm white for most living rooms.",
   },
@@ -115,8 +119,8 @@ const faqs = [
 ];
 
 const articleSchema = {
-  "@context": "https://schema.org",
   "@type": "Article",
+  "@id": `${site.domain}${PATH}#article`,
   headline: TITLE,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
@@ -128,17 +132,45 @@ const articleSchema = {
   },
   datePublished: "2026-12-01",
   dateModified: MODIFIED,
-  mainEntityOfPage: `${site.domain}${PATH}`,
+  mainEntityOfPage: { "@id": `${site.domain}${PATH}#webpage` },
 };
 
 const faqSchema = {
-  "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": `${site.domain}${PATH}#faq`,
   mainEntity: faqs.map((f) => ({
     "@type": "Question",
     name: f.q,
     acceptedAnswer: { "@type": "Answer", text: plain(f.a) },
   })),
+};
+
+const webPageSchema = {
+  "@type": "WebPage",
+  "@id": `${site.domain}${PATH}#webpage`,
+  url: `${site.domain}${PATH}`,
+  name: `${TITLE} | ${site.name}`,
+  description: DESC,
+  breadcrumb: { "@id": `${site.domain}${PATH}#breadcrumb` },
+};
+
+const { "@context": _bcContext, ...breadcrumbs } = breadcrumbSchema([
+  { name: "Guides", path: "/guides" },
+  { name: CRUMB, path: PATH },
+]);
+
+const pageSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    articleSchema,
+    webPageSchema,
+    faqSchema,
+    {
+      "@type": breadcrumbs["@type"],
+      "@id": `${site.domain}${PATH}#breadcrumb`,
+      itemListElement: breadcrumbs.itemListElement,
+    },
+  ],
 };
 
 export const metadata: Metadata = {
@@ -161,19 +193,7 @@ export const metadata: Metadata = {
 export default function LivingRoomLightingDesignGuide() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            breadcrumbSchema([
-              { name: "Guides", path: "/guides" },
-              { name: CRUMB, path: PATH },
-            ])
-          ),
-        }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <section className="page-hero">
         <div className="wrap-tight">
@@ -194,6 +214,9 @@ export default function LivingRoomLightingDesignGuide() {
             <Bullets items={["**Layers:** general, task and accent light, plus one decorative piece if you want one. Each goes on its own switch.", "**Colour:** warm white, 2700K to 3000K, the same for every light in the room.", "**Ceiling lights:** place downlights over the walkways and from the seating, not in a grid, and keep them out of the fan's sweep.", "**Fan and chandelier:** the fan usually keeps the centre. The decorative piece goes over the seating, at least 600 mm clear of the blade tips, fixed to the slab.", "**Switching:** separate circuits for the cove, the downlights, the spots and the decorative piece, so you can set two or three scenes."]} />
             <p className="lede" style={{ marginTop: 16 }}>
               <Rich text={"The Indian living room, often called the hall or the living hall, does a lot of jobs. Guests sit there, the TV is there, and the fan runs for much of the year. One row of downlights on one switch cannot do all of that."} />
+            </p>
+            <p className="lede" style={{ marginTop: 16 }}>
+              <Rich text={"Living room light design, or living hall light design, is the plan that covers all of those jobs. It decides which lights go where, and which switch turns each one on."} />
             </p>
             <p className="lede" style={{ marginTop: 16 }}>
               <Rich text={"This guide covers living room lighting design in order: the layers, the false ceiling, the fan, the TV wall and the switches. Then come 10 living room lighting ideas, a short section for small rooms, and what changes in a Kerala home. It is for homes anywhere in India."} />
@@ -238,6 +261,10 @@ export default function LivingRoomLightingDesignGuide() {
               <Bullets items={["**Cove.** A hidden LED strip in a recess at the edge of the ceiling. It washes the ceiling and makes the room feel calm. Draw the lip, the depth of the recess, the corners and where the driver sits while the ceiling is still open. If you can see the dots from the sofa, the lip is too shallow. Put the cove on its own dimmer. The details are in the [cove lighting guide](/guides/cove-lighting-kerala).", "**Downlights.** Place them from the furniture and the seated eye, not from a grid. Over the walkways they help people move around. Right over the sofa backs, they land in the view of anyone facing that sofa. The lamp should sit deep inside the fitting so it does not glare. See [how to place downlights](/guides/downlight-placement).", "**Spots for art.** A narrow beam on a painting or a textured wall. This is the accent layer, on its own switch."]} />
               <Para text={"A cove carries much of the soft light, so the room needs fewer downlights. Leave an access panel near the drivers. A driver sealed in a closed ceiling means cutting the ceiling when it fails."} />
               <Para text={"So the false ceiling lights for a hall are a cove, downlights and spots, plus a decorative piece hung from the slab."} />
+              <h3 style={{ marginTop: 24, fontSize: "1.05rem" }}>{"What does a living room lighting layout look like?"}</h3>
+              <Para text={"A living room lighting layout is one drawing that shows every light, the fan and every switch, placed from the furniture. It is the same drawing you mark before the ceiling closes. On it you can check four things:"} />
+              <Bullets items={["The cove runs along the ceiling edge, with its driver and an access panel shown.","Downlights sit over the walkways, not over the sofa backs, and outside the fan's sweep.","The fan keeps the centre, and the decorative piece hangs over the seating, clear of the blades.","Each layer has its own switch, and the switch plates are not behind a sofa or a cabinet."]} />
+              <Para text={"The drawback: a layout drawn from the room size alone, before the sofas are placed, usually has to be redone."} />
             </Row>
             <Row title={"Where does the fan go, and where does the decorative piece go?"}>
               <Para first text={"Give each one its own point. The fan and the decorative piece both want the centre of the ceiling, so decide which one takes it. The other one moves."} />
@@ -390,7 +417,7 @@ export default function LivingRoomLightingDesignGuide() {
                   <Image src="/images/guides/colour-of-light/warm-living-dining-light.webp" alt={"Living room lighting idea: a living and dining room in warm light, with a glowing cove and a brass pendant"} fill sizes="(max-width: 760px) 100vw, 480px" style={{ objectFit: "cover" }} />
                 </div>
               </figure>
-              <Para text={"Many halls open straight into the dining area. Give each end its own ceiling feature and its own decorative light, so neither end is lit from the wrong place. The dining end is covered in our [dining room lighting design](/guides/dining-room-lighting-design) guide."} />
+              <Para text={"Many halls open straight into the dining area. Give each end its own ceiling feature and its own decorative light, so neither end is lit from the wrong place. The dining end is covered in our [dining room lighting design guide](/guides/dining-room-lighting-design)."} />
               <h3 style={{ marginTop: 24, fontSize: "1.05rem" }}>{"10. A sit-out lit as its own room"}</h3>
               <figure style={{ marginTop: 14, marginBottom: 0 }}>
                 <div
