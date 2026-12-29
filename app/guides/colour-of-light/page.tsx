@@ -13,7 +13,7 @@ const TITLE = "Warm vs Natural vs Cool White: Colour Temperature";
 const META_TITLE = "Warm vs Natural vs Cool White: Colour Temperature";
 const CRUMB = "Warm White vs Cool White";
 const DESC =
-  "Warm white (2700K to 3000K), natural white (4000K) or cool white (6500K)? Which colour temperature suits each room in an Indian home, plus CRI and beam.";
+  "Warm white (2700K to 3000K) suits living rooms and bedrooms. Natural white (4000K) is for worktops. Cool white (6500K) stays out of living rooms.";
 const PATH = "/guides/colour-of-light";
 const CELESTIAL = "https://www.celestiallights.in";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
@@ -61,6 +61,10 @@ const faqs = [
   {
     q: "Is warm white the same as 2700K?",
     a: "Not exactly. 2700K is the warmer of the two warm whites on this page, a slightly amber light. 3000K is also sold as warm white and looks a little cleaner. Read the K number on the box, because the word alone does not tell you which one you are buying.",
+  },
+  {
+    q: "What is the difference between warm white and cool white?",
+    a: "Warm white is 2700K to 3000K, a soft light that looks slightly yellow. Cool white is 5000K and above, often sold as 6500K, and looks blue-white. Warm white suits living rooms, dining rooms and bedrooms. Cool white belongs in workshops, store rooms and security floods, not in the rooms you live in.",
   },
   {
     q: "What is natural white light?",
@@ -165,17 +169,9 @@ export default function ColourOfLightGuide() {
               Warm white, natural white or cool white: the numbers that decide how a room feels
             </h1>
           </Reveal>
-          <Reveal delay={0.14}>
-            <ul className="check-list" style={{ marginTop: 28 }}>
-              <li><span className="tick">✓</span>Warm white is 2700K to 3000K. It is the colour for living rooms and bedrooms.</li>
-              <li><span className="tick">✓</span>Natural white is 4000K. It goes on worktops, desks and mirrors, on its own switch.</li>
-              <li><span className="tick">✓</span>Cool white is 5000K and above. In a home it can feel like a clinic.</li>
-              <li><span className="tick">✓</span>CRI and beam angle still matter. A good colour on a bad lamp still looks wrong.</li>
-            </ul>
-          </Reveal>
           <Reveal delay={0.12}>
             <p className="lede" style={{ marginTop: 22 }}>
-              Warm white is 2700K to 3000K. Use it in living rooms, dining rooms and bedrooms. Natural white is 4000K. Use it only on kitchen worktops, a study desk or a mirror, on its own switch. Cool white is 5000K and above, often sold as 6500K daylight. Keep it for workshops, store rooms and security floods.
+              Warm white is 2700K to 3000K for living rooms, dining rooms and bedrooms. Natural white is 4000K for worktops, desks and mirrors, on its own switch. Cool white is 5000K and above and stays out of the rooms people live in.
             </p>
           </Reveal>
           <Reveal delay={0.13}>
@@ -183,6 +179,14 @@ export default function ColourOfLightGuide() {
               Ready fittings are at{" "}
               <a href={CELESTIAL} target="_blank" rel="noopener noreferrer">Celestial Lights, our sister store</a>. Elor can write the plan. Design services are free*.
             </p>
+          </Reveal>
+          <Reveal delay={0.14}>
+            <ul className="check-list" style={{ marginTop: 28 }}>
+              <li><span className="tick">✓</span>Warm white is 2700K to 3000K. It is the colour for living rooms and bedrooms.</li>
+              <li><span className="tick">✓</span>Natural white is 4000K. It goes on worktops, desks and mirrors, on its own switch.</li>
+              <li><span className="tick">✓</span>Cool white is 5000K and above. In a home it can feel like a clinic.</li>
+              <li><span className="tick">✓</span>CRI and beam angle still matter. A good colour on a bad lamp still looks wrong.</li>
+            </ul>
           </Reveal>
           <Reveal delay={0.16}>
             <p className="lede" style={{ marginTop: 22 }}>
@@ -243,14 +247,14 @@ export default function ColourOfLightGuide() {
                 <tbody>
                   <tr>
                     <td>Warm white</td>
-                    <td>Warm white (3000K uses the same name)</td>
+                    <td>Warm white</td>
                     <td>2700K</td>
                     <td>Warm, slightly amber</td>
                     <td>Bedrooms, lounges, hospitality</td>
                   </tr>
                   <tr>
                     <td>Warm white</td>
-                    <td>Warm white (2700K uses the same name)</td>
+                    <td>Warm white</td>
                     <td>3000K</td>
                     <td>Warm white, cleaner</td>
                     <td>Living, dining, most of the house</td>
@@ -288,6 +292,43 @@ export default function ColourOfLightGuide() {
           <Reveal delay={0.14}>
             <p className="form-note" style={{ marginTop: 12 }}>
               Brands do not all print the words the same way, so read the K number on the box, not the label. The honest trade-off: warm white is kind to skin and timber but is not the clearest light for chopping or reading a plan. That is why the worktop gets its own 4000K natural white light below, and the rest of the room stays warm.
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="sec">
+        <div className="wrap-tight">
+          <Reveal><h2 className="h-lg">Warm white vs natural white vs cool white: which should you buy?</h2></Reveal>
+          <Reveal delay={0.06}>
+            <p className="lede" style={{ marginTop: 16 }}>
+              Buy warm white for most of the house. Add natural white only where hands work. Leave cool white out of the rooms you live in.
+            </p>
+          </Reveal>
+          <Reveal delay={0.1}>
+            <h3 className="h-md" style={{ marginTop: 36 }}>Warm white vs natural white</h3>
+          </Reveal>
+          <Reveal delay={0.12}>
+            <p className="lede" style={{ marginTop: 12 }}>
+              Warm white wins in living rooms and bedrooms. Skin, teak and fabric look right under it, and the room feels like evening. Natural white is clearer, so use it on worktops, the study desk and the mirror, on its own switch. Turn it off when the work stops.
+            </p>
+          </Reveal>
+          <Reveal delay={0.14}>
+            <p className="lede" style={{ marginTop: 16 }}>
+              Each has a drawback. Warm white is not the sharpest light for chopping or reading. A whole room of natural white feels like an office after dark.
+            </p>
+          </Reveal>
+          <Reveal delay={0.16}>
+            <p className="lede" style={{ marginTop: 16 }}>
+              3000K vs 4000K: 3000K is the warm white for the room, and 4000K is the natural white for the task. If a living room gets only one, make it 3000K.
+            </p>
+          </Reveal>
+          <Reveal delay={0.18}>
+            <h3 className="h-md" style={{ marginTop: 36 }}>Cool white vs natural white</h3>
+          </Reveal>
+          <Reveal delay={0.2}>
+            <p className="lede" style={{ marginTop: 12 }}>
+              Cool white, sold as cool daylight at 6500K, suits workshops, store rooms and security floods. It looks blue-white, and in a living room it turns timber and skin grey. Natural white is the most a home needs, even at the kitchen worktop. If you are choosing between 4000K and 6500K for a home, pick 4000K.
             </p>
           </Reveal>
         </div>
@@ -349,43 +390,6 @@ export default function ColourOfLightGuide() {
               </StaggerItem>
             ))}
           </Stagger>
-        </div>
-      </section>
-
-      <section className="sec">
-        <div className="wrap-tight">
-          <Reveal><h2 className="h-lg">Warm white vs natural white vs cool white: which should you buy?</h2></Reveal>
-          <Reveal delay={0.06}>
-            <p className="lede" style={{ marginTop: 16 }}>
-              Buy warm white for most of the house. Add natural white only where hands work. Leave cool white out of the rooms you live in.
-            </p>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <h3 className="h-md" style={{ marginTop: 36 }}>Warm white vs natural white</h3>
-          </Reveal>
-          <Reveal delay={0.12}>
-            <p className="lede" style={{ marginTop: 12 }}>
-              Warm white wins in living rooms and bedrooms. Skin, teak and fabric look right under it, and the room feels like evening. Natural white is clearer, so use it on worktops, the study desk and the mirror, on its own switch. Turn it off when the work stops.
-            </p>
-          </Reveal>
-          <Reveal delay={0.14}>
-            <p className="lede" style={{ marginTop: 16 }}>
-              Each has a drawback. Warm white is not the sharpest light for chopping or reading. A whole room of natural white feels like an office after dark.
-            </p>
-          </Reveal>
-          <Reveal delay={0.16}>
-            <p className="lede" style={{ marginTop: 16 }}>
-              3000K vs 4000K: 3000K is the warm white for the room, and 4000K is the natural white for the task. If a living room gets only one, make it 3000K.
-            </p>
-          </Reveal>
-          <Reveal delay={0.18}>
-            <h3 className="h-md" style={{ marginTop: 36 }}>Cool white vs natural white</h3>
-          </Reveal>
-          <Reveal delay={0.2}>
-            <p className="lede" style={{ marginTop: 12 }}>
-              Cool white, sold as cool daylight at 6500K, suits workshops, store rooms and security floods. It looks blue-white, and in a living room it turns timber and skin grey. Natural white is the most a home needs, even at the kitchen worktop. If you are choosing between 4000K and 6500K for a home, pick 4000K.
-            </p>
-          </Reveal>
         </div>
       </section>
 
