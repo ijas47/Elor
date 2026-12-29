@@ -15,7 +15,7 @@ const TITLE = "Home Lighting Design: Plan the Whole House";
 const H1 = "Home lighting design: one plan for the whole house";
 const CRUMB = "Home Lighting Design";
 const DESC =
-  "Home lighting design for Indian homes: one plan for every room and outside, drawn before ceilings close, with one colour of light and separate circuits.";
+  "Home lighting design for Indian homes: one plan for every room and the outside, drawn before ceilings close, with one colour of light.";
 const PATH = "/guides/home-lighting-design";
 const CELESTIAL = "https://www.celestiallights.in";
 const { updated: UPDATED, modified: MODIFIED } = guideDates(PATH);
@@ -81,8 +81,10 @@ const rooms = [
   "**Kitchen.** Give the worktop its own light on its own circuit, so you do not cook in your own shadow. Switch any island pendant apart. See [kitchen lighting design](/guides/kitchen-lighting-design).",
   "**Bedroom.** Keep the bright lamp out of sight of the pillow, and put the reading light on its own switch. See [bedroom lighting design](/guides/bedroom-lighting-design). Wardrobes are covered in [wardrobe lighting design](/guides/wardrobe-lighting-design).",
   "**Bathroom.** Plan it before the tiling, light the mirror from the sides, and use a damp-rated fitting. See [bathroom lighting design](/guides/bathroom-lighting-design).",
+  "**Pooja room.** Light the deity's face from the front or the sides, with nothing bright straight above the idol, and keep to warm white. See [pooja room lighting design](/guides/pooja-room-lighting-design).",
   "**Staircase.** Light the treads and the void separately, and light each tread without glare. See [staircase lighting design](/guides/staircase-lighting-design).",
   "**Hallway.** Light the walls, space the fittings along the passage, and switch from both ends. See [hallway lighting design](/guides/hallway-lighting-design).",
+  "**Wall lights.** Give each wall light one job, then fix its point and height before the plaster. See [wall lighting design](/guides/wall-lighting-design).",
   "**False ceiling.** Put cove, spots and the decorative piece on separate circuits. See [ceiling and lighting design](/guides/ceiling-and-lighting-design).",
   "**Outdoor and balcony.** Light the seat and the steps, and plan the points before the plaster. See [outdoor and balcony lighting](/guides/outdoor-balcony-lighting-kerala).",
 ];
@@ -113,7 +115,7 @@ const faqs = [
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: H1,
+  headline: TITLE,
   description: DESC,
   image: `${site.domain}${HERO_IMAGE}`,
   author: { "@type": "Organization", name: site.name, url: site.domain },
@@ -252,7 +254,7 @@ export default function HomeLightingDesignGuide() {
             <Row
               title="What is home lighting design?"
               paras={[
-                "It is a drawing for the whole house that says where every light goes, which switch controls it, what it is fixed to, and what colour it is. This holds for a flat in Bengaluru or a villa in Kannur. House lighting design is the same search and the same job.",
+                "It is a drawing for the whole house that says where every light goes, which switch controls it, what it is fixed to, and what colour it is. This holds for a flat in Bengaluru or a villa in Kannur. House lighting design is the same search and the same job. Some people call it interior lighting design.",
                 "It is different from picking fittings room by room in a showroom. The plan makes the choices that must be made before the electrician and the ceiling contractor finish: points, circuits, anchors and depths. Once those are buried in a wall or a ceiling, they are hard to change.",
                 "The order we draw a plan in is set out in [how to plan a lighting layout](/guides/how-a-lighting-plan-is-built).",
               ]}
@@ -308,7 +310,7 @@ export default function HomeLightingDesignGuide() {
               title="Why should the whole house use one colour of light?"
               paras={[
                 "So the house does not change temperature as you walk through it. A warm living room that opens onto a cold white corridor and a bluish kitchen looks like three different houses.",
-                "Agree the colour temperature and colour rendering once. Then make exceptions on purpose, for example a task light over a work counter. The three numbers to agree are in [Kelvin, CRI and beam](/guides/colour-of-light).",
+                "Agree the colour temperature and colour rendering once. Then make exceptions on purpose, for example a task light over a work counter. How to pick between [warm white, natural white and cool white](/guides/colour-of-light), and which CRI to ask for, is in our colour guide.",
                 "Brightness is a separate question. The watts on an LED box tell you power, not how much light you get. For that, read [lumens vs watts](/guides/lumens-vs-watts) before you buy lamps for any room.",
               ]}
             />
@@ -341,7 +343,7 @@ export default function HomeLightingDesignGuide() {
                 "Fans run for much of the year, so every room's ceiling has to place the fan and the decorative light apart; see [chandelier with a ceiling fan](/guides/chandelier-with-ceiling-fan). Many Kerala houses have a double-height void by the stair or the living room, and the piece in it hangs from the top slab; see [staircase lighting](/guides/staircase-lighting-design).",
                 "The monsoon keeps bathrooms, verandas and courtyards damp for months, and the coast adds salt air. A nalukettu or a courtyard open to the sky treats its edges as outdoors, so the fittings there need a weather rating; see [IP rating for outdoor lights](/guides/ip-rating-for-outdoor-lights). Metal finishes near the sea need to be specified, not picked in a dry showroom; see the [coastal guide](/guides/coastal-lighting-kerala).",
                 "If you want a material that suits a traditional house, the [wooden chandelier](/guides/wooden-chandelier) and [brass chandelier](/guides/brass-chandelier) guides cover what to ask for.",
-                "To see lights in person in Kerala, the Celestial Lights store in Kannur (Philips Building, 670005) is open Monday to Saturday, 9:30 AM to 8:30 PM. The Kozhikode store and the Elor experience centre in Kochi are opening soon.",
+                "To see lights in person in Kerala, visit the Celestial Lights store in Kannur (Philips Building, 670005). It is open Mon-Sat 9:30 AM to 8:30 PM IST. The Kozhikode store and the Elor experience centre in Kochi are opening soon.",
               ]}
             />
             <Row

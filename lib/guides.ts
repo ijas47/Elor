@@ -70,7 +70,7 @@ const entries: GuideEntry[] = [
     tag: "Technical",
     image: "/images/guides/home-lighting-design/living-room-layered-lighting.webp",
     imageAlt: "A living room with lit shelves, a pendant over a seating group, downlights in the ceiling, and a ceiling fan",
-    modified: "2026-11-26",
+    modified: "2026-12-29",
     related: ["how-to-clean-a-crystal-chandelier", "ip-rating-for-outdoor-lights", "ceiling-and-lighting-design"],
   },
   {
