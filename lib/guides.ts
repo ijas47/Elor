@@ -160,7 +160,7 @@ const entries: GuideEntry[] = [
     tag: "Technical",
     image: "/images/guides/colour-of-light/warm-living-dining-light.webp",
     imageAlt: "A city-apartment living and dining room at night in warm light, with a brass pendant, a glowing cove, and a city view beyond the windows",
-    modified: "2026-12-14",
+    modified: "2026-12-29",
     related: ["how-a-lighting-plan-is-built", "kitchen-lighting-design", "home-lighting-design"],
   },
   {
