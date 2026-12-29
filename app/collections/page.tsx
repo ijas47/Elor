@@ -8,10 +8,10 @@ import { MagneticButton } from "@/components/motion/MagneticButton";
 
 const PATH = "/collections";
 const DESC =
-  "See photographs of Elor chandeliers, pendants and outdoor lights. Send a picture to have a piece made, or ask Celestial Lights on WhatsApp.";
+  "See photographs of Elor chandeliers, pendants and wall lights. Send a picture to have a piece made, or ask Celestial Lights on WhatsApp.";
 
 export const metadata: Metadata = {
-  title: "Chandeliers, Pendants & Outdoor Lighting",
+  title: "Chandeliers, Pendants & Wall Lights",
   description: DESC,
   alternates: { canonical: PATH },
 };
@@ -69,8 +69,8 @@ const pageSchema = {
       "@type": "WebPage",
       "@id": `${site.domain}${PATH}#webpage`,
       url: `${site.domain}${PATH}`,
-      name: "Chandeliers, Pendants & Outdoor Lighting",
-      headline: "Chandeliers, Pendants & Outdoor Lighting",
+      name: "Chandeliers, Pendants & Wall Lights",
+      headline: "Chandeliers, Pendants & Wall Lights",
       description: DESC,
       isPartOf: { "@type": "WebSite", name: "Elor Lighting", url: site.domain },
     },
@@ -110,7 +110,7 @@ export default function Collections() {
               <Reveal as="span"><span className="eyebrow">The collection</span></Reveal>
               <Reveal delay={0.06}>
                 <h1 className="h-xl" style={{ marginTop: 18, maxWidth: "16ch" }}>
-                  Chandeliers, pendants and <span className="serif-i">outdoor lighting</span>
+                  Chandeliers, pendants and <span className="serif-i">wall lights</span>
                 </h1>
               </Reveal>
               <Reveal delay={0.12}>
