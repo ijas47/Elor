@@ -175,12 +175,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "chandelier-with-ceiling-fan",
-    title: "Chandelier With a Ceiling Fan: How to Make Both Work",
-    dek: "Four layouts that work, the clearances they need, and the wiring mistake we get called to fix most often.",
+    title: "Chandelier With Fan: Clearance and 4 Layouts",
+    dek: "Can you put a chandelier with fan in one room? Yes, on separate points. See the clearance in numbers, four layouts that work and the wiring rule.",
     tag: "Technical",
-    image: "/images/guides/chandelier-with-ceiling-fan/chandelier-and-ceiling-fan.webp",
-    imageAlt: "A living room with a crystal chandelier in one ceiling tray and a wooden ceiling fan in the other, both clear of each other",
-    modified: "2026-11-19",
+    image: "/images/guides/chandelier-with-ceiling-fan/gold-drop-chandelier.webp",
+    imageAlt: "Gold chandelier with teardrop-shaped hanging lights beside a window with white curtains",
+    modified: "2026-12-31",
     related: ["how-to-clean-a-crystal-chandelier", "ip-rating-for-outdoor-lights", "ceiling-and-lighting-design", "chandelier-for-living-room"],
   },
   {
