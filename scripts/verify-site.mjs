@@ -156,12 +156,12 @@ for (const f of files) {
 
   if (r === "stores/kannur") {
     const title = /<title>([^<]*)<\/title>/.exec(raw);
-    if (!title || decode(title[1]) !== "Celestial Lights Kannur | Open Mon-Sat 9:30 AM-8:30 PM") {
+    if (!title || decode(title[1]) !== "Celestial Lights Kannur: Reviews, Hours and Map | Elor Lighting") {
       fail("kannur-dedicated-page", r, `title is "${title ? decode(title[1]) : "missing"}"`, "Serve app/stores/kannur/page.tsx, not the [city] template.");
     }
     const faqCount = [...raw.matchAll(/<summary>/g)].length;
-    if (faqCount !== 7) {
-      fail("kannur-dedicated-page", r, `FAQ has ${faqCount} questions, expected 7`, "Serve the refreshed Kannur page with the 7-question FAQ.");
+    if (faqCount !== 9) {
+      fail("kannur-dedicated-page", r, `FAQ has ${faqCount} questions, expected 9`, "Serve the refreshed Kannur page with the 9-question FAQ.");
     }
   }
 
