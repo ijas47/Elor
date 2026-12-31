@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="730" viewBox="0 0 1120 730" role="img" aria-labelledby="title desc">
+<title id="title">Clearance between a ceiling fan and a chandelier</title>
+<desc id="desc">Top view showing a 1200 mm fan with a 600 mm blade radius, a 600 mm clear gap and a 70 cm chandelier. The centres are 1.55 m apart.</desc>
+<rect width="1120" height="730" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#222222" text-anchor="middle">
+<text x="560" y="42" font-size="30" font-weight="bold">View from above</text>
+<text x="560" y="74" font-size="21">1200 mm fan and 70 cm chandelier</text>
+<circle cx="400" cy="330" r="216.0" fill="#e5eff7" stroke="#32668d" stroke-width="3"/>
+<circle cx="958.0" cy="330" r="126.0" fill="#eeeeee" stroke="#444444" stroke-width="3"/>
+<rect x="390" y="136.0" width="20" height="194.0" rx="6" fill="#8fb3cd" transform="rotate(180 400 330)"/><rect x="390" y="136.0" width="20" height="194.0" rx="6" fill="#8fb3cd" transform="rotate(60 400 330)"/><rect x="390" y="136.0" width="20" height="194.0" rx="6" fill="#8fb3cd" transform="rotate(-60 400 330)"/>
+<path d="M 766.36 101.07 A 432.0 432.0 0 0 1 766.36 558.93" fill="none" stroke="#a67c2e" stroke-width="2.5" stroke-dasharray="10 8"/>
+<line x1="400" y1="330" x2="958.0" y2="330" stroke="#222222" stroke-width="2"/>
+<circle cx="400" cy="330" r="6" fill="#222222"/>
+<circle cx="958.0" cy="330" r="6" fill="#222222"/>
+<text x="958.0" y="280" font-size="22" font-weight="bold">Chandelier</text>
+<text x="958.0" y="308" font-size="21">70 cm</text>
+<text x="724.0" y="288" font-size="21" font-weight="bold">600 mm</text>
+<text x="724.0" y="315" font-size="21">clear air</text>
+<rect x="235" y="382" width="140" height="30" fill="#e5eff7"/><text x="305" y="405" font-size="21" font-weight="bold">Ceiling fan</text>
+<line x1="400" y1="338" x2="400" y2="660" stroke="#777777" stroke-width="1.5" stroke-dasharray="4 5"/><line x1="616.0" y1="330" x2="616.0" y2="560" stroke="#777777" stroke-width="1.5" stroke-dasharray="4 5"/><line x1="832.0" y1="330" x2="832.0" y2="560" stroke="#777777" stroke-width="1.5" stroke-dasharray="4 5"/><line x1="958.0" y1="338" x2="958.0" y2="660" stroke="#777777" stroke-width="1.5" stroke-dasharray="4 5"/><line x1="400" y1="560" x2="958.0" y2="560" stroke="#222" stroke-width="2"/><line x1="400" y1="547" x2="400" y2="573" stroke="#222" stroke-width="2"/><line x1="616.0" y1="547" x2="616.0" y2="573" stroke="#222" stroke-width="2"/><line x1="832.0" y1="547" x2="832.0" y2="573" stroke="#222" stroke-width="2"/><line x1="958.0" y1="547" x2="958.0" y2="573" stroke="#222" stroke-width="2"/><text x="508.0" y="589" font-size="20">Blade radius</text><text x="508.0" y="614" font-size="20">600 mm</text><text x="724.0" y="589" font-size="20">Clear air</text><text x="724.0" y="614" font-size="20">600 mm</text><text x="930" y="589" font-size="20">Fixture radius</text><text x="930" y="614" font-size="20">Half of 70 cm</text><line x1="400" y1="660" x2="958.0" y2="660" stroke="#222" stroke-width="2"/>
+<line x1="400" y1="647" x2="400" y2="673" stroke="#222" stroke-width="2"/>
+<line x1="958.0" y1="647" x2="958.0" y2="673" stroke="#222" stroke-width="2"/>
+<text x="679.0" y="700" font-size="24" font-weight="bold">Centre to centre: 1.55 m</text>
+<line x1="35" y1="112" x2="85" y2="112" stroke="#a67c2e" stroke-width="2.5" stroke-dasharray="10 8"/>
+<text x="35" y="138" font-size="17" text-anchor="start">Dashed line:</text>
+<text x="35" y="160" font-size="17" text-anchor="start">600 mm from</text>
+<text x="35" y="182" font-size="17" text-anchor="start">blade tips</text>
+</g></svg>
