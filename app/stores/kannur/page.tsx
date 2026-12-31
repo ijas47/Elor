@@ -3,21 +3,28 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { site, stores } from "@/lib/site";
 import { elorContact } from "@/lib/brands";
-import { breadcrumbSchema } from "@/lib/schema";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { Reveal } from "@/components/motion/Reveal";
 import { MagneticButton } from "@/components/motion/MagneticButton";
 
-const TITLE = "Celestial Lights Kannur | Open Mon-Sat 9:30 AM-8:30 PM";
+const TITLE = "Celestial Lights Kannur: Reviews, Hours and Map | Elor Lighting";
 const DESC =
-  "Celestial Lights Kannur, Philips Building, 670005. Open Mon-Sat, 9:30 AM to 8:30 PM. Ready lights at wholesale best rates. Design services are free*.";
+  "Celestial Lights Kannur reviews, hours and map. Philips Building, 670005. Open Mon-Sat 9:30 AM to 8:30 PM IST. Read Google reviews, then walk in.";
 const PATH = "/stores/kannur";
 const CELESTIAL = "https://www.celestiallights.in";
 const IMAGE = "/lifestyle/hero-4.jpg";
-const IMAGE_ALT = "Custom chandelier lighting in Kannur";
+const IMAGE_ALT = "A living room with a curved beige sofa, wood-panelled walls and warm recessed lights";
 const store = stores.find((s) => s.city === "Kannur")!;
 
 const faqs = [
+  {
+    q: "Where can I read reviews of Celestial Lights Kannur?",
+    a: "On Google Maps. Open the Celestial Lights Kannur listing to read our Google reviews.",
+  },
+  {
+    q: "Is Celestial Lights Kannur open today?",
+    a: `Celestial Lights Kannur is open Mon-Sat 9:30 AM to 8:30 PM IST. Call ${store.phone} during these hours if you want to check on a certain light before you travel.`,
+  },
   {
     q: "Can I just walk in, or do I need an appointment?",
     a: "Walk-ins are welcome during store hours. Booking a consultation ahead means we can prepare mood boards and a cost range before you arrive.",
@@ -47,7 +54,6 @@ const faqs = [
     a: "Most custom pieces are designed, fabricated and installed within 3 to 6 weeks after the brief is agreed.",
   },
 ];
-
 const guideLinks = [
   { href: "/guides/home-lighting-design", label: "Home lighting design" },
   { href: "/guides/chandelier-for-living-room", label: "Living room chandeliers" },
@@ -59,52 +65,167 @@ const guideLinks = [
   { href: "/guides", label: "All lighting guides" },
 ];
 
-const storeSchema = {
-  "@context": "https://schema.org",
-  "@type": "LightingStore",
-  "@id": `${site.domain}${PATH}#store`,
-  name: "Celestial Lights, Kannur",
-  description: DESC,
-  image: `${site.domain}${IMAGE}`,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Philips Building",
-    addressLocality: "Kannur",
-    addressRegion: "Kerala",
-    postalCode: "670005",
-    addressCountry: "IN",
-  },
-  telephone: store.phone,
-  email: site.email,
-  openingHours: "Mo-Sa 09:30-20:30",
-  url: `${site.domain}${PATH}`,
-  hasMap: store.maps,
-  parentOrganization: { "@id": `${site.domain}/#organization` },
-  areaServed: { "@type": "City", name: "Kannur" },
-};
+const REVIEWS = "https://www.google.com/maps/search/?api=1&query=Celestial+Lights+Philips+Building+Kannur+670005";
 
-const webPageSchema = {
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": `${site.domain}${PATH}#webpage`,
-  url: `${site.domain}${PATH}`,
-  name: TITLE,
-  headline: "Celestial Lights in Kannur, with Elor design on site",
-  description: DESC,
-  inLanguage: "en-IN",
-  isPartOf: { "@id": `${site.domain}/#website` },
-  about: { "@id": `${site.domain}${PATH}#store` },
-  breadcrumb: { "@id": `${site.domain}${PATH}#breadcrumb` },
-};
+const rangePhotos = [
+  { src: "/images/stores/kannur/three-pendant-lights-black-amber.webp", alt: "Three pendant lights with black tops and amber glass shades hanging at different heights", width: 1600, height: 2273 },
+  { src: "/images/stores/kannur/three-pendant-lights-black-white.webp", alt: "Three pendant lights with black tops and white shades hanging from a round black ceiling base", width: 1600, height: 2273 },
+  { src: "/images/stores/kannur/seven-white-globe-pendant-lights.webp", alt: "Seven white globe pendant lights with gold-coloured fittings hanging at different lengths", width: 1600, height: 2097 },
+];
 
-const faqSchema = {
+const pageSchema = {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map((f) => ({
-    "@type": "Question",
-    name: f.q,
-    acceptedAnswer: { "@type": "Answer", text: f.a },
-  })),
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.elorlighting.com/stores/kannur#webpage",
+      "url": "https://www.elorlighting.com/stores/kannur",
+      "name": "Celestial Lights Kannur: Reviews, Hours and Map",
+      "headline": "Celestial Lights Kannur: Reviews, Hours and Map",
+      "description": "Celestial Lights Kannur reviews, hours and map. Philips Building, 670005. Open Mon-Sat 9:30 AM to 8:30 PM IST. Read Google reviews, then walk in.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.elorlighting.com/#website",
+      },
+      "about": {
+        "@id": "https://www.elorlighting.com/stores/kannur#store",
+      },
+      "breadcrumb": {
+        "@id": "https://www.elorlighting.com/stores/kannur#breadcrumb",
+      },
+    },
+    {
+      "@type": [
+        "LocalBusiness",
+        "LightingStore",
+      ],
+      "@id": "https://www.elorlighting.com/stores/kannur#store",
+      "name": "Celestial Lights, Kannur",
+      "description": "Celestial Lights Kannur reviews, hours and map. Philips Building, 670005. Open Mon-Sat 9:30 AM to 8:30 PM IST. Read Google reviews, then walk in.",
+      "image": "https://www.elorlighting.com/lifestyle/hero-4.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Philips Building",
+        "addressLocality": "Kannur",
+        "addressRegion": "Kerala",
+        "postalCode": "670005",
+        "addressCountry": "IN",
+      },
+      "telephone": `${store.phone}`,
+      "email": "hello@elorlighting.com",
+      "openingHours": "Mo-Sa 09:30-20:30",
+      "url": "https://www.elorlighting.com/stores/kannur",
+      "hasMap": "https://maps.google.com/?q=Celestial+Lights+Philips+Building+Kannur+Kerala+670005",
+      "parentOrganization": {
+        "@id": "https://www.elorlighting.com/#organization",
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Kannur",
+      },
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.elorlighting.com",
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Stores",
+          "item": "https://www.elorlighting.com/stores",
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Kannur",
+          "item": "https://www.elorlighting.com/stores/kannur",
+        },
+      ],
+      "@id": "https://www.elorlighting.com/stores/kannur#breadcrumb",
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where can I read reviews of Celestial Lights Kannur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On Google Maps. Open the Celestial Lights Kannur listing to read our Google reviews.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "Is Celestial Lights Kannur open today?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": `Celestial Lights Kannur is open Mon-Sat 9:30 AM to 8:30 PM IST. Call ${store.phone} during these hours if you want to check on a certain light before you travel.`,
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "Can I just walk in, or do I need an appointment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Walk-ins are welcome during store hours. Booking a consultation ahead means we can prepare mood boards and a cost range before you arrive.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "Can I buy from the floor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The store carries the Celestial Lights ready collection to see and buy on the spot, and also takes custom briefs for anything you cannot find on the floor.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "Do you have fancy lights and chandeliers in Kannur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": `Ask the store what is on the floor today. This page has no stock list, so call ${store.phone} or WhatsApp before you visit. If you cannot find the chandelier you want, Elor can make one from a photo. The chandelier pricing guide shows what ready and custom pieces cost, and how to choose a chandelier shop lists what to ask any shop.`,
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "Is design free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Design services are free*. Elor does the design work. Book a consultation to start.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "Do you only serve Kannur, or the wider district?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Kannur store serves the whole district and nearby towns for consultation and installation support. We install custom lights and give installation support for everything else.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "Do you deliver outside Kannur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We deliver pan-India from the Kannur store, and by phone or online order.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a custom piece take from the Kannur store?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most custom pieces are designed, fabricated and installed within 3 to 6 weeks after the brief is agreed.",
+          },
+        },
+      ],
+    },
+  ],
 };
 
 export const metadata: Metadata = {
@@ -131,52 +252,20 @@ export const metadata: Metadata = {
 export default function KannurStorePage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(storeSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            ...breadcrumbSchema([
-              { name: "Stores", path: "/stores" },
-              { name: "Kannur", path: PATH },
-            ]),
-            "@id": `${site.domain}${PATH}#breadcrumb`,
-          }),
-        }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
 
       <section className="page-hero">
         <div className="wrap">
           <Breadcrumbs crumbs={[{ name: "Stores", path: "/stores" }, { name: "Kannur", path: PATH }]} />
           <div className="split" style={{ alignItems: "center" }}>
             <div>
-              <Reveal as="span">
-                <span className="eyebrow">{store.brand}, Kannur</span>
-              </Reveal>
               <Reveal delay={0.06}>
                 <h1 className="h-xl" style={{ marginTop: 18 }}>
                   Celestial Lights in Kannur, with Elor design on site
                 </h1>
               </Reveal>
-              <Reveal delay={0.12}>
-                <ul className="check-list" style={{ marginTop: 22 }}>
-                  <li>
-                    <span className="tick">✓</span>
-                    This is the Celestial Lights store and experience centre in Kannur, at Philips
-                    Building, Kannur, Kerala 670005.
-                  </li>
-                  <li>
-                    <span className="tick">✓</span>
-                    You can walk in and buy from the ready collection on the floor.
-                  </li>
-                </ul>
-              </Reveal>
               <Reveal delay={0.16}>
-                <p className="lede" style={{ marginTop: 22 }}>
-                  Celestial Lights in Kannur is the light shop and experience centre where you can see and buy the ready collection, with Elor design on site. It is at Philips Building, Kannur, Kerala 670005, open Mon-Sat, 9:30 AM to 8:30 PM IST. You can walk in, or book ahead. Design services are free*.
-                </p>
+                <p className="lede" style={{ marginTop: 22 }}>{"Celestial Lights in Kannur is the light shop and experience centre where you can see and buy ready lights, with Elor design on site. It is at Philips Building, Kannur, Kerala 670005, open Mon-Sat 9:30 AM to 8:30 PM IST. Design services are free*. You can read what customers say on our "}<a href={REVIEWS} target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)" }}>{"Google reviews"}</a>{", then walk in."}</p>
               </Reveal>
               <Reveal delay={0.18}>
                 <div className="cta-ctas" style={{ justifyContent: "flex-start", marginTop: 30 }}>
@@ -235,7 +324,7 @@ export default function KannurStorePage() {
               </p>
               <p>
                 <span className="store-k">Hours</span>
-                Mon-Sat, 9:30 AM to 8:30 PM IST
+                Mon-Sat 9:30 AM to 8:30 PM IST
               </p>
               <p>
                 <span className="store-k">Phone</span>
@@ -263,6 +352,47 @@ export default function KannurStorePage() {
             <p className="lede" style={{ marginTop: 22 }}>
               Walk-ins are welcome during store hours. Booking a consultation ahead means we can prepare mood boards and a cost range before you arrive.
             </p>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="sec">
+        <div className="wrap-tight">
+          <Reveal>
+            <h2 className="h-lg">What do customers say about Celestial Lights Kannur?</h2>
+          </Reveal>
+          <Reveal delay={0.06}>
+            <p className="lede" style={{ marginTop: 16 }}>{"Customer reviews of Celestial Lights Kannur are on Google, and you can "}<a href={REVIEWS} target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)" }}>{"read our Google reviews"}</a>{" before you plan your trip. The link opens a Google Maps search; choose the Celestial Lights Kannur listing to see its reviews. If you have visited the store, please leave a Google review about your own visit."}</p>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="sec">
+        <div className="wrap-tight">
+          <Reveal>
+            <h2 className="h-lg">Looking for a light shop near you in Kannur?</h2>
+          </Reveal>
+          <Reveal delay={0.06}>
+            <p className="lede" style={{ marginTop: 16 }}>{"The Kannur store is the only Celestial Lights store open now. It is at Philips Building, Kannur, Kerala 670005, and is open Mon-Sat 9:30 AM to 8:30 PM IST. Ready lights are sold at wholesale best rates."}</p>
+          </Reveal>
+          <Reveal delay={0.10}>
+            <p className="lede" style={{ marginTop: 16 }}>{"If you are looking for a chandelier shop or a fancy light shop near you, call "}<a href={store.phoneHref} style={{ color: "var(--gold)" }}>{store.phone}</a>{" or "}<a href={elorContact.whatsappHref} style={{ color: "var(--gold)" }}>{"WhatsApp"}</a>{" before you travel. This page has no stock list, so ask the store what is on the floor. Before you go, you can "}<Link href={"/collections"} style={{ color: "var(--gold)" }}>{"see photographs of the range"}</Link>{"."}</p>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: 16, marginTop: 22 }}>
+                {rangePhotos.map((photo) => (
+                  <Image
+                    key={photo.src}
+                    src={photo.src}
+                    alt={photo.alt}
+                    width={photo.width}
+                    height={photo.height}
+                    sizes="(max-width: 768px) 33vw, 300px"
+                    style={{ width: "100%", height: "auto" }}
+                  />
+                ))}
+              </div>
+          </Reveal>
+          <Reveal delay={0.14}>
+            <p className="lede" style={{ marginTop: 16 }}>{"The Kochi and Kozhikode stores are opening soon."}</p>
           </Reveal>
         </div>
       </section>
@@ -414,7 +544,11 @@ export default function KannurStorePage() {
                 <details className="faq-item" name="kannur-store-faq">
                   <summary>{f.q}</summary>
                   <p className="faq-a">
-                    {f.q === "Is design free?" ? (
+                    {f.q === "Where can I read reviews of Celestial Lights Kannur?" ? (
+<>{"On Google Maps. Open the Celestial Lights Kannur listing to "}<a href={REVIEWS} target="_blank" rel="noopener noreferrer" style={{ color: "var(--gold)" }}>{"read our Google reviews"}</a>{"."}</>
+) : f.q === "Is Celestial Lights Kannur open today?" ? (
+<>{"Celestial Lights Kannur is open Mon-Sat 9:30 AM to 8:30 PM IST. Call "}<a href={store.phoneHref} style={{ color: "var(--gold)" }}>{store.phone}</a>{" during these hours if you want to check on a certain light before you travel."}</>
+) : f.q === "Is design free?" ? (
                       <>
                         Design services are free*. Elor does the design work.{" "}
                         <Link href="/consultation" style={{ color: "var(--gold)" }}>
@@ -428,7 +562,7 @@ export default function KannurStorePage() {
                         <a href={store.phoneHref} style={{ color: "var(--gold)" }}>
                           {store.phone}
                         </a>
-                        {" "}or WhatsApp before you visit. If you cannot find the chandelier you want, Elor can make one from a photo. The{" "}
+                        {" "}or <a href={elorContact.whatsappHref} style={{ color: "var(--gold)" }}>WhatsApp</a> before you visit. If you cannot find the chandelier you want, Elor can make one from a photo. The{" "}
                         <Link href="/guides/chandelier-pricing-guide" style={{ color: "var(--gold)" }}>
                           chandelier pricing guide
                         </Link>
