@@ -355,12 +355,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "pooja-room-lighting-design",
-    title: "Pooja Room Lighting Design Ideas for Indian Homes",
+    title: "Pooja Room Lighting Ideas: Lights for the Mandir",
     dek: "Light the deity softly from the front or the sides, use one warm white, keep the diya the brightest point, and plan the wiring before the ceiling or the unit is made.",
     tag: "Technical",
     image: "/images/guides/pooja-room-lighting-design/pooja-room-lighting-hero-diagram.webp",
     imageAlt: "Pooja room lighting diagram: soft light on the deity from the front, a glow behind it and the lamp as the brightest point",
-    modified: "2026-12-10",
+    modified: "2026-12-31",
     related: ["brass-chandelier", "colour-of-light", "cove-lighting-kerala", "wardrobe-lighting-design"],
   },
   {

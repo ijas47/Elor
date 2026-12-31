@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+<title id="title">Light from the front or sides compared with light straight above</title>
+<desc id="desc">Three line diagrams comparing front light, side light and light straight above an idol.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#222"/></marker></defs>
+<rect width="1200" height="680" fill="#fff"/>
+<g fill="none" stroke="#222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M400 30 V650 M800 30 V650" stroke="#bbb" stroke-width="2"/>
+<path d="M20 100 H380 M420 100 H780 M420 580 H780 M820 100 H1180"/>
+<path d="M20 580 H380 M820 580 H1180"/>
+
+<circle cx="115" cy="330" r="42"/>
+<path d="M95 372 V390 Q55 405 50 480 H180 Q175 405 135 390 V372"/>
+<rect x="45" y="480" width="140" height="30"/>
+<path d="M10 510 H220 M10 510 V580 M220 510 V580"/>
+
+<circle cx="600" cy="330" r="42"/>
+<path d="M580 372 V390 Q540 405 535 480 H665 Q660 405 620 390 V372"/>
+<rect x="530" y="480" width="140" height="30"/>
+<path d="M495 510 H705 M495 510 V580 M705 510 V580"/>
+
+<circle cx="940" cy="330" r="42"/>
+<path d="M920 372 V390 Q880 405 875 480 H1005 Q1000 405 960 390 V372"/>
+<rect x="870" y="480" width="140" height="30"/>
+<path d="M835 510 H1045 M835 510 V580 M1045 510 V580"/>
+
+<circle cx="270" cy="220" r="0"/>
+<path d="M270 190 H320 V215 H270 Z M295 100 V190"/>
+<path d="M278 225 L166 319" marker-end="url(#arrow)"/>
+
+
+<rect x="440" y="235" width="24" height="65"/>
+<rect x="736" y="235" width="24" height="65"/>
+<path d="M474 267 L548 315" marker-end="url(#arrow)"/>
+<path d="M726 267 L652 315" marker-end="url(#arrow)"/>
+
+<path d="M915 100 V125 H965 V100"/>
+<path d="M940 136 V276" marker-end="url(#arrow)"/>
+<path d="M940 136 L940 136"/>
+<path d="M946 316 Q970 318 980 328 Q968 340 946 334 Z M945 348 Q965 345 970 351 Q960 363 944 362 Z" fill="#222" stroke="none"/>
+
+<circle cx="320" cy="365" r="25"/>
+<path d="M320 390 V480 M320 480 L295 580 M320 580 V580 M320 480 L345 580 M320 420 L298 455 M320 420 L343 455"/>
+
+<circle cx="1120" cy="365" r="25"/>
+<path d="M1120 390 V480 M1120 480 L1095 580 M1120 480 L1145 580 M1120 420 L1100 455 M1120 420 L1143 455"/>
+<path d="M970 125 L1090 350" stroke-dasharray="10 9" marker-end="url(#arrow)"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#222" text-anchor="middle">
+<text x="200" y="58" font-size="28" font-weight="bold">From the front</text>
+<text x="600" y="58" font-size="28" font-weight="bold">From both sides</text>
+<text x="1000" y="58" font-size="28" font-weight="bold">Straight above</text>
+<text x="115" y="550" font-size="21">Idol</text>
+<text x="600" y="550" font-size="21">Idol</text>
+<text x="940" y="550" font-size="21">Idol</text>
+<text x="315" y="320" font-size="20">You</text>
+<text x="1125" y="320" font-size="20">You</text>
+<text x="1090" y="225" font-size="21">Glare</text>
+<text x="200" y="625" font-size="22">Light reaches the face</text>
+<text x="600" y="625" font-size="22">Two sides light the face evenly</text>
+<text x="1000" y="625" font-size="22">Shadows on the face and glare</text>
+</g>
+</svg>
