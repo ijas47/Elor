@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="t d">
+<title id="t">Chandelier height over a dining table</title>
+<desc id="d">A chandelier over a dining table with a gap of 75 to 90 cm between the bottom of the light and the tabletop.</desc>
+<rect width="1200" height="700" fill="#f7f4ef"/>
+<line x1="100" y1="60" x2="1100" y2="60" stroke="#333" stroke-width="4"/>
+<line x1="600" y1="60" x2="600" y2="170" stroke="#333" stroke-width="3"/>
+<path d="M470 170 H730 L690 290 H510 Z" fill="#d9b36c" stroke="#333" stroke-width="3"/>
+<rect x="300" y="470" width="600" height="24" fill="#8a6a4a" stroke="#333" stroke-width="3"/>
+<line x1="340" y1="494" x2="340" y2="650" stroke="#333" stroke-width="6"/>
+<line x1="860" y1="494" x2="860" y2="650" stroke="#333" stroke-width="6"/>
+<line x1="80" y1="650" x2="1120" y2="650" stroke="#333" stroke-width="3"/>
+<line x1="800" y1="290" x2="800" y2="470" stroke="#b04a2f" stroke-width="3"/>
+<line x1="780" y1="290" x2="820" y2="290" stroke="#b04a2f" stroke-width="3"/>
+<line x1="780" y1="470" x2="820" y2="470" stroke="#b04a2f" stroke-width="3"/>
+<text x="840" y="390" font-family="Arial, sans-serif" font-size="34" fill="#b04a2f">75 to 90 cm</text>
+<text x="600" y="545" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#333">Dining table</text>
+</svg>
