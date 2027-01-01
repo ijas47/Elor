@@ -67,7 +67,7 @@ export function ChandelierCalculator() {
   const fanRadiusM = fanMm / 2000;
   const clearanceM = ready ? fanRadiusM + 0.6 + diaMaxCm / 200 : 0;
 
-  const tooTall = ready && bottomMin + dropMaxCm / 100 > H;
+  const tooTall = ready && bottomMin + dropMinCm / 100 > H;
 
   return (
     <div className="form-card">
@@ -154,8 +154,8 @@ export function ChandelierCalculator() {
 
           {tooTall && (
             <div className="calc-flag">
-              <strong>Not enough height.</strong> At {H.toFixed(1)} m there isn&rsquo;t room for a fixture
-              of that drop above the minimum clearance. Either choose a flush or semi-flush piece, or move
+              <strong>Not enough height.</strong> At {H.toFixed(1)} m there isn&rsquo;t room for even the shortest light
+              in the recommended range above the minimum clearance. Either choose a flush or semi-flush piece, or move
               the fixture over a table or stairwell where the clearance rule changes.
             </div>
           )}
