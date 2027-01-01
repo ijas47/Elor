@@ -5,9 +5,9 @@ import { useState } from "react";
 /**
  * Chandelier sizing calculator.
  *
- * The diameter and drop rules are the long-standing industry conventions
- * (diameter in inches ≈ room length + width in feet; 2.5–3 in of fixture
- * height per foot of ceiling). What isn't standard anywhere else is the
+ * The diameter is the room length plus width in metres, times 10, in cm,
+ * with 10% either side. The drop follows the long-standing industry
+ * convention (2.5–3 in of fixture height per foot of ceiling). What isn't standard anywhere else is the
  * Indian layer underneath: a ceiling-fan sweep check and a false-ceiling
  * load warning, which is where most rooms here actually go wrong.
  *
@@ -119,7 +119,7 @@ export function ChandelierCalculator() {
             <span className="calc-note">
               {overTable
                 ? "Sized to the table, not the room: half to two-thirds of the table's short side, so nobody knocks their head reaching across."
-                : "From the room proportion rule: length plus width in feet, read as inches of diameter."}
+                : "Add the room's length and width in metres, then multiply by 10 to get the diameter in cm. The range shown is 10% below and above that, rounded to the nearest 5 cm."}
             </span>
           </div>
 
@@ -137,7 +137,7 @@ export function ChandelierCalculator() {
             <span className="calc-v">{bottomMin.toFixed(2)}–{bottomMax.toFixed(2)} m</span>
             <span className="calc-note">
               {overTable
-                ? "Measured to the tabletop: 75–90 cm of clearance keeps sightlines across the table open."
+                ? "Keep the bottom of the light 75 to 90 cm above the tabletop, so people can still see each other across the table. The height shown is from the floor and assumes a 75 cm high table."
                 : "2.1 m is the minimum head clearance anywhere people walk. Higher if the room is a thoroughfare."}
             </span>
           </div>
