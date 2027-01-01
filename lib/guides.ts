@@ -165,12 +165,12 @@ const entries: GuideEntry[] = [
   },
   {
     slug: "chandelier-size-calculator",
-    title: "Chandelier Size Calculator: Diameter, Drop & Fan Clearance",
+    title: "Chandelier Size Calculator for Indian Rooms",
     dek: "Put in the room, get back a diameter and a drop, plus the two checks Indian rooms actually need.",
     tag: "Technical",
     image: "/images/guides/chandelier-size-calculator/double-height-living-room-chandelier.webp",
     imageAlt: "A rectangular crystal chandelier sized to a double-height living room, with a warm cove along the curtains",
-    modified: "2026-11-19",
+    modified: "2027-01-01",
     related: ["chandelier-with-ceiling-fan", "false-ceiling-chandelier-weight", "staircase-lighting-design", "chandelier-for-living-room"],
   },
   {
